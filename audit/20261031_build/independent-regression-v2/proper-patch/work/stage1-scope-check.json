@@ -1,0 +1,10 @@
+{
+  "source_sha256": "2bb4dccda54356be4614656dc35acfeccd34caeaa32d1a83b874014d194af0b0",
+  "selected_ranges": 1,
+  "selected_locations": [
+    "word/document.xml#p00001"
+  ],
+  "untouched_parts_preserved": true,
+  "output_sha256": "9c1aa43804b63308ef2679dce6cc35b375db04ef3e61b92d4a53090f9d04de7d",
+  "protected_text_preserved": true
+}

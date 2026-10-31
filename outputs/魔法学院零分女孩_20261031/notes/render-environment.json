@@ -1,0 +1,30 @@
+{
+  "python": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "renderer": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1020.11618\\skills\\documents\\render_docx.py",
+  "platform": "win32",
+  "dependencies_root": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies",
+  "bundled_soffice_candidates": [],
+  "native_components": [
+    "git",
+    "jxrlib",
+    "libheif",
+    "poppler",
+    "powershell"
+  ],
+  "modules": {
+    "lxml": true,
+    "docx": true,
+    "pdf2image": true,
+    "pypdfium2": true,
+    "PIL": true
+  },
+  "poppler_pdftoppm": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin\\pdftoppm.exe",
+  "scope": "只检查现有bundled组件，未安装依赖、未调用桌面Office或系统LibreOffice。",
+  "visual_qa_completed": false,
+  "renderer_resolver_error": {
+    "type": "FileNotFoundError",
+    "message": "LibreOffice soffice.exe was not found on PATH"
+  },
+  "status": "unavailable",
+  "reason": "bundled Windows依赖中没有LibreOffice或soffice可执行程序。render_docx.py的_resolve_soffice在Windows走PATH中的soffice.exe；当前任务只允许使用bundled LibreOffice，不能使用桌面安装版本。DOCX无法经该流程转PDF及逐页PNG，因此不能宣称已完成逐页视觉核对。"
+}

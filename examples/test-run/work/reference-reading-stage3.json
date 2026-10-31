@@ -1,0 +1,20 @@
+{
+  "reference_sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a",
+  "full_read_evidence": "../../../audit/20261031_build/reading-video-reference.json",
+  "method": "本独立执行模型已在前一任务分批读完全部不同段落并保留原序引用，本次核对原asset哈希未变。实际使用基础设定/氛围画质/逐镜字段、起声一次与接续标注；未套用范例专属参数或素材绑定。",
+  "upstream_read_ranges": [
+    [
+      1,
+      90
+    ],
+    [
+      91,
+      180
+    ],
+    [
+      181,
+      271
+    ]
+  ],
+  "acknowledged_separately_after_each_read": true
+}

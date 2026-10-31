@@ -1,0 +1,16 @@
+{
+  "complete_range": "原稿第01至22集 p00000至p01109；成品TXT 1至1111行",
+  "semantic_review": true,
+  "scope_review": true,
+  "continuity_review": true,
+  "issues": [],
+  "basis": [
+    "根代理完整读取原稿1110段及成品TXT1111行，三位翻译代理均完整读原稿上下文并逐句审读负责范围。",
+    "逐项审读322条中文与英文对应，保留否定、可能性、十倍五十倍、监护与教职承诺。",
+    "完整回忆p347独立播放，p669只内心发声；已有非话音画面字未译，未添加声音。",
+    "DOCX按Unicode范围在副本写回，未重建，未改非话音及样式。"
+  ],
+  "limitations": [
+    "缺bundled LibreOffice；无法DOCX渲染与逐页视觉核对。时长尚无录音实测。"
+  ]
+}

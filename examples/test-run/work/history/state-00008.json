@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-31T04:59:41.235395+00:00",
+  "revision": 8,
+  "input": {
+    "source": "E:\\shju\\examples\\魔法学院_走廊完整场景_原稿.docx",
+    "copy": "input\\魔法学院_走廊完整场景_原稿.docx",
+    "sha256": "71c54f8a53814e863b268df10ec27738e45640bbb73d07c72af93cbe94790d66"
+  },
+  "resources": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ],
+  "stage": 3,
+  "reads": {
+    "1": [
+      {
+        "source_sha256": "71c54f8a53814e863b268df10ec27738e45640bbb73d07c72af93cbe94790d66",
+        "start": 1,
+        "end": 44,
+        "total": 44,
+        "chunk_sha256": "e41fb032eaae4c6a9fb90612b50cf835c6bf95c2c277b34a220bf0df0b813159",
+        "note": "已完整读取44段；17条同期对白；叙述、姓名异写与回忆动作不作旁白；本场无时码。",
+        "acknowledged_at": "2026-10-31T05:00:02.214427+00:00"
+      }
+    ],
+    "2": [
+      {
+        "source_sha256": "496b42a45575bb5703e6ff6662b2b7cfd19950c73aa45b29d7c5731abedf2e8e",
+        "start": 1,
+        "end": 44,
+        "total": 44,
+        "chunk_sha256": "ef26db05a55bd6c552f54f1aee8422e4367f29422d849a4fb3331e7b81153b1a",
+        "note": "实际读取阶段1完整44段成品；沿用17条英语与原说话人类别，先排走廊连续表演，三份参考分别应用观看重点/字段/状态与声音。",
+        "acknowledged_at": "2026-10-31T05:03:14.567375+00:00"
+      }
+    ],
+    "3": [
+      {
+        "source_sha256": "67b6eabd28f54ee2e3a1794df3b9ee617c3398535827304ac4e8303f38c3d734",
+        "start": 1,
+        "end": 90,
+        "total": 271,
+        "chunk_sha256": "a51a723e0d815c262ea1bbee5b232bc8cc0541f2360239ad2559dc1a4ed02968",
+        "note": "已逐行读取1—90：全场84秒7段18真实镜头，S01停步感谢、S02观察能力、S03开头接续M006。抱书与杖套状态明确；V006跨段保留尾随空格，不能重读句头。",
+        "acknowledged_at": "2026-10-31T05:04:21.757294+00:00"
+      },
+      {
+        "source_sha256": "67b6eabd28f54ee2e3a1794df3b9ee617c3398535827304ac4e8303f38c3d734",
+        "start": 91,
+        "end": 180,
+        "total": 271,
+        "chunk_sha256": "5a2db72a9a67c8310747eb505fca88cda929b4540b324cc3099a0ba7c7162eb9",
+        "note": "已逐行读取91—180：M007话音V007跨入M008听者镜只播放一次，听到收缩后才惊讶；V009跨S03/S04且M009不切断；S04仍为推测，S05抬头追问，不添加火球示范、闪回或施法。",
+        "acknowledged_at": "2026-10-31T05:04:30.410118+00:00"
+      }
+    ]
+  },
+  "progress": {
+    "1": {
+      "completed_ranges": [
+        "话音V001—V008"
+      ],
+      "reviewed_ranges": [
+        "V001—V008译义/类别/非话音范围"
+      ],
+      "next_start": "V009 / word/document.xml#p00021",
+      "content_files": [
+        "work/translation-batch1.docx",
+        "work/translation-patch.json"
+      ],
+      "issues": [],
+      "names": {
+        "莉娅/莉亚": "Lia",
+        "克莱尔": "Claire",
+        "格蕾": "Gray"
+      },
+      "sha256": {
+        "work/translation-batch1.docx": "3d302b416c1c7db12471676218b59e08cf9d611e8e7f6a935cf7a47dc7ab501e",
+        "work/translation-patch.json": "98fe2e9e6fcb0777b88952e300d104e80cc13d2e0e44f4dd675f3f701a79845c"
+      },
+      "snapshot": "work\\checkpoints\\1-20261031130003413641"
+    }
+  },
+  "stages": {
+    "1": {
+      "status": "complete",
+      "upstream_sha256": "71c54f8a53814e863b268df10ec27738e45640bbb73d07c72af93cbe94790d66",
+      "artifacts": {
+        "deliverables\\01_完整英文话音剧本.txt": "496b42a45575bb5703e6ff6662b2b7cfd19950c73aa45b29d7c5731abedf2e8e",
+        "deliverables\\01_完整英文话音剧本.docx": "15353dad949084412e6278692db954df4ac9a7f119446fb9fa50a1fd0887cfd2",
+        "work/translation-patch.json": "98fe2e9e6fcb0777b88952e300d104e80cc13d2e0e44f4dd675f3f701a79845c",
+        "work/stage1-scope-check.json": "00c22b00d9230ae6f6cf6c7d387ecbb36992f444d96c346e9166e32ae1384887",
+        "work\\voices-stage1.json": "e1b862c25a7640c0090af28bc93e6472acbddcc887e9102cfbd377c216d16716",
+        "work\\reviews\\1-20261031130112854254.json": "0de21087235ca0b899555e59d2085baca8f0aba80b7a8708a9e22b880d647de7"
+      },
+      "checks": {
+        "body_equal": true
+      },
+      "completed_at": "2026-10-31T05:01:12.863282+00:00"
+    },
+    "2": {
+      "status": "complete",
+      "upstream_sha256": "496b42a45575bb5703e6ff6662b2b7cfd19950c73aa45b29d7c5731abedf2e8e",
+      "artifacts": {
+        "deliverables\\02_完整分镜剧本.txt": "67b6eabd28f54ee2e3a1794df3b9ee617c3398535827304ac4e8303f38c3d734",
+        "deliverables\\02_完整分镜剧本.docx": "c57d42f23eea286323180248fd144052af18a38e3e9ba4be90d10f55f5f7bb87",
+        "work\\timeline-stage2.json": "e516c03bd95be031dc8f85ffe38ff0da3536298aca0a7e0716fc95093dff0b5c",
+        "work\\voices-stage2.json": "e1b862c25a7640c0090af28bc93e6472acbddcc887e9102cfbd377c216d16716",
+        "work\\reviews\\2-20261031130343249047.json": "e057b7e50daff0eafb2bb78d9fec017213b934d13c54bc1f116f3fcf3bbd2194"
+      },
+      "checks": {
+        "body_equal": true,
+        "episodes": 1,
+        "segments": 7,
+        "shots": 18,
+        "shot_phases": 21,
+        "episode_seconds": [
+          84
+        ],
+        "voice_text_order_speaker_kind_equal": true,
+        "playback_fragments_present_in_body_order": true
+      },
+      "completed_at": "2026-10-31T05:03:43.256048+00:00"
+    }
+  },
+  "issues": [],
+  "updated_at": "2026-10-31T05:04:30.410118+00:00",
+  "checkpoint_changes": []
+}

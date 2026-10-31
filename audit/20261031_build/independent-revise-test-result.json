@@ -1,0 +1,9 @@
+{
+  "test": "test_revise_backs_up_artifacts_and_invalidates_dependents",
+  "tests": 1,
+  "success": true,
+  "failures": 0,
+  "errors": 0,
+  "helper_sha256": "be526f361bd9cc9becd76bf2bc2a2e608f49dd633b7128eac296033fb57e88b3",
+  "scope": "Isolated seeded committed artifact metadata; verifies revise file backup and dependency invalidation, not semantic stage completion."
+}

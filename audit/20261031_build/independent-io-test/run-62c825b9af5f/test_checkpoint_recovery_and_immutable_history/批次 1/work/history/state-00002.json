@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-31T04:59:38.969649+00:00",
+  "revision": 2,
+  "input": {
+    "source": "E:\\shju\\audit\\20261031_build\\independent-io-test\\run-62c825b9af5f\\test_checkpoint_recovery_and_immutable_history\\原稿 (中文).txt",
+    "copy": "input\\原稿 (中文).txt",
+    "sha256": "a35eb63ec43591037fa93a44d4db34df1e2888b0cebee8b1f1eb2e41c249c774"
+  },
+  "resources": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ],
+  "stage": 1,
+  "reads": {},
+  "progress": {
+    "1": {
+      "completed_ranges": [
+        "第1场前半"
+      ],
+      "reviewed_ranges": [
+        "第1场前半"
+      ],
+      "next_start": "第1场 乙的回答",
+      "content_files": [
+        "work/累计正文.txt"
+      ],
+      "issues": [],
+      "sha256": {
+        "work/累计正文.txt": "889cde3c105081bead2c1814aac964b50b51b7f92a234762e361aa3fdf6b94e6"
+      },
+      "snapshot": "work\\checkpoints\\1-20261031125939365193"
+    }
+  },
+  "stages": {},
+  "issues": [],
+  "updated_at": "2026-10-31T04:59:39.367187+00:00",
+  "checkpoint_changes": []
+}

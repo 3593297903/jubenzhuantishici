@@ -1,0 +1,8 @@
+{
+  "complete_range": "本回归微型稿全部6段落，含表格内已有英语",
+  "semantic_review": true,
+  "scope_review": true,
+  "continuity_review": true,
+  "issues": [],
+  "evidence": "模型已检查微型稿：仅小青实际话音换为英语，小白已有英文及动作/雨/纸条不变。此为文件处理fixture。"
+}

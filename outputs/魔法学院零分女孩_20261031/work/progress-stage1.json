@@ -1,0 +1,16 @@
+{
+  "completed_ranges": [
+    "第01至22集 p0–1109"
+  ],
+  "reviewed_ranges": [
+    "第01至22集；322话音；成品1–1111行"
+  ],
+  "next_start": "阶段二完整读取阶段一已提交成品",
+  "content_files": [
+    "deliverables/01_完整英文话音剧本.docx",
+    "deliverables/01_完整英文话音剧本.txt",
+    "work/translation-patch.json",
+    "work/voices.json"
+  ],
+  "issues": []
+}

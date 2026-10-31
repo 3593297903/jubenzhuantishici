@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-31T05:25:43.196467+00:00",
+  "revision": 4,
+  "input": {
+    "source": "C:\\Users\\Administrator\\Downloads\\魔法学院里的零分女孩_第01至22集_短法杖施法版_对白逐字保留.docx",
+    "copy": "input\\魔法学院里的零分女孩_第01至22集_短法杖施法版_对白逐字保留.docx",
+    "sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc"
+  },
+  "resources": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ],
+  "stage": 1,
+  "reads": {
+    "1": [
+      {
+        "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+        "start": 1,
+        "end": 150,
+        "total": 1110,
+        "chunk_sha256": "528e7d59f369046fe5ce64da8df1b7ddd0654ed085c47d3dbbb80d477daac0d8",
+        "note": "已读开篇入学零分、担保拒绝、校长维持试读及孤立情境；非话音标题与画面字不译。",
+        "acknowledged_at": "2026-10-31T05:26:50.446453+00:00"
+      },
+      {
+        "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+        "start": 151,
+        "end": 450,
+        "total": 1110,
+        "chunk_sha256": "b608bb91b029f4f80392aef3d2da2def32b55e84692f08671ebbadf003f79e6c",
+        "note": "已读组队拒绝、救人缩火、观察之眼、艾德蒙反应、验证与放大事故及安抚开头；p320内嵌格蕾话音须译；p347是明确回忆再播放。",
+        "acknowledged_at": "2026-10-31T05:26:51.343127+00:00"
+      },
+      {
+        "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+        "start": 451,
+        "end": 780,
+        "total": 1110,
+        "chunk_sha256": "25d51f831c557ec2f3e926eab4565de07c8c4a683a0f675f0ffdf8c7a3a7d9d5",
+        "note": "已读事故安抚、解释、父女争执与校长汇报、翌日坚持搭档、岩弹实验与反冲伤师；p518/521动作内对白、p669明确冒号思想属于话音；其他回忆动作不加旁白。",
+        "acknowledged_at": "2026-10-31T05:27:19.835959+00:00"
+      }
+    ]
+  },
+  "progress": {},
+  "stages": {},
+  "issues": [],
+  "updated_at": "2026-10-31T05:27:19.835959+00:00",
+  "checkpoint_changes": []
+}

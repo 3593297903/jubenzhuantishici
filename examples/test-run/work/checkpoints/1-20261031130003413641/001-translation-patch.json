@@ -1,0 +1,141 @@
+{
+  "source_sha256": "71c54f8a53814e863b268df10ec27738e45640bbb73d07c72af93cbe94790d66",
+  "replacements": [
+    {
+      "id": "V001",
+      "location": "word/document.xml#p00003",
+      "start": 5,
+      "end": 8,
+      "before": "莉娅！",
+      "after": "Lia!"
+    },
+    {
+      "id": "V002",
+      "location": "word/document.xml#p00006",
+      "start": 4,
+      "end": 18,
+      "before": "克莱尔……你找我有什么事吗？",
+      "after": "Claire... did you need something?"
+    },
+    {
+      "id": "V003",
+      "location": "word/document.xml#p00008",
+      "start": 5,
+      "end": 15,
+      "before": "刚才，谢谢你救了我。",
+      "after": "Thank you for saving me back there."
+    },
+    {
+      "id": "V004",
+      "location": "word/document.xml#p00012",
+      "start": 5,
+      "end": 22,
+      "before": "其实，刚才我看见了一些奇怪的东西。",
+      "after": "Actually, I saw something strange back there."
+    },
+    {
+      "id": "V005",
+      "location": "word/document.xml#p00014",
+      "start": 4,
+      "end": 10,
+      "before": "奇怪的东西？",
+      "after": "Something strange?"
+    },
+    {
+      "id": "V006",
+      "location": "word/document.xml#p00015",
+      "start": 5,
+      "end": 37,
+      "before": "我们家族有一种遗传的能力，叫作观察之眼，可以看见魔法的魔力波动。",
+      "after": "Our family has an inherited ability called the Eye of Observation. It lets us see fluctuations in magical energy."
+    },
+    {
+      "id": "V007",
+      "location": "word/document.xml#p00017",
+      "start": 5,
+      "end": 31,
+      "before": "那个火球靠近我的时候，我看见它的魔力突然向里面收缩。",
+      "after": "When that fireball came near me, I saw its magic suddenly contract inward."
+    },
+    {
+      "id": "V008",
+      "location": "word/document.xml#p00019",
+      "start": 4,
+      "end": 7,
+      "before": "收缩？",
+      "after": "Contract?"
+    },
+    {
+      "id": "V009",
+      "location": "word/document.xml#p00021",
+      "start": 5,
+      "end": 33,
+      "before": "嗯。我觉得那个火球并没有真正消失，而是被你变得很小很小。",
+      "after": "Yeah. I don't think the fireball really disappeared. I think you made it really, really small."
+    },
+    {
+      "id": "V010",
+      "location": "word/document.xml#p00025",
+      "start": 4,
+      "end": 26,
+      "before": "可是……我一直以为，我只会让别人的魔法消失。",
+      "after": "But... I always thought all I could do was make other people's magic disappear."
+    },
+    {
+      "id": "V011",
+      "location": "word/document.xml#p00026",
+      "start": 5,
+      "end": 22,
+      "before": "所以我想，也许我们可以一起弄清楚。",
+      "after": "That's why I thought maybe we could figure it out together."
+    },
+    {
+      "id": "V012",
+      "location": "word/document.xml#p00028",
+      "start": 4,
+      "end": 10,
+      "before": "真的可以吗？",
+      "after": "We really can?"
+    },
+    {
+      "id": "V013",
+      "location": "word/document.xml#p00030",
+      "start": 5,
+      "end": 36,
+      "before": "当然。不过我们还要找格蕾老师帮忙，才能知道我看见的到底对不对。",
+      "after": "Of course. But we'll need Ms. Gray's help to find out if what I saw was right."
+    },
+    {
+      "id": "V014",
+      "location": "word/document.xml#p00034",
+      "start": 5,
+      "end": 28,
+      "before": "对了，莉娅，你愿意和我一起参加双人协作考核吗？",
+      "after": "By the way, Lia, would you be my partner in the paired magic assessment?"
+    },
+    {
+      "id": "V015",
+      "location": "word/document.xml#p00036",
+      "start": 4,
+      "end": 15,
+      "before": "你……你愿意和我组队？",
+      "after": "You... you want to team up with me?"
+    },
+    {
+      "id": "V016",
+      "location": "word/document.xml#p00038",
+      "start": 5,
+      "end": 15,
+      "before": "嗯！我想和你试一试。",
+      "after": "Yeah! I'd like to give it a try with you."
+    },
+    {
+      "id": "V017",
+      "location": "word/document.xml#p00041",
+      "start": 4,
+      "end": 11,
+      "before": "愿意！我愿意！",
+      "after": "Yes! I'd love to!"
+    }
+  ]
+}

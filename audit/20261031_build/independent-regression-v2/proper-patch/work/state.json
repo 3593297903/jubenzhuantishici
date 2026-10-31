@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-31T05:05:17.605008+00:00",
+  "revision": 3,
+  "input": {
+    "source": "E:\\shju\\audit\\20261031_build\\independent-regression-v2\\中文 路径（回归）.docx",
+    "copy": "input\\中文 路径（回归）.docx",
+    "sha256": "2bb4dccda54356be4614656dc35acfeccd34caeaa32d1a83b874014d194af0b0"
+  },
+  "resources": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ],
+  "stage": 2,
+  "reads": {
+    "1": [
+      {
+        "source_sha256": "2bb4dccda54356be4614656dc35acfeccd34caeaa32d1a83b874014d194af0b0",
+        "start": 1,
+        "end": 6,
+        "total": 6,
+        "chunk_sha256": "80cfe1eb7df6194462463eb262cd5bfdc85dcf0bd990503efe2263a40fb753a7",
+        "note": "微型fixture6段落实际已读；小青中文话音跨run，表格小白已有英语，动作与纸条保持。",
+        "acknowledged_at": "2026-10-31T05:05:18.640477+00:00"
+      }
+    ]
+  },
+  "progress": {},
+  "stages": {
+    "1": {
+      "status": "complete",
+      "upstream_sha256": "2bb4dccda54356be4614656dc35acfeccd34caeaa32d1a83b874014d194af0b0",
+      "artifacts": {
+        "deliverables\\01_完整英文话音剧本.txt": "d2005d76c9f2ee842af461f4d9bf73ffab5eda25d17f17721f6886c804b22ec5",
+        "deliverables\\01_完整英文话音剧本.docx": "9c1aa43804b63308ef2679dce6cc35b375db04ef3e61b92d4a53090f9d04de7d",
+        "work/translation-patch.json": "bc6af907ccc3f4ef5c6ba19237897044e49b42cf91ee6346e1740e47c379b4bd",
+        "work/stage1-scope-check.json": "bdfc8ba22e77d32b9501c2cf309c381e944fc18be2b834113c115f05352c2555",
+        "work\\voices-stage1.json": "36e64d8b28f5ed1479d6309a6b4373bd24065f93dbbcd4647b84c27311fa3417",
+        "work\\reviews\\1-20261031130519108804.json": "82a75e36dbaf556adcc3444b306cf20e9d7506107c0f05ed947b8b1274389b48"
+      },
+      "checks": {
+        "body_equal": true
+      },
+      "completed_at": "2026-10-31T05:05:19.110887+00:00"
+    }
+  },
+  "issues": [],
+  "updated_at": "2026-10-31T05:05:19.110887+00:00",
+  "checkpoint_changes": []
+}

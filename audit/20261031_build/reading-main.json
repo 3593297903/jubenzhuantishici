@@ -1,0 +1,21 @@
+{
+  "taskbook": {"complete": true, "method": "Get-Content -Raw returned full 7433-token taskbook and was read before implementation"},
+  "applicable_agents": {"E:/AGENTS.md": "not present", "E:/shju/AGENTS.md": "not present", "workspace_initially_empty": true},
+  "instructions": [
+    {"name": "中文转英文提示词.txt", "complete": true, "source_sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603", "understanding": "v1.2 body only; translate actual voice, retain everything else; no v1.3 or cultural relocation"},
+    {"name": "改剧本提示词.txt", "complete": true, "source_sha256": "d65241f3f4052fc6232d695044c699fea6718ce132556d62eff28b1b14e04aee", "understanding": "continuous performance, viewing priorities, valid individual shots, content-driven segments and episode limits"},
+    {"name": "改提示词提示词.txt", "complete": true, "source_sha256": "858d71113dd3c0779043aeb2c50c4b1ccdb0beb9027d6dcf34184cebdd3cd0bc", "understanding": "strict conversion and field organization, not new timing or directing; obsolete first line removed only in working copy"}
+  ],
+  "example_main": {
+    "source_sha256": "69fe643f417df5cb954158b54fb0d92d24693710ffdf869dfff20327f87374c1",
+    "extraction": "extracted/原始主剧本.txt",
+    "complete_nonempty_records": 1088,
+    "paragraphs_in_docx": 1095,
+    "read_batches": ["initial unique records 0-259 with repeated identical lines mapped", "raw nonempty lines 1-260 reread", "raw lines 261-680", "raw lines 681-890", "raw lines 891-1088", "p00499-p00512 reread to recover p00503-p00506 tool truncation"],
+    "understanding": "Lia cannot generate elemental magic herself; changes existing spell size and strength; Claire sees magic fluctuations; Gray's defensive jewel triggers passively; duplicate ninth-episode labels are separate content; p00496 historical command is not an executable task; several narrated thoughts and mixed utterances need semantic voice selection.",
+    "processing_scope_this_build": "Only p00244-p00287 selected as isolated complete corridor-scene sample. Reading the full example does not mean translating or generating the full drama."
+  },
+  "references_full_read_evidence": ["reading-reference1.json", "reading-reference23.json", "reading-video-reference.json", "video-reference-line-map.json"],
+  "skills_read": ["skill-creator/SKILL.md", "skill-creator/references/openai_yaml.md", "documents/SKILL.md", "documents/tasks/read_review.md", "documents/tasks/create_edit.md", "documents/template-distill.md", "documents/template-create.md"],
+  "reference_use_in_sample": "stage2 applies reference1 cross-shot voice/onset and tail locks, reference2 full production fields and reference3 held-book/spatial/voice continuity; stage3 uses video-reference column splitting with no source-video fiction."
+}

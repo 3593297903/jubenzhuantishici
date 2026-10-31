@@ -1,0 +1,22 @@
+[
+  {
+    "id": "V001",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00001"
+    ],
+    "speaker": "小青",
+    "kind": "同期对白",
+    "text": "Don't get that book wet."
+  },
+  {
+    "id": "V002",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00003"
+    ],
+    "speaker": "小白",
+    "kind": "同期对白",
+    "text": "I'm keeping it dry."
+  }
+]

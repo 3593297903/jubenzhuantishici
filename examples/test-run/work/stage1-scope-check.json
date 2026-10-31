@@ -1,0 +1,26 @@
+{
+  "source_sha256": "71c54f8a53814e863b268df10ec27738e45640bbb73d07c72af93cbe94790d66",
+  "selected_ranges": 17,
+  "selected_locations": [
+    "word/document.xml#p00003",
+    "word/document.xml#p00006",
+    "word/document.xml#p00008",
+    "word/document.xml#p00012",
+    "word/document.xml#p00014",
+    "word/document.xml#p00015",
+    "word/document.xml#p00017",
+    "word/document.xml#p00019",
+    "word/document.xml#p00021",
+    "word/document.xml#p00025",
+    "word/document.xml#p00026",
+    "word/document.xml#p00028",
+    "word/document.xml#p00030",
+    "word/document.xml#p00034",
+    "word/document.xml#p00036",
+    "word/document.xml#p00038",
+    "word/document.xml#p00041"
+  ],
+  "untouched_parts_preserved": true,
+  "output_sha256": "15353dad949084412e6278692db954df4ac9a7f119446fb9fa50a1fd0887cfd2",
+  "protected_text_preserved": true
+}

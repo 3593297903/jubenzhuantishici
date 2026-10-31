@@ -1,0 +1,123 @@
+{
+  "reference": "参考剧本2.docx",
+  "source_path": "C:\\Users\\Administrator\\.codex\\skills\\short-drama-script-to-video\\assets\\参考剧本2.docx",
+  "source_sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+  "total_records": 2029,
+  "read_ranges": [
+    {
+      "record_start": 1,
+      "record_end": 1000,
+      "paragraph_start": "p00000",
+      "paragraph_end": "p00999"
+    },
+    {
+      "record_start": 1001,
+      "record_end": 2029,
+      "paragraph_start": "p01000",
+      "paragraph_end": "p02028"
+    }
+  ],
+  "coverage": "全部2029条records依原顺序实际读取，含空白和末尾说明；未以提取成功代替阅读，未使用去重替代全文。",
+  "upstream_stage1": {
+    "path": "E:\\shju\\outputs\\魔法学院零分女孩_20261031\\deliverables\\01_完整英文话音剧本.txt",
+    "sha256": "f5c90013a8ee052e19ea0dff5036e332bb57660c6d4076fa4daec2585136fbdd",
+    "read_line_ranges": [
+      [
+        1,
+        400
+      ],
+      [
+        401,
+        800
+      ],
+      [
+        801,
+        1111
+      ]
+    ],
+    "complete": true
+  },
+  "stage2_instructions_read": [
+    "references/改剧本提示词.txt",
+    "references/material-index.md"
+  ],
+  "methods_to_apply": [
+    {
+      "locations": [
+        "p00010–p00038",
+        "p00138–p00156",
+        "p01323–p01349"
+      ],
+      "method": "每段分别展开人物、场景、道具和声音；必要服饰、手持及人物左右关系写全，使每段可以独立理解。"
+    },
+    {
+      "locations": [
+        "p00040–p00052",
+        "p00367–p00377"
+      ],
+      "method": "氛围栏目写材质、光线、环境声和表演基调；借字段展开方法，不迁移器材或画幅参数。"
+    },
+    {
+      "locations": [
+        "p00056–p00088",
+        "p00381–p00429",
+        "p01557–p01591"
+      ],
+      "method": "逐镜写时间、景别、机位、构图、运镜、实际动作、环境、声音、光效和可见结果；分清画面文字与真正朗读内容。"
+    },
+    {
+      "locations": [
+        "p01075–p01129",
+        "p01488–p01515"
+      ],
+      "method": "画面可保留听者并承接画外发声者，但对白类别和发声归属必须清楚，听者不代对口型。"
+    },
+    {
+      "locations": [
+        "p00503–p00580",
+        "p00883–p00951"
+      ],
+      "method": "观看重点可从人物转到关键时间或证据；本稿相应用于测试0、魔法收缩、岩弹倍数状态和担保签字的可见信息。"
+    }
+  ],
+  "conflicts_and_exclusions": [
+    {
+      "locations": [
+        "p00002",
+        "p00042",
+        "p00050"
+      ],
+      "conflict": "参考段≤30秒、16:9、24fps、4K及无旁白属于旧作品参数，不移植；本任务段4–15秒、集≤90秒，声音保留主稿类别。"
+    },
+    {
+      "locations": [
+        "p00116–p00120",
+        "p00309–p00313",
+        "p01889–p01891"
+      ],
+      "conflict": "这些所谓单镜包含多个独立机位或外景切换，是单镜藏多切反例；本任务须为真实切镜各设镜号。"
+    },
+    {
+      "locations": [
+        "p00142",
+        "p00250",
+        "p00861"
+      ],
+      "conflict": "保持前段或同前不能替代每段完整基础设定。"
+    },
+    {
+      "locations": [
+        "p01987–p02027"
+      ],
+      "conflict": "前情回播、结案卡片和犯罪故事的结尾方式不迁移；只借独立栏目与状态可见性。"
+    },
+    {
+      "locations": [
+        "p00000–p02028"
+      ],
+      "conflict": "不迁移最后一单的人名、事件、车牌、地理、犯罪事实、对白、拍摄设备和固定镜头配额。"
+    }
+  ],
+  "reviewer": "/root/translate_b",
+  "complete": true
+}

@@ -1,0 +1,3662 @@
+[
+  {
+    "id": "V00006",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00006:9-22"
+    ],
+    "speaker": "学生甲",
+    "kind": "同期对白",
+    "text": "That's her. She got a zero on the entrance magic test.",
+    "episode": 1,
+    "source_index": 6
+  },
+  {
+    "id": "V00007",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00007:5-18"
+    ],
+    "speaker": "学生乙",
+    "kind": "同期对白",
+    "text": "I heard she can make other people's magic stop working.",
+    "episode": 1,
+    "source_index": 7
+  },
+  {
+    "id": "V00008",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00008:5-17"
+    ],
+    "speaker": "学生甲",
+    "kind": "同期对白",
+    "text": "She can't even use magic. What good is that?",
+    "episode": 1,
+    "source_index": 8
+  },
+  {
+    "id": "V00014",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00014:4-42"
+    ],
+    "speaker": "考官",
+    "kind": "同期对白",
+    "text": "Lia, you scored full marks in your academic subjects and magic theory. Your total meets our admission requirements. Now we'll test your magic.",
+    "episode": 1,
+    "source_index": 14
+  },
+  {
+    "id": "V00018",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00018:4-27"
+    ],
+    "speaker": "考官",
+    "kind": "同期对白",
+    "text": "Release a little of your own magic into the testing port. Any kind will do.",
+    "episode": 1,
+    "source_index": 18
+  },
+  {
+    "id": "V00024",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00024:4-12"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Can I try again?",
+    "episode": 1,
+    "source_index": 24
+  },
+  {
+    "id": "V00025",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00025:4-11"
+    ],
+    "speaker": "考官",
+    "kind": "同期对白",
+    "text": "Of course. Take your time.",
+    "episode": 1,
+    "source_index": 25
+  },
+  {
+    "id": "V00031",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00031:4-14"
+    ],
+    "speaker": "考官",
+    "kind": "同期对白",
+    "text": "No magical energy output detected.",
+    "episode": 1,
+    "source_index": 31
+  },
+  {
+    "id": "V00033",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00033:4-10"
+    ],
+    "speaker": "学生",
+    "kind": "同期对白",
+    "text": "It really is zero...",
+    "episode": 1,
+    "source_index": 33
+  },
+  {
+    "id": "V00041",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00041:6-64"
+    ],
+    "speaker": "教务老师",
+    "kind": "同期对白",
+    "text": "Although your total score meets the admission requirements, you scored zero on the magic test. The academy will let you attend on a trial basis. But before you can formally enroll, you'll need a qualified guarantor.",
+    "episode": 2,
+    "source_index": 41
+  },
+  {
+    "id": "V00043",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00043:8-11"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Okay.",
+    "episode": 2,
+    "source_index": 43
+  },
+  {
+    "id": "V00044",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00044:6-46"
+    ],
+    "speaker": "教务老师",
+    "kind": "同期对白",
+    "text": "You can apply to a family or teacher willing to act as your guarantor. A qualified individual willing to take responsibility for your care and training can also do it.",
+    "episode": 2,
+    "source_index": 44
+  },
+  {
+    "id": "V00049",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00049:7-14"
+    ],
+    "speaker": "家族代表甲",
+    "kind": "同期对白",
+    "text": "Zero on the magic test?",
+    "episode": 2,
+    "source_index": 49
+  },
+  {
+    "id": "V00050",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00050:4-19"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I passed my academic subjects and theory.",
+    "episode": 2,
+    "source_index": 50
+  },
+  {
+    "id": "V00052",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00052:7-21"
+    ],
+    "speaker": "家族代表甲",
+    "kind": "同期对白",
+    "text": "We also have to consider a student's ability to cast spells.",
+    "episode": 2,
+    "source_index": 52
+  },
+  {
+    "id": "V00057",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00057:7-24"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "You're the child who can make other people's magic stop working?",
+    "episode": 2,
+    "source_index": 57
+  },
+  {
+    "id": "V00059",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00059:4-19"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Sometimes... But I never meant to hurt anyone.",
+    "episode": 2,
+    "source_index": 59
+  },
+  {
+    "id": "V00060",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00060:7-32"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "Our family has children here too. We can't take that risk.",
+    "episode": 2,
+    "source_index": 60
+  },
+  {
+    "id": "V00065",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00065:7-30"
+    ],
+    "speaker": "家族代表丙",
+    "kind": "同期对白",
+    "text": "We've already heard about your situation. I'm sorry. Please find someone else.",
+    "episode": 2,
+    "source_index": 65
+  },
+  {
+    "id": "V00071",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00071:6-22"
+    ],
+    "speaker": "教务老师",
+    "kind": "同期对白",
+    "text": "There's still a month until the deadline. Put the form away for now.",
+    "episode": 2,
+    "source_index": 71
+  },
+  {
+    "id": "V00084",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00084:6-34"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "All her guarantor applications have been returned. A few families have even asked the academy to suspend her classes.",
+    "episode": 3,
+    "source_index": 84
+  },
+  {
+    "id": "V00086",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00086:4-13"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Which school rule has she broken?",
+    "episode": 3,
+    "source_index": 86
+  },
+  {
+    "id": "V00087",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00087:6-37"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "None. They're worried she'll affect the other students and leave them unable to use magic ever again.",
+    "episode": 3,
+    "source_index": 87
+  },
+  {
+    "id": "V00089",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00089:4-24"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Her trial period isn't over. Let her attend her classes as usual for now.",
+    "episode": 3,
+    "source_index": 89
+  },
+  {
+    "id": "V00091",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00091:6-16"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "What if those families ask again?",
+    "episode": 3,
+    "source_index": 91
+  },
+  {
+    "id": "V00092",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00092:4-16"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Tell them these are the school rules. They can't be changed.",
+    "episode": 3,
+    "source_index": 92
+  },
+  {
+    "id": "V00094",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00094:4-38"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Also, if anyone privately attacks her with magic or uses it to test her, stop them immediately. If anything unusual happens, tell me right away.",
+    "episode": 3,
+    "source_index": 94
+  },
+  {
+    "id": "V00095",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00095:6-13"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "All right. I'll see to it.",
+    "episode": 3,
+    "source_index": 95
+  },
+  {
+    "id": "V00107",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00107:5-13"
+    ],
+    "speaker": "学生甲",
+    "kind": "同期对白",
+    "text": "She actually showed up for class.",
+    "episode": 4,
+    "source_index": 107
+  },
+  {
+    "id": "V00108",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00108:5-18"
+    ],
+    "speaker": "学生乙",
+    "kind": "同期对白",
+    "text": "Didn't they say she couldn't even find a guarantor?",
+    "episode": 4,
+    "source_index": 108
+  },
+  {
+    "id": "V00109",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00109:5-18"
+    ],
+    "speaker": "学生丙",
+    "kind": "同期对白",
+    "text": "She's only here on a trial basis. Let's see how long she lasts.",
+    "episode": 4,
+    "source_index": 109
+  },
+  {
+    "id": "V00125",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00125:4-7"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Quiet.",
+    "episode": 4,
+    "source_index": 125
+  },
+  {
+    "id": "V00132",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00132:4-22"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Next, we'll be doing a partner magic assessment.",
+    "episode": 5,
+    "source_index": 132
+  },
+  {
+    "id": "V00134",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00134:4-28"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "The assessment will mainly cover releasing and controlling magic, and how well you work together.",
+    "episode": 5,
+    "source_index": 134
+  },
+  {
+    "id": "V00136",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00136:4-21"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "You may start choosing your partners now.",
+    "episode": 5,
+    "source_index": 136
+  },
+  {
+    "id": "V00140",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00140:5-13"
+    ],
+    "speaker": "学生甲",
+    "kind": "同期对白",
+    "text": "Let's be partners!",
+    "episode": 5,
+    "source_index": 140
+  },
+  {
+    "id": "V00141",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00141:5-8"
+    ],
+    "speaker": "学生乙",
+    "kind": "同期对白",
+    "text": "Sure!",
+    "episode": 5,
+    "source_index": 141
+  },
+  {
+    "id": "V00147",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00147:4-20"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Um... Would you be my partner?",
+    "episode": 5,
+    "source_index": 147
+  },
+  {
+    "id": "V00149",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00149:5-16"
+    ],
+    "speaker": "女学生",
+    "kind": "同期对白",
+    "text": "Sorry, I already have a partner.",
+    "episode": 5,
+    "source_index": 149
+  },
+  {
+    "id": "V00151",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00151:4-8"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Okay...",
+    "episode": 5,
+    "source_index": 151
+  },
+  {
+    "id": "V00154",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00154:5-16"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "You're not thinking of teaming up with me, are you?",
+    "episode": 5,
+    "source_index": 154
+  },
+  {
+    "id": "V00156",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00156:5-34"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "You can't even cast the simplest spell. Am I supposed to do the whole assessment by myself?",
+    "episode": 5,
+    "source_index": 156
+  },
+  {
+    "id": "V00158",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00158:4-22"
+    ],
+    "speaker": "薇拉",
+    "kind": "同期对白",
+    "text": "Exactly. Who'd want to team up with a student who scored zero?",
+    "episode": 5,
+    "source_index": 158
+  },
+  {
+    "id": "V00165",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00165:4-14"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Who still needs a partner?",
+    "episode": 5,
+    "source_index": 165
+  },
+  {
+    "id": "V00172",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00172:4-24"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "We'll do some basic practice today. We'll finalize the pairs later.",
+    "episode": 5,
+    "source_index": 172
+  },
+  {
+    "id": "V00174",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00174:4-15"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Everyone, get ready to go to the practice field.",
+    "episode": 5,
+    "source_index": 174
+  },
+  {
+    "id": "V00185",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00185:4-22"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Today we'll practice releasing and controlling basic magic.",
+    "episode": 6,
+    "source_index": 185
+  },
+  {
+    "id": "V00187",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00187:4-21"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Watch where you're casting. Don't let your magic stray off target.",
+    "episode": 6,
+    "source_index": 187
+  },
+  {
+    "id": "V00194",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00194:4-19"
+    ],
+    "speaker": "薇拉",
+    "kind": "同期对白",
+    "text": "Viktor, show us your Fireball spell!",
+    "episode": 6,
+    "source_index": 194
+  },
+  {
+    "id": "V00196",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00196:5-12"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "That's easy.",
+    "episode": 6,
+    "source_index": 196
+  },
+  {
+    "id": "V00201",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00201:5-9"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "What?!",
+    "episode": 6,
+    "source_index": 201
+  },
+  {
+    "id": "V00205",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00205:5-7"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ah!",
+    "episode": 6,
+    "source_index": 205
+  },
+  {
+    "id": "V00210",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00210:4-7"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Watch out!",
+    "episode": 6,
+    "source_index": 210
+  },
+  {
+    "id": "V00223",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00223:4-15"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Claire, are you hurt?",
+    "episode": 6,
+    "source_index": 223
+  },
+  {
+    "id": "V00225",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00225:5-11"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "No, Ms. Grey.",
+    "episode": 6,
+    "source_index": 225
+  },
+  {
+    "id": "V00227",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00227:4-15"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia, was that you just now?",
+    "episode": 6,
+    "source_index": 227
+  },
+  {
+    "id": "V00229",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00229:4-21"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I... I just wanted that fireball to stop...",
+    "episode": 6,
+    "source_index": 229
+  },
+  {
+    "id": "V00239",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00239:5-25"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "My fireball just vanished! She must've messed with it!",
+    "episode": 7,
+    "source_index": 239
+  },
+  {
+    "id": "V00240",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00240:4-24"
+    ],
+    "speaker": "薇拉",
+    "kind": "同期对白",
+    "text": "I told you there was something weird about her. She can actually make other people's magic disappear.",
+    "episode": 7,
+    "source_index": 240
+  },
+  {
+    "id": "V00241",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00241:5-25"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "Who knows if she'll make our magical power disappear too!",
+    "episode": 7,
+    "source_index": 241
+  },
+  {
+    "id": "V00248",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00248:5-8"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia!",
+    "episode": 7,
+    "source_index": 248
+  },
+  {
+    "id": "V00251",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00251:4-18"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Claire... Did you need something?",
+    "episode": 7,
+    "source_index": 251
+  },
+  {
+    "id": "V00253",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00253:5-15"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Thank you for saving me back there.",
+    "episode": 7,
+    "source_index": 253
+  },
+  {
+    "id": "V00257",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00257:5-22"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Actually, I saw something strange back there.",
+    "episode": 7,
+    "source_index": 257
+  },
+  {
+    "id": "V00259",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00259:4-10"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Something strange?",
+    "episode": 7,
+    "source_index": 259
+  },
+  {
+    "id": "V00260",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00260:5-37"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "My family has an inherited ability called the Eye of Observation. It lets us see fluctuations in magical energy.",
+    "episode": 7,
+    "source_index": 260
+  },
+  {
+    "id": "V00262",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00262:5-31"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "When that fireball came toward me, I saw its magical energy suddenly shrink inward.",
+    "episode": 7,
+    "source_index": 262
+  },
+  {
+    "id": "V00264",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00264:4-7"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Shrink?",
+    "episode": 7,
+    "source_index": 264
+  },
+  {
+    "id": "V00266",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00266:5-33"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Yes. I don't think that fireball really disappeared. I think you made it really, really small.",
+    "episode": 7,
+    "source_index": 266
+  },
+  {
+    "id": "V00270",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00270:4-26"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "But... I always thought all I could do was make other people's magic disappear.",
+    "episode": 7,
+    "source_index": 270
+  },
+  {
+    "id": "V00271",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00271:5-22"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "That's why I thought maybe we could figure it out together.",
+    "episode": 7,
+    "source_index": 271
+  },
+  {
+    "id": "V00273",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00273:4-10"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Could we really?",
+    "episode": 7,
+    "source_index": 273
+  },
+  {
+    "id": "V00275",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00275:5-36"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Of course. But we'll need Ms. Grey's help to check whether what I saw is right.",
+    "episode": 7,
+    "source_index": 275
+  },
+  {
+    "id": "V00279",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00279:5-28"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Oh, Lia, would you take the partner magic assessment with me?",
+    "episode": 7,
+    "source_index": 279
+  },
+  {
+    "id": "V00281",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00281:4-15"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "You... You want to team up with me?",
+    "episode": 7,
+    "source_index": 281
+  },
+  {
+    "id": "V00283",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00283:5-15"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Yes! I'd like to try it with you.",
+    "episode": 7,
+    "source_index": 283
+  },
+  {
+    "id": "V00286",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00286:4-11"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Yes! I'd love to!",
+    "episode": 7,
+    "source_index": 286
+  },
+  {
+    "id": "V00294",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00294:4-27"
+    ],
+    "speaker": "侍从",
+    "kind": "同期对白",
+    "text": "Sir, there's something about Miss Claire I need to report.",
+    "episode": 7,
+    "source_index": 294
+  },
+  {
+    "id": "V00296",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00296:5-9"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "What is it?",
+    "episode": 7,
+    "source_index": 296
+  },
+  {
+    "id": "V00297",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00297:4-37"
+    ],
+    "speaker": "侍从",
+    "kind": "同期对白",
+    "text": "Today at the academy, Miss Claire chose a girl who scored zero on the magic test as her partner.",
+    "episode": 7,
+    "source_index": 297
+  },
+  {
+    "id": "V00299",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00299:5-8"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "What?",
+    "episode": 7,
+    "source_index": 299
+  },
+  {
+    "id": "V00300",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00300:4-24"
+    ],
+    "speaker": "侍从",
+    "kind": "同期对白",
+    "text": "The girl's name is Lia. She's still only attending the academy on a trial basis.",
+    "episode": 7,
+    "source_index": 300
+  },
+  {
+    "id": "V00308",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00308:5-28"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "Claire... You actually chose a girl with no magical power as your partner?",
+    "episode": 7,
+    "source_index": 308
+  },
+  {
+    "id": "V00314",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00314:5-46"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "The fire didn't disappear completely. I saw it get so small you couldn't see it with the naked eye, and its magical energy weakened too.",
+    "episode": 8,
+    "source_index": 314
+  },
+  {
+    "id": "V00320",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00320:33-45"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes, I can feel a little warmth.",
+    "episode": 8,
+    "source_index": 320
+  },
+  {
+    "id": "V00333",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00333:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "See? I can still use magic.",
+    "episode": 9,
+    "source_index": 333
+  },
+  {
+    "id": "V00347",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00347:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "See? I can still use magic.",
+    "episode": 10,
+    "source_index": 347
+  },
+  {
+    "id": "V00357",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00357:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "How did it get so big?!",
+    "episode": 10,
+    "source_index": 357
+  },
+  {
+    "id": "V00361",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00361:5-8"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia!",
+    "episode": 10,
+    "source_index": 361
+  },
+  {
+    "id": "V00363",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00363:4-12"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I... I just...",
+    "episode": 10,
+    "source_index": 363
+  },
+  {
+    "id": "V00366",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00366:4-13"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "What do I do... What do I do?!",
+    "episode": 10,
+    "source_index": 366
+  },
+  {
+    "id": "V00370",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00370:5-16"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ms. Grey! I can't hold it much longer!"
+  },
+  {
+    "id": "V00379",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00379:4-10"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Don't panic. Hold steady!"
+  },
+  {
+    "id": "V00381",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00381:4-18"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Claire, keep it pointed the same way for now. Listen to me."
+  },
+  {
+    "id": "V00387",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00387:4-23"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "There's no one over there. Fire it into the middle of that clearing!"
+  },
+  {
+    "id": "V00392",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00392:5-9"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Aah!"
+  },
+  {
+    "id": "V00402",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00402:4-7"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Get down!"
+  },
+  {
+    "id": "V00412",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00412:5-20"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "All I cast... was an ordinary fireball."
+  },
+  {
+    "id": "V00414",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00414:4-18"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia, did you make it bigger just now?"
+  },
+  {
+    "id": "V00422",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00422:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "What's wrong, Lia?"
+  },
+  {
+    "id": "V00425",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00425:4-20"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I don't know... I don't know what happened."
+  },
+  {
+    "id": "V00429",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00429:4-18"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I was trying to make it smaller..."
+  },
+  {
+    "id": "V00431",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00431:4-17"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I didn't know it would turn into that..."
+  },
+  {
+    "id": "V00438",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00438:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Are you hurt anywhere?"
+  },
+  {
+    "id": "V00440",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00440:4-16"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I almost hurt you..."
+  },
+  {
+    "id": "V00442",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00442:5-17"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "I'm not blaming you. I'm worried about you."
+  },
+  {
+    "id": "V00446",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00446:4-20"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "You don't have to explain right now. Let's get you feeling calm first."
+  },
+  {
+    "id": "V00448",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00448:4-13"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Look at me. Breathe slowly."
+  },
+  {
+    "id": "V00455",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00455:5-12"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Are you okay, Lia?"
+  },
+  {
+    "id": "V00459",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00459:4-15"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Just tell me what you remember."
+  },
+  {
+    "id": "V00462",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00462:7-18"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I think... I got distracted."
+  },
+  {
+    "id": "V00471",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00471:4-16"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "What were you thinking about when you got distracted?"
+  },
+  {
+    "id": "V00473",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00473:4-39"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I was thinking... she can still use magic. I didn't make her magical power disappear. Maybe I really can help Claire."
+  },
+  {
+    "id": "V00476",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00476:4-12"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I just looked at her for a second."
+  },
+  {
+    "id": "V00478",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00478:4-23"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Then she called out to me, and that was when I noticed how big the fireball had gotten."
+  },
+  {
+    "id": "V00480",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00480:4-19"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "But I wasn't thinking about making the fireball smaller anymore."
+  },
+  {
+    "id": "V00484",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00484:5-21"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "I wasn't using any more magical power. I kept it the same as before."
+  },
+  {
+    "id": "V00486",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00486:5-21"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "But it suddenly got stronger. That's why I almost lost control of it."
+  },
+  {
+    "id": "V00490",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00490:4-30"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "It looks like you may be able to do more than make magic smaller. You can make it bigger, too."
+  },
+  {
+    "id": "V00492",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00492:4-34"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Your ability was still affecting the fireball when you got distracted. That may have been when your control slipped."
+  },
+  {
+    "id": "V00494",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00494:4-22"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "But I really don't know how I made it bigger."
+  },
+  {
+    "id": "V00497",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00497:4-22"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Then let's write that down for now. We can take our time figuring out why later."
+  },
+  {
+    "id": "V00501",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00501:4-19"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Rest for today. We'll look for a way tomorrow."
+  },
+  {
+    "id": "V00505",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00505:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "We'll do it together again tomorrow."
+  },
+  {
+    "id": "V00510",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00510:4-6"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Okay."
+  },
+  {
+    "id": "V00518",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00518:31-56"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "Claire, I hear you chose that girl who scored zero on the magic test as your partner?"
+  },
+  {
+    "id": "V00519",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00519:5-11"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Yes, Father."
+  },
+  {
+    "id": "V00521",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00521:19-62"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "You're an Ashford, and you've inherited our family's Eye of Observation. Why would you team up with a girl who can't even use magic?"
+  },
+  {
+    "id": "V00523",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00523:5-21"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "But Father, Lia isn't what you think she is."
+  },
+  {
+    "id": "V00524",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00524:5-46"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "Whatever she's like, she's a student who scored zero on the magic test. You're one of this family's heirs. What will people think?"
+  },
+  {
+    "id": "V00526",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00526:5-17"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "She saved me, and I believe in her."
+  },
+  {
+    "id": "V00528",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00528:5-20"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "Enough! I order you to choose a different partner tomorrow."
+  },
+  {
+    "id": "V00529",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00529:5-16"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "But I already promised Lia."
+  },
+  {
+    "id": "V00532",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00532:9-27"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "Claire! You'd defy me for that zero-score girl?"
+  },
+  {
+    "id": "V00534",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00534:5-25"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Father, I've made up my mind! I'm teaming up with Lia!"
+  },
+  {
+    "id": "V00535",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00535:5-21"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "Then don't expect me to fix things for you if something goes wrong!"
+  },
+  {
+    "id": "V00537",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00537:5-10"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "I won't!"
+  },
+  {
+    "id": "V00543",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00543:4-24"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Headmaster, we've made a new discovery about Lia's ability."
+  },
+  {
+    "id": "V00545",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00545:4-9"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "What have you discovered?"
+  },
+  {
+    "id": "V00546",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00546:4-32"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia doesn't make other people's magic fail or disappear. She can make it smaller."
+  },
+  {
+    "id": "V00548",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00548:4-7"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Smaller?"
+  },
+  {
+    "id": "V00549",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00549:4-57"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes. She can shrink magic until ordinary people can't see it with the naked eye. That's why everyone, including Lia herself, thought it had disappeared. But it's actually still there."
+  },
+  {
+    "id": "V00553",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00553:4-21"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "But we discovered something else today, too."
+  },
+  {
+    "id": "V00555",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00555:4-8"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "What is it?"
+  },
+  {
+    "id": "V00556",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00556:4-28"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "It seems Lia can do more than make magic smaller... She can make it bigger, too."
+  },
+  {
+    "id": "V00558",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00558:4-17"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "What?! She can make magic bigger, too?"
+  },
+  {
+    "id": "V00559",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00559:4-36"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes. During training today, she accidentally made an ordinary fireball Claire had cast ten times its original size."
+  },
+  {
+    "id": "V00560",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00560:4-8"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Ten times?!"
+  },
+  {
+    "id": "V00561",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00561:4-38"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "In the end, we had no choice but to fire it into a clearing. It had ten times the power, too. Fortunately, no one was hurt."
+  },
+  {
+    "id": "V00566",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00566:4-18"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Grey, don't tell anyone else about this for now."
+  },
+  {
+    "id": "V00567",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00567:4-7"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Headmaster?"
+  },
+  {
+    "id": "V00568",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00568:4-33"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "We still don't fully understand Lia's ability. If word gets out now, it'll only cause more trouble."
+  },
+  {
+    "id": "V00570",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00570:4-34"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Keep observing her. See just how far her ability can go. But make sure you stay safe."
+  },
+  {
+    "id": "V00571",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00571:4-10"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Understood, Headmaster."
+  },
+  {
+    "id": "V00583",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00583:5-14"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "Why is she still sitting here?"
+  },
+  {
+    "id": "V00584",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00584:4-22"
+    ],
+    "speaker": "薇拉",
+    "kind": "同期对白",
+    "text": "Who knows? She can't even find a guarantor, anyway."
+  },
+  {
+    "id": "V00589",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00589:5-27"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "Claire, you're not really still going to team up with that zero-score girl, are you?"
+  },
+  {
+    "id": "V00591",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00591:4-30"
+    ],
+    "speaker": "薇拉",
+    "kind": "同期对白",
+    "text": "You're an Ashford. Aren't you afraid you'll embarrass your family by teaming up with her?"
+  },
+  {
+    "id": "V00596",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00596:5-12"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Good morning, Lia."
+  },
+  {
+    "id": "V00598",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00598:4-12"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Good morning, Claire."
+  },
+  {
+    "id": "V00605",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00605:4-13"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Claire, what's wrong?"
+  },
+  {
+    "id": "V00607",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00607:5-11"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Huh? What's wrong?"
+  },
+  {
+    "id": "V00608",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00608:4-23"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "You look like something's on your mind. Did something happen?"
+  },
+  {
+    "id": "V00611",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00611:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "It's nothing. Don't worry."
+  },
+  {
+    "id": "V00614",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00614:4-18"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Then... are we still practicing together today?"
+  },
+  {
+    "id": "V00616",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00616:5-9"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Of course."
+  },
+  {
+    "id": "V00617",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00617:4-8"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Really?"
+  },
+  {
+    "id": "V00619",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00619:5-22"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Didn't we already agree to be partners?"
+  },
+  {
+    "id": "V00621",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00621:4-6"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Yeah!"
+  },
+  {
+    "id": "V00629",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00629:4-24"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "That fireball was too dangerous last time. Today we'll use a different spell."
+  },
+  {
+    "id": "V00631",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00631:4-25"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "This time, I'll cast and control the magic. Claire will observe."
+  },
+  {
+    "id": "V00635",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00635:4-49"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "This is the most basic Rock Bolt spell. Lia, try to remember how you made the fireball bigger last time. This time, our goal is to make it bigger."
+  },
+  {
+    "id": "V00637",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00637:4-10"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Okay, Ms. Grey."
+  },
+  {
+    "id": "V00645",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00645:5-11"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "It got smaller again."
+  },
+  {
+    "id": "V00647",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00647:4-12"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Why did it get smaller again..."
+  },
+  {
+    "id": "V00650",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00650:4-13"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "It's all right. Try again."
+  },
+  {
+    "id": "V00655",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00655:4-20"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Ms. Grey, I'm trying so hard to remember..."
+  },
+  {
+    "id": "V00656",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00656:4-33"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Don't rush. You did it without meaning to before. We still need to take our time figuring out why it happened."
+  },
+  {
+    "id": "V00662",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00662:4-14"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Ms. Grey, I'd like to try again."
+  },
+  {
+    "id": "V00664",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00664:4-6"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "All right."
+  },
+  {
+    "id": "V00669",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00669:0-46"
+    ],
+    "speaker": "莉娅",
+    "kind": "内心独白",
+    "text": "Since it happened before because I wanted to help Claire practice her magic, this time I'll try helping Ms. Grey practice hers and make her rock bolt stronger."
+  },
+  {
+    "id": "V00674",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00674:9-20"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ms. Grey! It's really getting bigger this time!"
+  },
+  {
+    "id": "V00683",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00683:5-9"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ten times!"
+  },
+  {
+    "id": "V00685",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00685:4-13"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "It really worked..."
+  },
+  {
+    "id": "V00689",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00689:5-10"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Twenty times!"
+  },
+  {
+    "id": "V00693",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00693:5-14"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ms. Grey, your hand is shaking!"
+  },
+  {
+    "id": "V00695",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00695:4-11"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I can still hold it."
+  },
+  {
+    "id": "V00697",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00697:4-14"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia, don't stop. Keep going!"
+  },
+  {
+    "id": "V00704",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00704:5-15"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Thirty times... forty times..."
+  },
+  {
+    "id": "V00706",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00706:9-14"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Fifty times!"
+  },
+  {
+    "id": "V00711",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00711:4-16"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "No... I can't hold it much longer!"
+  },
+  {
+    "id": "V00713",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00713:4-7"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Ms. Grey!"
+  },
+  {
+    "id": "V00716",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00716:4-18"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Get back! I'm going to fire it!"
+  },
+  {
+    "id": "V00740",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00740:8-13"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Ms. Grey!",
+    "episode": 17,
+    "source_index": 740
+  },
+  {
+    "id": "V00741",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00741:5-8"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ms. Grey!",
+    "episode": 17,
+    "source_index": 741
+  },
+  {
+    "id": "V00750",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00750:4-13"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Ms. Grey! How are you feeling?",
+    "episode": 18,
+    "source_index": 750
+  },
+  {
+    "id": "V00752",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00752:5-15"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ms. Grey, are you hurt?",
+    "episode": 18,
+    "source_index": 752
+  },
+  {
+    "id": "V00754",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00754:4-23"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I'm all right... Don't help me up yet. Just give me a moment.",
+    "episode": 18,
+    "source_index": 754
+  },
+  {
+    "id": "V00757",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00757:4-12"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I'm sorry, Ms. Grey...",
+    "episode": 18,
+    "source_index": 757
+  },
+  {
+    "id": "V00759",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00759:4-18"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I didn't know the rock bolt would get so big...",
+    "episode": 18,
+    "source_index": 759
+  },
+  {
+    "id": "V00761",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00761:4-17"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "It's my fault you got hurt...",
+    "episode": 18,
+    "source_index": 761
+  },
+  {
+    "id": "V00765",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00765:4-47"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia, the protective gem absorbed the first impact, so I haven't suffered any serious harm. Don't blame yourself.",
+    "episode": 18,
+    "source_index": 765
+  },
+  {
+    "id": "V00767",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00767:4-23"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I'm the one who told you to keep going. I thought I could still control it.",
+    "episode": 18,
+    "source_index": 767
+  },
+  {
+    "id": "V00769",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00769:4-17"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "It looks like I underestimated your ability, too.",
+    "episode": 18,
+    "source_index": 769
+  },
+  {
+    "id": "V00774",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00774:5-30"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Ms. Grey... was that really the same rock bolt you cast at the start?",
+    "episode": 18,
+    "source_index": 774
+  },
+  {
+    "id": "V00776",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00776:4-15"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes. I was maintaining it the whole time.",
+    "episode": 18,
+    "source_index": 776
+  },
+  {
+    "id": "V00777",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00777:5-29"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "But it got so big that even I couldn't make out the changes in its magic anymore.",
+    "episode": 18,
+    "source_index": 777
+  },
+  {
+    "id": "V00779",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00779:4-32"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "It seems that when Lia changes a spell's size, its power increases by the same factor.",
+    "episode": 18,
+    "source_index": 779
+  },
+  {
+    "id": "V00784",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00784:7-20"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Do I really have that much magical power...?",
+    "episode": 18,
+    "source_index": 784
+  },
+  {
+    "id": "V00786",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00786:5-17"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia, you really did it.",
+    "episode": 18,
+    "source_index": 786
+  },
+  {
+    "id": "V00789",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00789:4-34"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes. Judging by that, you seem to have magical power. It's just different from the kind most people use.",
+    "episode": 18,
+    "source_index": 789
+  },
+  {
+    "id": "V00792",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00792:4-22"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I'm really all right, but that's enough training for today.",
+    "episode": 18,
+    "source_index": 792
+  },
+  {
+    "id": "V00794",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00794:4-21"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "We'll have to rethink how we train from here on.",
+    "episode": 18,
+    "source_index": 794
+  },
+  {
+    "id": "V00795",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00795:4-20"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Ms. Grey... will I still be allowed to practice?",
+    "episode": 18,
+    "source_index": 795
+  },
+  {
+    "id": "V00797",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00797:4-28"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Of course. But until we find a safe way, we can't take risks like this again.",
+    "episode": 18,
+    "source_index": 797
+  },
+  {
+    "id": "V00809",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00809:4-33"
+    ],
+    "speaker": "校医",
+    "kind": "同期对白",
+    "text": "Luckily, the protective gem absorbed most of the impact. Otherwise, your injuries could have been much worse.",
+    "episode": 19,
+    "source_index": 809
+  },
+  {
+    "id": "V00811",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00811:4-12"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I understand. Thank you.",
+    "episode": 19,
+    "source_index": 811
+  },
+  {
+    "id": "V00812",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00812:4-25"
+    ],
+    "speaker": "校医",
+    "kind": "同期对白",
+    "text": "Try to rest for the next couple of days. No intensive magic training for now.",
+    "episode": 19,
+    "source_index": 812
+  },
+  {
+    "id": "V00818",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00818:4-25"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Headmaster, we made more progress with Lia's ability today.",
+    "episode": 19,
+    "source_index": 818
+  },
+  {
+    "id": "V00820",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00820:4-9"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "What progress?",
+    "episode": 19,
+    "source_index": 820
+  },
+  {
+    "id": "V00821",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00821:4-18"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "This time, she deliberately made a spell bigger.",
+    "episode": 19,
+    "source_index": 821
+  },
+  {
+    "id": "V00823",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00823:4-17"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "She can make magic bigger on purpose now?",
+    "episode": 19,
+    "source_index": 823
+  },
+  {
+    "id": "V00824",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00824:4-23"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes. But she still can't precisely control how much it grows.",
+    "episode": 19,
+    "source_index": 824
+  },
+  {
+    "id": "V00826",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00826:4-52"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Today, I used an earth-magic Rock Bolt spell for the experiment. It started out as an ordinary-sized rock bolt, but under Lia's influence, it eventually grew to fifty times its size.",
+    "episode": 19,
+    "source_index": 826
+  },
+  {
+    "id": "V00828",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00828:4-9"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Fifty times?!",
+    "episode": 19,
+    "source_index": 828
+  },
+  {
+    "id": "V00829",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00829:4-31"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes. In the end, even I couldn't control it, so I had to launch it toward the distant woods.",
+    "episode": 19,
+    "source_index": 829
+  },
+  {
+    "id": "V00831",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00831:4-27"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "The recoil from launching it threw me backward, and my protective gem shattered.",
+    "episode": 19,
+    "source_index": 831
+  },
+  {
+    "id": "V00833",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00833:4-9"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Were you hurt?",
+    "episode": 19,
+    "source_index": 833
+  },
+  {
+    "id": "V00834",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00834:4-24"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Nothing serious, but the training ground was badly damaged.",
+    "episode": 19,
+    "source_index": 834
+  },
+  {
+    "id": "V00838",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00838:4-25"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Grey, did you record everything that happened during this training session?",
+    "episode": 19,
+    "source_index": 838
+  },
+  {
+    "id": "V00839",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00839:4-10"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Yes, Headmaster.",
+    "episode": 19,
+    "source_index": 839
+  },
+  {
+    "id": "V00840",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00840:4-32"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Keep those records safe for now. Don't let her try magic that powerful again without careful consideration.",
+    "episode": 19,
+    "source_index": 840
+  },
+  {
+    "id": "V00841",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00841:4-7"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Understood.",
+    "episode": 19,
+    "source_index": 841
+  },
+  {
+    "id": "V00848",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00848:7-25"
+    ],
+    "speaker": "工作人员甲",
+    "kind": "同期对白",
+    "text": "Was all this... really caused by an ordinary magic training session?",
+    "episode": 19,
+    "source_index": 848
+  },
+  {
+    "id": "V00850",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00850:7-18"
+    ],
+    "speaker": "工作人员乙",
+    "kind": "同期对白",
+    "text": "I heard Ms. Grey was injured, too.",
+    "episode": 19,
+    "source_index": 850
+  },
+  {
+    "id": "V00856",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00856:5-20"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "Did you hear? The woods out back were destroyed!",
+    "episode": 19,
+    "source_index": 856
+  },
+  {
+    "id": "V00857",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00857:4-28"
+    ],
+    "speaker": "薇拉",
+    "kind": "同期对白",
+    "text": "I also heard Ms. Grey got hurt. That zero-score girl did it!",
+    "episode": 19,
+    "source_index": 857
+  },
+  {
+    "id": "V00858",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00858:5-17"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "I told you she was a freak!",
+    "episode": 19,
+    "source_index": 858
+  },
+  {
+    "id": "V00866",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00866:5-24"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "You don't even know what happened, so stop making things up!",
+    "episode": 19,
+    "source_index": 866
+  },
+  {
+    "id": "V00867",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00867:5-22"
+    ],
+    "speaker": "维克托",
+    "kind": "同期对白",
+    "text": "But the teacher got hurt and the woods were destroyed. That's true, isn't it?",
+    "episode": 19,
+    "source_index": 867
+  },
+  {
+    "id": "V00873",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00873:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia, don't listen to them.",
+    "episode": 19,
+    "source_index": 873
+  },
+  {
+    "id": "V00878",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00878:6-20"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "Headmaster, the board of governors has sent a notice.",
+    "episode": 19,
+    "source_index": 878
+  },
+  {
+    "id": "V00881",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00881:6-37"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "Several families have lodged protests. They believe this ability is too dangerous and want the academy to deal with it as soon as possible.",
+    "episode": 19,
+    "source_index": 881
+  },
+  {
+    "id": "V00883",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00883:4-9"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "I see.",
+    "episode": 19,
+    "source_index": 883
+  },
+  {
+    "id": "V00898",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00898:4-20"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Grey, there's something I think you should know now.",
+    "episode": 20,
+    "source_index": 898
+  },
+  {
+    "id": "V00900",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00900:4-11"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "What is it, Headmaster?",
+    "episode": 20,
+    "source_index": 900
+  },
+  {
+    "id": "V00904",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00904:4-8"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "That's...",
+    "episode": 20,
+    "source_index": 904
+  },
+  {
+    "id": "V00906",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00906:4-18"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Isn't that the mentor who taught me back then?",
+    "episode": 20,
+    "source_index": 906
+  },
+  {
+    "id": "V00910",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00910:4-19"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Headmaster, why have you brought out her photograph all of a sudden?",
+    "episode": 20,
+    "source_index": 910
+  },
+  {
+    "id": "V00912",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00912:4-16"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Grey, she's Lia's mother.",
+    "episode": 20,
+    "source_index": 912
+  },
+  {
+    "id": "V00914",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00914:4-8"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "What?!",
+    "episode": 20,
+    "source_index": 914
+  },
+  {
+    "id": "V00916",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00916:4-16"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia... is her daughter?",
+    "episode": 20,
+    "source_index": 916
+  },
+  {
+    "id": "V00917",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00917:4-7"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Yes.",
+    "episode": 20,
+    "source_index": 917
+  },
+  {
+    "id": "V00920",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00920:4-16"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "But she suddenly disappeared back then...",
+    "episode": 20,
+    "source_index": 920
+  },
+  {
+    "id": "V00922",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00922:4-34"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I tried to find her so many times, but I never could. Eventually, no one even knew where she'd gone.",
+    "episode": 20,
+    "source_index": 922
+  },
+  {
+    "id": "V00925",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00925:4-18"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Because she never left the academy back then.",
+    "episode": 20,
+    "source_index": 925
+  },
+  {
+    "id": "V00927",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00927:4-9"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "What do you mean?",
+    "episode": 20,
+    "source_index": 927
+  },
+  {
+    "id": "V00928",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00928:4-25"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "She died in that major magical accident all those years ago.",
+    "episode": 20,
+    "source_index": 928
+  },
+  {
+    "id": "V00930",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00930:4-10"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "She died...?",
+    "episode": 20,
+    "source_index": 930
+  },
+  {
+    "id": "V00932",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00932:4-30"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "But Headmaster, didn't the academy say she'd been dismissed for breaking the rules and had left?",
+    "episode": 20,
+    "source_index": 932
+  },
+  {
+    "id": "V00934",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00934:4-59"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "The accident involved a project overseen by several major magical families. To protect the families' reputations, the board of governors ruled that her unauthorized spellcasting had caused the accident and dismissed her afterward.",
+    "episode": 20,
+    "source_index": 934
+  },
+  {
+    "id": "V00935",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00935:4-45"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "They sealed the detailed accident records. All they announced publicly was her dismissal and departure. They never revealed that she'd died.",
+    "episode": 20,
+    "source_index": 935
+  },
+  {
+    "id": "V00937",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00937:4-28"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "So... all these years, I've been looking for someone who was already dead?",
+    "episode": 20,
+    "source_index": 937
+  },
+  {
+    "id": "V00942",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00942:4-19"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Then how did you know Lia was her daughter?",
+    "episode": 20,
+    "source_index": 942
+  },
+  {
+    "id": "V00947",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00947:5-15"
+    ],
+    "speaker": "女导师",
+    "kind": "同期对白",
+    "text": "My daughter... Lia...",
+    "episode": 20,
+    "source_index": 947
+  },
+  {
+    "id": "V00948",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00948:6-22"
+    ],
+    "speaker": "年轻校长",
+    "kind": "同期对白",
+    "text": "Don't try to talk. I've already sent for help!",
+    "episode": 20,
+    "source_index": 948
+  },
+  {
+    "id": "V00950",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00950:5-23"
+    ],
+    "speaker": "女导师",
+    "kind": "同期对白",
+    "text": "She has... an ancient form of magic... lost long ago...",
+    "episode": 20,
+    "source_index": 950
+  },
+  {
+    "id": "V00953",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00953:5-16"
+    ],
+    "speaker": "女导师",
+    "kind": "同期对白",
+    "text": "Please... look after her for me...",
+    "episode": 20,
+    "source_index": 953
+  },
+  {
+    "id": "V00954",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00954:6-20"
+    ],
+    "speaker": "年轻校长",
+    "kind": "同期对白",
+    "text": "I promise! I'll make sure she's well cared for!",
+    "episode": 20,
+    "source_index": 954
+  },
+  {
+    "id": "V00961",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00961:4-22"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "So you knew all along that Lia had special magic?",
+    "episode": 20,
+    "source_index": 961
+  },
+  {
+    "id": "V00962",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00962:4-30"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Yes. But her mother never had the chance to tell me exactly what kind of magic it was.",
+    "episode": 20,
+    "source_index": 962
+  },
+  {
+    "id": "V00965",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00965:4-29"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "I wasn't the headmaster back then. I saw her use up all her magical power to protect the students.",
+    "episode": 20,
+    "source_index": 965
+  },
+  {
+    "id": "V00966",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00966:4-35"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "But by the time I got there, the accident had already happened. I didn't see how the magic first went out of control.",
+    "episode": 20,
+    "source_index": 966
+  },
+  {
+    "id": "V00968",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00968:4-35"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "I tried to investigate afterward, but the original records had been sealed, and I could never find the key evidence.",
+    "episode": 20,
+    "source_index": 968
+  },
+  {
+    "id": "V00969",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00969:4-35"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Even after I became headmaster, my testimony alone wasn't enough to overturn the official findings.",
+    "episode": 20,
+    "source_index": 969
+  },
+  {
+    "id": "V00971",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00971:4-17"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "So... she was Lia's mother.",
+    "episode": 20,
+    "source_index": 971
+  },
+  {
+    "id": "V00980",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00980:5-19"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia, don't worry. I'll be right there with you.",
+    "episode": 21,
+    "source_index": 980
+  },
+  {
+    "id": "V00982",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00982:4-20"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "But... what if they make me leave the academy?",
+    "episode": 21,
+    "source_index": 982
+  },
+  {
+    "id": "V00985",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00985:4-31"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia, don't be afraid. We'll give them a clear explanation of today's events.",
+    "episode": 21,
+    "source_index": 985
+  },
+  {
+    "id": "V00993",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00993:6-51"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "This safety review will focus on the serious incident in which Lia's magic went out of control during training, and whether she can remain at the academy.",
+    "episode": 21,
+    "source_index": 993
+  },
+  {
+    "id": "V00996",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00996:4-14"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Everyone, the review is now in session.",
+    "episode": 21,
+    "source_index": 996
+  },
+  {
+    "id": "V00999",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00999:7-44"
+    ],
+    "speaker": "家族代表甲",
+    "kind": "同期对白",
+    "text": "Headmaster, this child can't even pass the most basic magical power test, yet now she can enlarge an ordinary rock bolt fiftyfold!",
+    "episode": 21,
+    "source_index": 999
+  },
+  {
+    "id": "V01001",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01001:7-45"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "The training ground was badly damaged, and even her supervising teacher was injured. How can a student like this be allowed to stay at the academy?",
+    "episode": 21,
+    "source_index": 1001
+  },
+  {
+    "id": "V01003",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01003:5-25"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "What if, next time, it's another student who gets hurt instead of a teacher?",
+    "episode": 21,
+    "source_index": 1003
+  },
+  {
+    "id": "V01008",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01008:4-27"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Grey, you were supervising her at the time. Explain how the accident happened.",
+    "episode": 21,
+    "source_index": 1008
+  },
+  {
+    "id": "V01010",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01010:4-34"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I cast and controlled the rock bolt. Lia was only trying to enlarge it as I had asked.",
+    "episode": 21,
+    "source_index": 1010
+  },
+  {
+    "id": "V01012",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01012:4-28"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "When I noticed the spell's power was still increasing, I told her to keep going anyway.",
+    "episode": 21,
+    "source_index": 1012
+  },
+  {
+    "id": "V01013",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01013:7-22"
+    ],
+    "speaker": "家族代表甲",
+    "kind": "同期对白",
+    "text": "So even you can't control her ability?",
+    "episode": 21,
+    "source_index": 1013
+  },
+  {
+    "id": "V01014",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01014:4-34"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I overestimated my own control. As her supervising teacher, I share responsibility for this accident.",
+    "episode": 21,
+    "source_index": 1014
+  },
+  {
+    "id": "V01018",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01018:5-13"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "I was there, too!",
+    "episode": 21,
+    "source_index": 1018
+  },
+  {
+    "id": "V01020",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01020:5-34"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia didn't damage the training ground on purpose. She was following Ms. Grey's instructions the whole time.",
+    "episode": 21,
+    "source_index": 1020
+  },
+  {
+    "id": "V01021",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01021:7-21"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "But the danger she caused was real.",
+    "episode": 21,
+    "source_index": 1021
+  },
+  {
+    "id": "V01024",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01024:4-36"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "That's why we've already suspended intensive training, and we'll develop a new, safe teaching method.",
+    "episode": 21,
+    "source_index": 1024
+  },
+  {
+    "id": "V01027",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01027:6-27"
+    ],
+    "speaker": "教务主任",
+    "kind": "同期对白",
+    "text": "In addition, Lia still has no confirmed guarantor for her care and training.",
+    "episode": 21,
+    "source_index": 1027
+  },
+  {
+    "id": "V01028",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01028:7-23"
+    ],
+    "speaker": "家族代表甲",
+    "kind": "同期对白",
+    "text": "Our family will not take that risk on her behalf.",
+    "episode": 21,
+    "source_index": 1028
+  },
+  {
+    "id": "V01029",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01029:7-13"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "Neither will ours.",
+    "episode": 21,
+    "source_index": 1029
+  },
+  {
+    "id": "V01030",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01030:5-20"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "The Ashford family will not provide a guarantee, either.",
+    "episode": 21,
+    "source_index": 1030
+  },
+  {
+    "id": "V01034",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01034:4-36"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "If no qualified person is willing to act as guarantor, academy rules will not allow Lia to remain here.",
+    "episode": 21,
+    "source_index": 1034
+  },
+  {
+    "id": "V01040",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01040:4-7"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Headmaster.",
+    "episode": 21,
+    "source_index": 1040
+  },
+  {
+    "id": "V01043",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01043:4-21"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "If she needs someone to act as guarantor, I'll do it.",
+    "episode": 21,
+    "source_index": 1043
+  },
+  {
+    "id": "V01051",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01051:7-23"
+    ],
+    "speaker": "家族代表甲",
+    "kind": "同期对白",
+    "text": "Ms. Grey, do you realize what you're saying?",
+    "episode": 22,
+    "source_index": 1051
+  },
+  {
+    "id": "V01053",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01053:4-36"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I do. I'm willing to become Lia's guardian and take responsibility for her education and safety from now on.",
+    "episode": 22,
+    "source_index": 1053
+  },
+  {
+    "id": "V01055",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01055:5-26"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "You've already been injured by her magic, and you still want to act as her guarantor?",
+    "episode": 22,
+    "source_index": 1055
+  },
+  {
+    "id": "V01057",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01057:4-32"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Precisely because I'm her teacher, I know how much she still needs someone to teach her properly.",
+    "episode": 22,
+    "source_index": 1057
+  },
+  {
+    "id": "V01059",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01059:7-29"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "But what if her magic goes out of control again? Who will take responsibility?",
+    "episode": 22,
+    "source_index": 1059
+  },
+  {
+    "id": "V01061",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01061:4-46"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "I'll personally oversee her training from now on. Until she can reliably control her ability, there will be no more intensive magic amplification experiments.",
+    "episode": 22,
+    "source_index": 1061
+  },
+  {
+    "id": "V01063",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01063:4-54"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "If another serious magical accident occurs under my supervision, I'm willing to resign from my teaching position, leave the Royal Magic Academy, and accept the responsibility that falls to me.",
+    "episode": 22,
+    "source_index": 1063
+  },
+  {
+    "id": "V01070",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01070:4-17"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Lia, may I have the guarantee form?",
+    "episode": 22,
+    "source_index": 1070
+  },
+  {
+    "id": "V01072",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01072:4-19"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Ms. Grey... are you really willing to act as my guarantor?",
+    "episode": 22,
+    "source_index": 1072
+  },
+  {
+    "id": "V01074",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01074:4-7"
+    ],
+    "speaker": "格蕾",
+    "kind": "同期对白",
+    "text": "Of course.",
+    "episode": 22,
+    "source_index": 1074
+  },
+  {
+    "id": "V01081",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01081:4-48"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Under academy rules, a qualified member of the teaching staff may become a student's guardian. Lia can now stay here officially. Does anyone still object?",
+    "episode": 22,
+    "source_index": 1081
+  },
+  {
+    "id": "V01083",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01083:7-26"
+    ],
+    "speaker": "家族代表甲",
+    "kind": "同期对白",
+    "text": "Since she's willing to take responsibility... I have no further objections.",
+    "episode": 22,
+    "source_index": 1083
+  },
+  {
+    "id": "V01085",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01085:7-19"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "But there must be strict safety restrictions.",
+    "episode": 22,
+    "source_index": 1085
+  },
+  {
+    "id": "V01086",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01086:4-20"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "They'll be included in the formal safety requirements.",
+    "episode": 22,
+    "source_index": 1086
+  },
+  {
+    "id": "V01087",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01087:7-13"
+    ],
+    "speaker": "家族代表乙",
+    "kind": "同期对白",
+    "text": "Then I agree as well.",
+    "episode": 22,
+    "source_index": 1087
+  },
+  {
+    "id": "V01090",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01090:5-16"
+    ],
+    "speaker": "艾德蒙",
+    "kind": "同期对白",
+    "text": "The Ashford family... agrees.",
+    "episode": 22,
+    "source_index": 1090
+  },
+  {
+    "id": "V01094",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01094:4-26"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Since everyone has agreed, this safety review is officially concluded.",
+    "episode": 22,
+    "source_index": 1094
+  },
+  {
+    "id": "V01096",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01096:4-18"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Lia's formal guardianship guarantee is now in place.",
+    "episode": 22,
+    "source_index": 1096
+  },
+  {
+    "id": "V01098",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01098:4-24"
+    ],
+    "speaker": "校长",
+    "kind": "同期对白",
+    "text": "Lia, you may continue studying at the Royal Magic Academy.",
+    "episode": 22,
+    "source_index": 1098
+  },
+  {
+    "id": "V01100",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01100:4-17"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "I... I can really stay?",
+    "episode": 22,
+    "source_index": 1100
+  },
+  {
+    "id": "V01105",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01105:5-16"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia! You can stay!",
+    "episode": 22,
+    "source_index": 1105
+  },
+  {
+    "id": "V01107",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p01107:4-14"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Yes! I can stay!",
+    "episode": 22,
+    "source_index": 1107
+  }
+]

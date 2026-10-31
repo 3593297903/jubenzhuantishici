@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+_local/
+drama-scope-*/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+~$*
+.env
+.env.*
+!.env.example
+*.pem
+*.key

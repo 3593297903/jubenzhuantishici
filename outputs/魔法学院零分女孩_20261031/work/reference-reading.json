@@ -1,0 +1,46 @@
+{
+  "stage": 2,
+  "upstream": {
+    "file": "deliverables/01_完整英文话音剧本.txt",
+    "sha256": "f5c90013a8ee052e19ea0dff5036e332bb57660c6d4076fa4daec2585136fbdd",
+    "full_records": 1111,
+    "actual_readers": [
+      "root",
+      "translate_a",
+      "translate_b",
+      "translate_c"
+    ]
+  },
+  "references": [
+    {
+      "file": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8",
+      "full_records": 7903,
+      "reading_evidence": "work/ref1-reading.json",
+      "ordered_locations": "work/ref1-ordered-references.json",
+      "reader": "translate_a"
+    },
+    {
+      "file": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+      "full_records": 2029,
+      "reading_evidence": "work/ref2-reading.json",
+      "reader": "translate_b"
+    },
+    {
+      "file": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8",
+      "full_records": 4608,
+      "reading_evidence": "work/ref3-reading.json",
+      "reader": "translate_c"
+    }
+  ],
+  "application": {
+    "reference1": "观看重点随证据/听者/手部变化，跨镜话音起声一次，末帧首帧状态接续；正常路径可明示省略。",
+    "reference2": "基础设定、摄影、动作阶段、环境及声音完整字段；单镜不得隐含多独立切换。",
+    "reference3": "人物/空间/持物与伤情状态发生后再继承；内心/画外/回忆画面发声类别明确。"
+  },
+  "excluded": "剧情、角色、龙族能力、原片绑定/音轨、参考原时码、海报预告、参考集长、≤30秒、16:9、24fps、无旁白与单镜藏多切均不迁入。",
+  "production_choices": "9:16/1080x1920/30fps写实奇幻学院短剧为本次必要制作选择，非将任何参考参数视为强制条件。",
+  "status": "all_three_fully_read_before_storyboard_authoring"
+}

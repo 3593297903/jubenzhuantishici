@@ -1,0 +1,511 @@
+{
+  "upstream_txt_sha256": "67b6eabd28f54ee2e3a1794df3b9ee617c3398535827304ac4e8303f38c3d734",
+  "upstream_docx_sha256": "c57d42f23eea286323180248fd144052af18a38e3e9ba4be90d10f55f5f7bb87",
+  "source_used": "完整分镜正文逐字段读取与拆分；timeline只作为已锁数据的交叉核验",
+  "shots": [
+    {
+      "segment": "S01",
+      "shot": "M001",
+      "source_lines": [
+        14,
+        22
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S01",
+      "shot": "M002",
+      "source_lines": [
+        23,
+        31
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S01",
+      "shot": "M003",
+      "source_lines": [
+        32,
+        40
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S02",
+      "shot": "M004",
+      "source_lines": [
+        51,
+        59
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S02",
+      "shot": "M005",
+      "source_lines": [
+        60,
+        68
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S02",
+      "shot": "M006",
+      "source_lines": [
+        69,
+        77
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S03",
+      "shot": "M006",
+      "source_lines": [
+        88,
+        96
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S03",
+      "shot": "M007",
+      "source_lines": [
+        97,
+        105
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S03",
+      "shot": "M008",
+      "source_lines": [
+        106,
+        115
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S03",
+      "shot": "M009",
+      "source_lines": [
+        116,
+        124
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S04",
+      "shot": "M009",
+      "source_lines": [
+        135,
+        143
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S04",
+      "shot": "M010",
+      "source_lines": [
+        144,
+        152
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S04",
+      "shot": "M011",
+      "source_lines": [
+        153,
+        161
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S05",
+      "shot": "M012",
+      "source_lines": [
+        172,
+        180
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S05",
+      "shot": "M013",
+      "source_lines": [
+        181,
+        189
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S06",
+      "shot": "M014",
+      "source_lines": [
+        200,
+        208
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S06",
+      "shot": "M015",
+      "source_lines": [
+        209,
+        217
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S06",
+      "shot": "M016",
+      "source_lines": [
+        218,
+        226
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S07",
+      "shot": "M016",
+      "source_lines": [
+        237,
+        245
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S07",
+      "shot": "M017",
+      "source_lines": [
+        246,
+        254
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    },
+    {
+      "segment": "S07",
+      "shot": "M018",
+      "source_lines": [
+        255,
+        263
+      ],
+      "body_fields_preserved": [
+        "framing",
+        "position",
+        "composition",
+        "movement",
+        "action",
+        "expression",
+        "environment",
+        "sound",
+        "light",
+        "visible",
+        "id",
+        "start",
+        "end",
+        "voice_refs"
+      ]
+    }
+  ]
+}

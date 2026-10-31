@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧三阶段工作流"
+  short_description: "从中文主稿连续制作完整英文话音剧本、分镜剧本和视频生成提示词"
+  default_prompt: "使用 $short-drama-script-to-video 处理我提供的原始主剧本，连续交付三阶段完整 DOCX 与 TXT。"

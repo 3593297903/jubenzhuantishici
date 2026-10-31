@@ -1,0 +1,50 @@
+[
+  {
+    "name": "中文转英文提示词.txt",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\中文转英文提示词.txt",
+    "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603",
+    "bytes": 5912
+  },
+  {
+    "name": "原始主剧本.docx",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\原始主剧本.docx",
+    "sha256": "69fe643f417df5cb954158b54fb0d92d24693710ffdf869dfff20327f87374c1",
+    "bytes": 51181
+  },
+  {
+    "name": "参考剧本1.docx",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\参考剧本1.docx",
+    "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8",
+    "bytes": 154922
+  },
+  {
+    "name": "参考剧本2.docx",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\参考剧本2.docx",
+    "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+    "bytes": 51598
+  },
+  {
+    "name": "参考剧本3.docx",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\参考剧本3.docx",
+    "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8",
+    "bytes": 165897
+  },
+  {
+    "name": "参考提示词1.docx",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\参考提示词1.docx",
+    "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a",
+    "bytes": 310754
+  },
+  {
+    "name": "改剧本提示词.txt",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\改剧本提示词.txt",
+    "sha256": "d65241f3f4052fc6232d695044c699fea6718ce132556d62eff28b1b14e04aee",
+    "bytes": 18320
+  },
+  {
+    "name": "改提示词提示词.txt",
+    "source": "C:\\Users\\Administrator\\Desktop\\新建文件夹 (11)\\改提示词提示词.txt",
+    "sha256": "858d71113dd3c0779043aeb2c50c4b1ccdb0beb9027d6dcf34184cebdd3cd0bc",
+    "bytes": 14913
+  }
+]

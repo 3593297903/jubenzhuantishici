@@ -1,0 +1,6 @@
+# Exact resource bytes are part of the workflow contract, even on Windows.
+* -text
+*.docx binary
+*.zip binary
+*.png binary
+*.pdf binary

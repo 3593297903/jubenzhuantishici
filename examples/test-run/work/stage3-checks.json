@@ -1,0 +1,17 @@
+{
+  "upstream_txt_sha256": "67b6eabd28f54ee2e3a1794df3b9ee617c3398535827304ac4e8303f38c3d734",
+  "upstream_docx_sha256": "c57d42f23eea286323180248fd144052af18a38e3e9ba4be90d10f55f5f7bb87",
+  "stage3_txt_sha256": "e40fb7415cfd5599ff1b065406492c67bca32e0fb3a23373f7951eabbab6fe8f",
+  "stage3_docx_sha256": "e0cafb1afbb51056522b99d2852860bae78c56dd2e12afb56125133021a1bf39",
+  "docx_txt_equal": true,
+  "playback_lines_exactly_equal": true,
+  "playback_fragments": 19,
+  "original_voices": 17,
+  "segments": 7,
+  "shot_phases": 21,
+  "real_shots": 18,
+  "locked_timeline_equal": true,
+  "stage2_explicit_fields_present": true,
+  "render_review_completed": false,
+  "render_limitation": "render_docx.py已实际尝试；LibreOffice soffice.exe was not found on PATH；清理临时profile又出现WinError5。未产生页面PNG，未逐页渲染核对。未安装组件或调用桌面Office。"
+}

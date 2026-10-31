@@ -1,0 +1,1218 @@
+[word/document.xml#p00000] 可以。下面直接按照你现在最终确认的《最后一单》20段拍摄剧本，生成完整的 **Seedance 2.0 分镜提示词**。
+[word/document.xml#p00002] 我严格按你之前确定的规则处理：**每一段都作为独立生成任务理解；每一段都完整保留【基础设定】【氛围与画质】【分镜内容】；后面的段落不会简化；每个镜头全部写明时间、景别、机位、构图、运镜、主体动作、环境细节、声音、光影效果、画面内容；所有明确对白完整写入镜头；每段≤30秒。**
+[word/document.xml#p00004] ---
+[word/document.xml#p00006] # 第一段｜我上车了
+[word/document.xml#p00008] **总时长：20秒**
+[word/document.xml#p00010] ## 1. 基础设定
+[word/document.xml#p00012] **人物：**
+[word/document.xml#p00014] 苏雨晴，19岁左右中国年轻女性，身形匀称偏瘦，自然黑色中长发，简单低马尾，浅灰米色薄外套、白色内搭、蓝色牛仔裤、白色休闲鞋，拖一个普通20寸浅灰色行李箱。
+[word/document.xml#p00016] 周启明，27岁左右中国成年男性，中等身高，中等偏瘦体型，自然黑色短发，普通深灰色短袖上衣、深色长裤，外表普通低调，没有明显凶恶特征。
+[word/document.xml#p00018] 林晓雯，20岁左右中国年轻女性，黑色齐肩发，浅蓝灰针织开衫、白色内搭、黑色长裤，普通县城年轻女性生活化造型。
+[word/document.xml#p00020] **场景：**
+[word/document.xml#p00022] 2018年8月24日下午，临江省南川市清河镇普通县城道路旁；随后切云溪县安和镇林晓雯住处。
+[word/document.xml#p00024] **车辆：**
+[word/document.xml#p00026] 黑色普通家用三厢轿车，虚构车牌固定为：
+[word/document.xml#p00028] **江ANB666**
+[word/document.xml#p00030] 所有后续车辆外观、内饰、轮毂、车身比例必须完全一致。
+[word/document.xml#p00032] **道具：**
+[word/document.xml#p00034] 手机、浅灰行李箱、黑色轿车、林晓雯手机、室内茶几。
+[word/document.xml#p00036] **声音：**
+[word/document.xml#p00038] 无背景音乐，无旁白，仅保留车辆发动声、车门声、街道环境声、手机通话同期声、远处电动车声、轻微风声。
+[word/document.xml#p00040] ## 2. 氛围与画质
+[word/document.xml#p00042] 16:9横屏，24fps，4K电影级真人写实，Photorealism真人实景拍摄质感，真实2018年中国东南沿海县城乡镇环境，真实中国人物面孔、真实皮肤纹理、发丝、衣料、车辆、柏油路与建筑材质。
+[word/document.xml#p00044] ARRI ALEXA 35，Cooke S4/i电影镜头，Black Pro-Mist 1/8，35mm胶片质感，轻微自然颗粒，真实动态范围。
+[word/document.xml#p00046] 整体低饱和冷灰、冷青灰色调，但下午自然光保持真实中性灰白，不刻意恐怖化。
+[word/document.xml#p00048] 人物面部采用自然电影式明暗层次，一侧自然主光、一侧轻微落暗，禁止磨皮、塑料皮肤、AI假脸。
+[word/document.xml#p00050] 无背景音乐，无旁白，无额外字幕。手机屏幕中的时间和界面属于真实场景内容。
+[word/document.xml#p00052] 清楚对白采用标准正反打，保持180度轴线，人物视线方向连续，口型严格匹配完整中文对白。
+[word/document.xml#p00054] ## 3. 分镜内容
+[word/document.xml#p00056] ### 镜头1｜0—4秒
+[word/document.xml#p00058] **时间：**13:27左右
+[word/document.xml#p00059] **景别：**中远景转中景
+[word/document.xml#p00060] **机位：**道路对面略低于人物胸口高度
+[word/document.xml#p00061] **构图：**苏雨晴位于画面左侧，行李箱靠右下角，道路纵深从右后方延伸
+[word/document.xml#p00062] **运镜：**缓慢横移跟随
+[word/document.xml#p00063] **主体动作：**苏雨晴站在路边低头看手机，一辆黑色轿车由远处驶近并靠边
+[word/document.xml#p00064] **环境细节：**普通三五层沿街建筑、电动车、树木、小商铺、县城道路
+[word/document.xml#p00065] **声音：**车辆接近声、轮胎压过柏油声、远处电动车声
+[word/document.xml#p00066] **光影效果：**阴天下午自然散射光，车身出现柔和天空反射
+[word/document.xml#p00067] **画面内容：**车辆停在苏雨晴面前，前牌和车身确认是同一辆黑色轿车，不刻意突出车牌。
+[word/document.xml#p00069] ---
+[word/document.xml#p00071] ### 镜头2｜4—8秒
+[word/document.xml#p00073] **时间：**13:28
+[word/document.xml#p00074] **景别：**中近景
+[word/document.xml#p00075] **机位：**黑色轿车右后车门外侧
+[word/document.xml#p00076] **构图：**苏雨晴前景，周启明通过前排后视镜进入画面深处
+[word/document.xml#p00077] **运镜：**轻微前推
+[word/document.xml#p00078] **主体动作：**苏雨晴低头核对手机车辆信息，拉开右后车门，把行李放好后坐进去
+[word/document.xml#p00079] **环境细节：**黑灰色普通汽车内饰，前排头枕、后视镜清晰
+[word/document.xml#p00080] **声音：**车门拉开声、行李箱轮子碰地声、车门关闭声
+[word/document.xml#p00081] **光影效果：**车外自然光进入后排，前排略暗
+[word/document.xml#p00082] **画面内容：**周启明通过后视镜看她。
+[word/document.xml#p00084] **对白：**
+[word/document.xml#p00086] 周启明：“去云溪县？”
+[word/document.xml#p00088] 苏雨晴：“对，安和镇。”
+[word/document.xml#p00090] ---
+[word/document.xml#p00092] ### 镜头3｜8—14秒
+[word/document.xml#p00094] **时间：**13:28
+[word/document.xml#p00095] **景别：**车内中景
+[word/document.xml#p00096] **机位：**副驾驶肩后朝向后排
+[word/document.xml#p00097] **构图：**苏雨晴位于右后座，前景保留周启明模糊肩部
+[word/document.xml#p00098] **运镜：**稳定轻微车体自然晃动
+[word/document.xml#p00099] **主体动作：**车辆驶离，苏雨晴拿手机拨林晓雯电话
+[word/document.xml#p00100] **环境细节：**车窗外县城建筑缓慢向后移动
+[word/document.xml#p00101] **声音：**发动机低频声、轮胎声、电话接通提示音
+[word/document.xml#p00102] **光影效果：**车窗自然光在苏雨晴面部移动
+[word/document.xml#p00103] **画面内容：**电话接通后切标准正反打至林晓雯住处。
+[word/document.xml#p00105] **对白：**
+[word/document.xml#p00107] 林晓雯：“上车了？”
+[word/document.xml#p00109] 苏雨晴：“刚上。”
+[word/document.xml#p00111] ---
+[word/document.xml#p00113] ### 镜头4｜14—20秒
+[word/document.xml#p00115] **时间：**13:28
+[word/document.xml#p00116] **景别：**林晓雯中近景→手机特写→车辆远景
+[word/document.xml#p00117] **机位：**林晓雯住处客厅侧前方
+[word/document.xml#p00118] **构图：**林晓雯坐在桌旁，手机在手中
+[word/document.xml#p00119] **运镜：**先轻推人物，随后切手机，再切车辆远去固定镜头
+[word/document.xml#p00120] **主体动作：**林晓雯查看地图路线后继续通话；苏雨晴应答；最后车辆驶离清河镇城区
+[word/document.xml#p00121] **环境细节：**普通县城租住住宅、桌面饮料、纸巾、充电线
+[word/document.xml#p00122] **声音：**手机通话声、室内环境底噪、切车辆后恢复道路声
+[word/document.xml#p00123] **光影效果：**窗户自然灰白光照入客厅
+[word/document.xml#p00124] **画面内容：**手机屏幕自然显示时间13:28，不做后期字幕。
+[word/document.xml#p00126] **对白：**
+[word/document.xml#p00128] 林晓雯：“那三点前后应该能到。快到了给我打电话，我下来接你。”
+[word/document.xml#p00130] 苏雨晴：“好。”
+[word/document.xml#p00132] ---
+[word/document.xml#p00134] # 第二段｜三点，她应该到了
+[word/document.xml#p00136] **总时长：20秒**
+[word/document.xml#p00138] ## 1. 基础设定
+[word/document.xml#p00140] **人物：**
+[word/document.xml#p00142] 林晓雯，保持第一段完全一致的发型、服装和人物外观。
+[word/document.xml#p00144] 林晓雯朋友，20岁左右普通年轻女性，仅作为陪伴角色出现，服装朴素生活化，不抢主体。
+[word/document.xml#p00146] **场景：**
+[word/document.xml#p00148] 云溪县安和镇居民区外约定见面地点，同一条道路、同一社区入口，全段保持空间连续。
+[word/document.xml#p00150] **道具：**
+[word/document.xml#p00152] 林晓雯手机、路边护栏、社区入口、沿街小店。
+[word/document.xml#p00154] **声音：**
+[word/document.xml#p00156] 无背景音乐，无旁白，仅保留车辆经过声、电动车声、手机拨号声、环境风声、人物同期对白。
+[word/document.xml#p00158] ## 2. 氛围与画质
+[word/document.xml#p00160] 16:9横屏，24fps，4K电影级真人写实，Photorealism真人实景拍摄质感，真实2018年中国县城居民区街道。
+[word/document.xml#p00162] ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片质感，轻微自然颗粒，低饱和冷灰、冷青灰色调，真实动态范围。
+[word/document.xml#p00164] 下午光线逐渐变软，人物面部采用自然侧光，不平均照亮。
+[word/document.xml#p00166] 无背景音乐，无旁白，无额外字幕。
+[word/document.xml#p00168] 所有对白保持180度轴线与自然口型。
+[word/document.xml#p00170] ## 3. 分镜内容
+[word/document.xml#p00172] ### 镜头1｜0—5秒
+[word/document.xml#p00174] **时间：**14:55
+[word/document.xml#p00175] **景别：**中远景
+[word/document.xml#p00176] **机位：**社区入口对面
+[word/document.xml#p00177] **构图：**林晓雯站在路边偏左，长道路纵深在右侧
+[word/document.xml#p00178] **运镜：**固定镜头轻微推近
+[word/document.xml#p00179] **主体动作：**林晓雯提前来到约定地点，反复看道路和手机
+[word/document.xml#p00180] **环境细节：**居民楼、沿街店铺、少量行人、电动车
+[word/document.xml#p00181] **声音：**车辆经过、风声
+[word/document.xml#p00182] **光影效果：**柔和下午自然光
+[word/document.xml#p00183] **画面内容：**建立她已经开始等人的状态。
+[word/document.xml#p00185] ---
+[word/document.xml#p00187] ### 镜头2｜5—10秒
+[word/document.xml#p00189] **时间：**15:02
+[word/document.xml#p00190] **景别：**手机特写→人物近景
+[word/document.xml#p00191] **机位：**肩后俯拍手机
+[word/document.xml#p00192] **构图：**手机显示15:02，随后切林晓雯面部
+[word/document.xml#p00193] **运镜：**静态切换
+[word/document.xml#p00194] **主体动作：**林晓雯拨苏雨晴电话，无人接听
+[word/document.xml#p00195] **环境细节：**路边车辆继续经过
+[word/document.xml#p00196] **声音：**拨号等待音，无人接听
+[word/document.xml#p00197] **光影效果：**手机屏幕冷光轻微映脸
+[word/document.xml#p00198] **画面内容：**林晓雯只是轻微疑惑，还没有明显恐慌。
+[word/document.xml#p00200] **对白：**
+[word/document.xml#p00202] 朋友：“是不是堵车了？”
+[word/document.xml#p00204] 林晓雯：“刚过几分钟，再等等。”
+[word/document.xml#p00206] ---
+[word/document.xml#p00208] ### 镜头3｜10—15秒
+[word/document.xml#p00210] **时间：**15:10左右
+[word/document.xml#p00211] **景别：**中景
+[word/document.xml#p00212] **机位：**侧面固定
+[word/document.xml#p00213] **构图：**林晓雯和朋友靠路边站立，道路形成深纵深
+[word/document.xml#p00214] **运镜：**轻微横移
+[word/document.xml#p00215] **主体动作：**林晓雯继续等，每来一辆黑色车都会抬头确认
+[word/document.xml#p00216] **环境细节：**同一地点，保持空间连续
+[word/document.xml#p00217] **声音：**车辆驶过声
+[word/document.xml#p00218] **光影效果：**下午光线开始偏冷
+[word/document.xml#p00219] **画面内容：**通过重复观察车辆表现等待时间。
+[word/document.xml#p00221] ---
+[word/document.xml#p00223] ### 镜头4｜15—20秒
+[word/document.xml#p00225] **时间：**15:16
+[word/document.xml#p00226] **景别：**中近景
+[word/document.xml#p00227] **机位：**人物侧前方
+[word/document.xml#p00228] **构图：**林晓雯前景，朋友肩部作为浅景深前景
+[word/document.xml#p00229] **运镜：**缓慢推近
+[word/document.xml#p00230] **主体动作：**林晓雯再次拨电话，仍没人接，她开始来回走两步
+[word/document.xml#p00231] **环境细节：**道路后方车辆减少
+[word/document.xml#p00232] **声音：**电话等待音、远处车辆声
+[word/document.xml#p00233] **光影效果：**人物一侧自然落暗
+[word/document.xml#p00234] **画面内容：**第一次明显表现她开始不安。
+[word/document.xml#p00236] **对白：**
+[word/document.xml#p00238] 林晓雯：“她知道我在等。正常快到了肯定会联系我。”
+[word/document.xml#p00240] ---
+[word/document.xml#p00242] # 第三段｜已经不是普通迟到
+[word/document.xml#p00244] **总时长：18秒**
+[word/document.xml#p00246] ## 1. 基础设定
+[word/document.xml#p00248] **人物：**
+[word/document.xml#p00250] 林晓雯，人物形象、服装与前两段保持完全一致。
+[word/document.xml#p00252] **场景：**
+[word/document.xml#p00254] 云溪县安和镇林晓雯住处，小型普通住宅。
+[word/document.xml#p00256] **道具：**
+[word/document.xml#p00258] 手机、地图APP、茶几、充电线、包。
+[word/document.xml#p00260] **声音：**
+[word/document.xml#p00262] 无背景音乐，无旁白，仅保留室内环境声、手机点击声、电话提示音、人物对白。
+[word/document.xml#p00264] ## 2. 氛围与画质
+[word/document.xml#p00266] 16:9，24fps，4K，Photorealism真人实景，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片质感，轻微颗粒。
+[word/document.xml#p00268] 整体低饱和冷灰、冷青灰色调，室内自然窗光与普通冷白生活灯混合，真实动态范围。
+[word/document.xml#p00270] 无背景音乐，无旁白，无字幕。
+[word/document.xml#p00272] 人物真实焦虑但不能表演过度。
+[word/document.xml#p00274] ## 3. 分镜内容
+[word/document.xml#p00276] ### 镜头1｜0—4秒
+[word/document.xml#p00278] **时间：**15:30以后
+[word/document.xml#p00279] **景别：**手机近特写
+[word/document.xml#p00280] **机位：**林晓雯肩后
+[word/document.xml#p00281] **构图：**地图路线占画面主体
+[word/document.xml#p00282] **运镜：**固定
+[word/document.xml#p00283] **主体动作：**林晓雯重新输入清河镇到安和镇路线
+[word/document.xml#p00284] **环境细节：**茶几边缘、手指轻微发紧
+[word/document.xml#p00285] **声音：**手机点击声
+[word/document.xml#p00286] **光影效果：**屏幕冷光
+[word/document.xml#p00287] **画面内容：**她重新确认正常通勤时长。
+[word/document.xml#p00289] ---
+[word/document.xml#p00291] ### 镜头2｜4—9秒
+[word/document.xml#p00293] **景别：**人物中近景
+[word/document.xml#p00294] **机位：**侧前方
+[word/document.xml#p00295] **构图：**林晓雯坐在沙发边缘，身体明显前倾
+[word/document.xml#p00296] **运镜：**缓慢推近
+[word/document.xml#p00297] **主体动作：**她看时间，再看路线
+[word/document.xml#p00298] **声音：**同期对白
+[word/document.xml#p00299] **光影效果：**窗光逐渐偏暗
+[word/document.xml#p00301] **对白：**
+[word/document.xml#p00303] 林晓雯：“一点二十八上的车。正常一个多小时。现在已经两个小时了。”
+[word/document.xml#p00305] ---
+[word/document.xml#p00307] ### 镜头3｜9—14秒
+[word/document.xml#p00309] **景别：**手机特写→面部近景
+[word/document.xml#p00310] **机位：**正侧面
+[word/document.xml#p00311] **构图：**手机与面部交叉切换
+[word/document.xml#p00312] **运镜：**硬切
+[word/document.xml#p00313] **主体动作：**再次拨电话，已经无法正常联系，林晓雯马上联系平台
+[word/document.xml#p00314] **声音：**电话提示音、客服接通声
+[word/document.xml#p00315] **光影效果：**冷白光
+[word/document.xml#p00316] **画面内容：**焦虑升级。
+[word/document.xml#p00318] **对白：**
+[word/document.xml#p00320] 林晓雯：“我朋友坐你们顺风车以后一直没到。现在电话也联系不上。”
+[word/document.xml#p00322] 客服：“需要进一步核实，请保持电话畅通。”
+[word/document.xml#p00324] ---
+[word/document.xml#p00326] ### 镜头4｜14—18秒
+[word/document.xml#p00328] **景别：**中景
+[word/document.xml#p00329] **机位：**客厅侧面
+[word/document.xml#p00330] **构图：**林晓雯前景，玄关在后方
+[word/document.xml#p00331] **运镜：**快速跟移
+[word/document.xml#p00332] **主体动作：**她挂断电话，抓起包，迅速往门口走
+[word/document.xml#p00333] **环境细节：**鞋柜、入户门
+[word/document.xml#p00334] **声音：**包带摩擦、脚步声
+[word/document.xml#p00335] **光影效果：**玄关比客厅稍暗
+[word/document.xml#p00337] **对白：**
+[word/document.xml#p00339] 林晓雯：“不等了，去找相关部门。”
+[word/document.xml#p00341] ---
+[word/document.xml#p00343] # 第四段｜16点22分
+[word/document.xml#p00345] **总时长：25秒**
+[word/document.xml#p00347] ## 1. 基础设定
+[word/document.xml#p00349] **人物：**
+[word/document.xml#p00351] 林晓雯。
+[word/document.xml#p00353] 综合事务中心工作人员，两名，30—40岁普通工作人员，穿普通深色工作服或衬衣，不出现任何现实机构标识。
+[word/document.xml#p00355] **场景：**
+[word/document.xml#p00357] 云溪县安和镇综合事务中心，70—90㎡基层公共事务空间。
+[word/document.xml#p00359] **道具：**
+[word/document.xml#p00361] 办公桌、固定电话、电脑、登记本、文件柜、墙上时钟、等候椅。
+[word/document.xml#p00363] **声音：**
+[word/document.xml#p00365] 无背景音乐，无旁白，仅有脚步、纸张、键盘、电话、人物同期对白。
+[word/document.xml#p00367] ## 2. 氛围与画质
+[word/document.xml#p00369] 16:9，24fps，4K真人电影质感，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm轻微颗粒。
+[word/document.xml#p00371] 低饱和冷灰、冷青灰，室内冷白荧光灯，窗外下午自然光逐渐减弱。
+[word/document.xml#p00373] 真实基层办公环境，不高科技，不豪华。
+[word/document.xml#p00375] 无背景音乐，无旁白，无额外字幕。
+[word/document.xml#p00377] 对白标准正反打，180度轴线严格连续。
+[word/document.xml#p00379] ## 3. 分镜内容
+[word/document.xml#p00381] ### 镜头1｜0—5秒
+[word/document.xml#p00383] **时间：**16:22
+[word/document.xml#p00384] **景别：**中远景
+[word/document.xml#p00385] **机位：**综合事务中心入口内侧
+[word/document.xml#p00386] **构图：**林晓雯从玻璃门快速进入
+[word/document.xml#p00387] **运镜：**轻微后退跟拍
+[word/document.xml#p00388] **主体动作：**林晓雯快步走向值班桌
+[word/document.xml#p00389] **环境细节：**办公桌、电脑、等候椅、文件柜
+[word/document.xml#p00390] **声音：**急促脚步、门开启声
+[word/document.xml#p00391] **光影效果：**门外自然光与室内冷白灯形成色温差
+[word/document.xml#p00393] ---
+[word/document.xml#p00395] ### 镜头2｜5—10秒
+[word/document.xml#p00397] **景别：**标准正反打中近景
+[word/document.xml#p00398] **机位：**工作人员肩后
+[word/document.xml#p00399] **构图：**林晓雯正面
+[word/document.xml#p00400] **运镜：**固定
+[word/document.xml#p00401] **主体动作：**林晓雯坐下说明情况
+[word/document.xml#p00402] **声音：**同期对白
+[word/document.xml#p00404] **对白：**
+[word/document.xml#p00406] 工作人员：“怎么了？”
+[word/document.xml#p00408] 林晓雯：“我朋友失联了。”
+[word/document.xml#p00410] ---
+[word/document.xml#p00412] ### 镜头3｜10—16秒
+[word/document.xml#p00414] **景别：**双人中景
+[word/document.xml#p00415] **机位：**林晓雯肩后
+[word/document.xml#p00416] **构图：**工作人员记录，墙上时钟位于背景
+[word/document.xml#p00417] **运镜：**轻微推近
+[word/document.xml#p00418] **主体动作：**工作人员边写边问
+[word/document.xml#p00419] **声音：**笔尖、纸张、对白
+[word/document.xml#p00421] **对白：**
+[word/document.xml#p00423] 工作人员：“几点上的车？”
+[word/document.xml#p00425] 林晓雯：“13点28左右。从南川市清河镇坐顺风车过来。”
+[word/document.xml#p00427] 工作人员：“什么时候应该到？”
+[word/document.xml#p00429] 林晓雯：“三点左右。”
+[word/document.xml#p00431] ---
+[word/document.xml#p00433] ### 镜头4｜16—21秒
+[word/document.xml#p00435] **景别：**墙钟特写→林晓雯近景
+[word/document.xml#p00436] **机位：**正面
+[word/document.xml#p00437] **构图：**时钟显示16:22，再切林晓雯
+[word/document.xml#p00438] **运镜：**硬切
+[word/document.xml#p00439] **主体动作：**林晓雯抬眼看时钟
+[word/document.xml#p00440] **声音：**同期对白
+[word/document.xml#p00442] **对白：**
+[word/document.xml#p00444] 林晓雯：“现在已经四点二十多了。早就超过时间了。”
+[word/document.xml#p00446] ---
+[word/document.xml#p00448] ### 镜头5｜21—25秒
+[word/document.xml#p00450] **景别：**中景
+[word/document.xml#p00451] **机位：**桌侧
+[word/document.xml#p00452] **构图：**工作人员拿电话，林晓雯在对面
+[word/document.xml#p00453] **运镜：**轻微横移
+[word/document.xml#p00454] **主体动作：**工作人员询问车辆信息、拨苏雨晴电话，确认关机
+[word/document.xml#p00455] **声音：**电话提示音
+[word/document.xml#p00457] **对白：**
+[word/document.xml#p00459] 工作人员：“车牌、司机知道吗？”
+[word/document.xml#p00461] 林晓雯：“都不知道。”
+[word/document.xml#p00463] 工作人员：“先查人，同时联系平台。”
+[word/document.xml#p00465] ---
+[word/document.xml#p00467] # 第五段｜平台说：她没上车
+[word/document.xml#p00469] **总时长：25秒**
+[word/document.xml#p00471] ## 1. 基础设定
+[word/document.xml#p00473] **人物：**
+[word/document.xml#p00475] 林晓雯、综合事务中心办事人员。
+[word/document.xml#p00477] **场景：**
+[word/document.xml#p00479] 安和镇综合事务中心，与第四段完全同一空间、桌位和人物左右关系。
+[word/document.xml#p00481] **道具：**
+[word/document.xml#p00483] 办公电话、登记纸、圆珠笔、电脑、墙钟。
+[word/document.xml#p00485] **声音：**
+[word/document.xml#p00487] 无背景音乐、无旁白；电话声、键盘、纸张、同期对白。
+[word/document.xml#p00489] ## 2. 氛围与画质
+[word/document.xml#p00491] 16:9，24fps，4K，Photorealism，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片轻微颗粒。
+[word/document.xml#p00493] 低饱和冷灰、冷青灰，室内冷白灯，真实动态范围。
+[word/document.xml#p00495] 人物面部自然落暗，不戏剧性打强光。
+[word/document.xml#p00497] 无背景音乐、无旁白、无额外字幕。
+[word/document.xml#p00499] 电话对白清楚，现场人物反应真实克制。
+[word/document.xml#p00501] ## 3. 分镜内容
+[word/document.xml#p00503] ### 镜头1｜0—5秒
+[word/document.xml#p00505] **时间：**16:41
+[word/document.xml#p00506] **景别：**中近景
+[word/document.xml#p00507] **机位：**工作人员侧前方
+[word/document.xml#p00508] **构图：**固定电话前景
+[word/document.xml#p00509] **运镜：**轻推
+[word/document.xml#p00510] **主体动作：**工作人员联系平台
+[word/document.xml#p00511] **声音：**电话线路声
+[word/document.xml#p00513] **对白：**
+[word/document.xml#p00515] 办事人员：“这里是安和镇相关办事单位。一名女乘客乘坐你们顺风车以后失联。我们需要司机和车辆资料。”
+[word/document.xml#p00517] ---
+[word/document.xml#p00519] ### 镜头2｜5—9秒
+[word/document.xml#p00521] **时间：**17:13
+[word/document.xml#p00522] **景别：**墙钟特写→电话特写
+[word/document.xml#p00523] **机位：**固定
+[word/document.xml#p00524] **构图：**时间和响起的电话连续切换
+[word/document.xml#p00525] **运镜：**硬切
+[word/document.xml#p00526] **主体动作：**平台回电
+[word/document.xml#p00527] **声音：**电话铃声
+[word/document.xml#p00529] ---
+[word/document.xml#p00531] ### 镜头3｜9—14秒
+[word/document.xml#p00533] **景别：**工作人员中近景
+[word/document.xml#p00534] **机位：**林晓雯肩后
+[word/document.xml#p00535] **构图：**电话开免提
+[word/document.xml#p00536] **运镜：**固定
+[word/document.xml#p00537] **主体动作：**两人听平台回复
+[word/document.xml#p00538] **声音：**客服通过电话外放
+[word/document.xml#p00540] **对白：**
+[word/document.xml#p00542] 客服：“查询显示，该订单14点10分左右已经取消。没有正常完成乘车。”
+[word/document.xml#p00544] ---
+[word/document.xml#p00546] ### 镜头4｜14—19秒
+[word/document.xml#p00548] **景别：**林晓雯近景
+[word/document.xml#p00549] **机位：**工作人员肩后
+[word/document.xml#p00550] **构图：**林晓雯突然站起
+[word/document.xml#p00551] **运镜：**随人物轻微上摇
+[word/document.xml#p00552] **主体动作：**她立即反驳
+[word/document.xml#p00553] **声音：**椅子轻响
+[word/document.xml#p00555] **对白：**
+[word/document.xml#p00557] 林晓雯：“不可能。她一点二十八就在车里给我打过电话。”
+[word/document.xml#p00559] ---
+[word/document.xml#p00561] ### 镜头5｜19—25秒
+[word/document.xml#p00563] **景别：**工作人员中近景→纸面特写
+[word/document.xml#p00564] **机位：**桌侧
+[word/document.xml#p00565] **构图：**工作人员前景，纸张最后占满画面
+[word/document.xml#p00566] **运镜：**缓慢俯移
+[word/document.xml#p00567] **主体动作：**工作人员继续追问，随后在纸上写下两个时间，中间画问号
+[word/document.xml#p00568] **声音：**同期对白、笔尖声
+[word/document.xml#p00570] **对白：**
+[word/document.xml#p00572] 办事人员：“你的意思是她没上车？已经上车以后，订单还能不能中途取消？我要司机电话或者车牌。”
+[word/document.xml#p00574] 纸面：
+[word/document.xml#p00576] **13:28——实际上车**
+[word/document.xml#p00578] **14:10——订单取消**
+[word/document.xml#p00580] 中间一个问号。
+[word/document.xml#p00582] ---
+[word/document.xml#p00584] # 第六段｜家属也来求助了
+[word/document.xml#p00586] **总时长：15秒**
+[word/document.xml#p00588] ## 1. 基础设定
+[word/document.xml#p00590] **人物：**
+[word/document.xml#p00592] 王秀兰，50岁左右中国中年女性，苏雨晴母亲，普通县城家庭妇女，深色低马尾或低发髻，暗棕色薄外套、灰色针织衫、深色长裤。
+[word/document.xml#p00594] 清河镇综合事务中心工作人员。
+[word/document.xml#p00596] **场景：**
+[word/document.xml#p00598] 南川市清河镇综合事务中心。
+[word/document.xml#p00600] **道具：**
+[word/document.xml#p00602] 手机、办公桌、登记本、固定电话。
+[word/document.xml#p00604] **声音：**
+[word/document.xml#p00606] 无背景音乐、无旁白；脚步、电话、纸张、同期对白。
+[word/document.xml#p00608] ## 2. 氛围与画质
+[word/document.xml#p00610] 16:9、24fps、4K真人电影质感，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片质感。
+[word/document.xml#p00612] 低饱和冷灰、冷青灰，傍晚窗外光线渐暗，室内冷白灯。
+[word/document.xml#p00614] 真实基层办公环境。
+[word/document.xml#p00616] 无背景音乐、无旁白、无额外字幕。
+[word/document.xml#p00618] ## 3. 分镜内容
+[word/document.xml#p00620] ### 镜头1｜0—5秒
+[word/document.xml#p00622] **景别：**中远景
+[word/document.xml#p00623] **机位：**入口方向
+[word/document.xml#p00624] **构图：**王秀兰急匆匆进入
+[word/document.xml#p00625] **运镜：**轻跟拍
+[word/document.xml#p00626] **主体动作：**王秀兰走向值班桌
+[word/document.xml#p00627] **声音：**急促脚步
+[word/document.xml#p00629] ---
+[word/document.xml#p00631] ### 镜头2｜5—10秒
+[word/document.xml#p00633] **景别：**标准正反打中近景
+[word/document.xml#p00634] **机位：**工作人员肩后
+[word/document.xml#p00635] **构图：**王秀兰正面
+[word/document.xml#p00636] **运镜：**固定
+[word/document.xml#p00638] **对白：**
+[word/document.xml#p00640] 王秀兰：“我女儿下午去云溪县。现在电话一直关机。”
+[word/document.xml#p00642] 工作人员：“怎么去的？”
+[word/document.xml#p00644] 王秀兰：“顺风车。”
+[word/document.xml#p00646] ---
+[word/document.xml#p00648] ### 镜头3｜10—15秒
+[word/document.xml#p00650] **景别：**中景
+[word/document.xml#p00651] **机位：**桌侧
+[word/document.xml#p00652] **构图：**工作人员接电话、电脑前另一个人同步记录
+[word/document.xml#p00653] **运镜：**轻微横移
+[word/document.xml#p00654] **主体动作：**两地信息开始同步
+[word/document.xml#p00655] **声音：**键盘、电话低声交流
+[word/document.xml#p00656] **光影效果：**室外傍晚蓝灰，室内冷白
+[word/document.xml#p00657] **画面内容：**通过电话和电脑操作表现两边开始同步，不使用旁白解释。
+[word/document.xml#p00659] ---
+[word/document.xml#p00661] # 第七段｜林晓雯离开
+[word/document.xml#p00663] **总时长：18秒**
+[word/document.xml#p00665] ## 1. 基础设定
+[word/document.xml#p00667] **人物：**
+[word/document.xml#p00669] 林晓雯、工作人员、林晓雯朋友。
+[word/document.xml#p00671] **场景：**
+[word/document.xml#p00673] 安和镇综合事务中心内部→门外街边。
+[word/document.xml#p00675] **道具：**
+[word/document.xml#p00677] 手机、包、办公桌。
+[word/document.xml#p00679] **声音：**
+[word/document.xml#p00681] 无背景音乐、无旁白；同期对白、椅子、脚步、街道声。
+[word/document.xml#p00683] ## 2. 氛围与画质
+[word/document.xml#p00685] 16:9、24fps、4K，Photorealism真人实景。
+[word/document.xml#p00687] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻颗粒，低饱和冷灰、冷青灰。
+[word/document.xml#p00689] 傍晚逐渐转暗，室内冷白灯，室外蓝灰自然光。
+[word/document.xml#p00691] 无背景音乐、无旁白、无字幕。
+[word/document.xml#p00693] ## 3. 分镜内容
+[word/document.xml#p00695] ### 镜头1｜0—5秒
+[word/document.xml#p00697] **景别：**双人中景
+[word/document.xml#p00698] **机位：**工作人员侧后
+[word/document.xml#p00699] **构图：**林晓雯坐对面
+[word/document.xml#p00700] **运镜：**固定
+[word/document.xml#p00702] **对白：**
+[word/document.xml#p00704] 工作人员：“南川那边已经介入。家属也过去反映情况了。我们两边会继续调查。”
+[word/document.xml#p00706] ---
+[word/document.xml#p00708] ### 镜头2｜5—10秒
+[word/document.xml#p00710] **景别：**标准正反打近景
+[word/document.xml#p00711] **机位：**林晓雯肩后
+[word/document.xml#p00712] **构图：**工作人员正面
+[word/document.xml#p00713] **运镜：**轻推
+[word/document.xml#p00715] **对白：**
+[word/document.xml#p00717] 林晓雯：“司机还不知道是谁吗？”
+[word/document.xml#p00719] 工作人员：“平台资料还在调。手机保持畅通。不要自己去找陌生司机。”
+[word/document.xml#p00721] ---
+[word/document.xml#p00723] ### 镜头3｜10—14秒
+[word/document.xml#p00725] **景别：**背后中景
+[word/document.xml#p00726] **机位：**室内朝门外
+[word/document.xml#p00727] **构图：**林晓雯起身离开
+[word/document.xml#p00728] **运镜：**缓慢跟随
+[word/document.xml#p00729] **主体动作：**她背着包走出去
+[word/document.xml#p00730] **声音：**脚步、玻璃门
+[word/document.xml#p00732] ---
+[word/document.xml#p00734] ### 镜头4｜14—18秒
+[word/document.xml#p00736] **景别：**门外双人中近景
+[word/document.xml#p00737] **机位：**街边侧面
+[word/document.xml#p00738] **构图：**朋友等在门外
+[word/document.xml#p00739] **运镜：**固定
+[word/document.xml#p00741] **对白：**
+[word/document.xml#p00743] 朋友：“怎么样？”
+[word/document.xml#p00745] 林晓雯：“他们在查。可现在连车牌都还没有。”
+[word/document.xml#p00747] ---
+[word/document.xml#p00749] # 第八段｜18点13分，周启明
+[word/document.xml#p00751] **总时长：18秒**
+[word/document.xml#p00753] ## 1. 基础设定
+[word/document.xml#p00755] **人物：**
+[word/document.xml#p00757] 陈国锋，45岁左右中国成年男性，案件调查负责人，短黑发夹少量灰发，深灰夹克、灰色衬衫、深色长裤，沉稳克制。
+[word/document.xml#p00759] 林浩，28岁左右中国青年男性，短黑发，深色休闲夹克、黑色长裤，行动利落。
+[word/document.xml#p00761] 其他调查人员作为背景。
+[word/document.xml#p00763] **场景：**
+[word/document.xml#p00765] 南川案件调查室。
+[word/document.xml#p00767] **道具：**
+[word/document.xml#p00769] 电脑、打印机、平台车辆资料、白板、地图、电话。
+[word/document.xml#p00771] **声音：**
+[word/document.xml#p00773] 无背景音乐、无旁白；电脑提示音、打印机、键盘、对白。
+[word/document.xml#p00775] ## 2. 氛围与画质
+[word/document.xml#p00777] 16:9，24fps，4K，高智商现实悬疑片真人质感。
+[word/document.xml#p00779] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片质感，轻微自然颗粒。
+[word/document.xml#p00781] 低饱和冷灰、冷青灰，室内冷白荧光灯，窗外傍晚蓝灰光。
+[word/document.xml#p00783] 人物面部有自然阴影和轻微负补光。
+[word/document.xml#p00785] 无背景音乐、无旁白、无额外字幕。
+[word/document.xml#p00787] ## 3. 分镜内容
+[word/document.xml#p00789] ### 镜头1｜0—4秒
+[word/document.xml#p00791] **时间：**18:13
+[word/document.xml#p00792] **景别：**电脑屏幕特写
+[word/document.xml#p00793] **机位：**略侧俯拍
+[word/document.xml#p00794] **构图：**车辆资料占主体
+[word/document.xml#p00795] **运镜：**轻微推近
+[word/document.xml#p00796] **画面内容：**电脑显示虚构车辆信息：
+[word/document.xml#p00798] **江ANB666**
+[word/document.xml#p00800] **驾驶员：周启明**
+[word/document.xml#p00802] **声音：**邮件提示音。
+[word/document.xml#p00804] ---
+[word/document.xml#p00806] ### 镜头2｜4—8秒
+[word/document.xml#p00808] **景别：**工作人员中景
+[word/document.xml#p00809] **机位：**电脑侧后
+[word/document.xml#p00810] **构图：**工作人员抬头
+[word/document.xml#p00811] **运镜：**快速转向陈国锋
+[word/document.xml#p00813] **对白：**
+[word/document.xml#p00815] 工作人员：“有了。”
+[word/document.xml#p00817] ---
+[word/document.xml#p00819] ### 镜头3｜8—13秒
+[word/document.xml#p00821] **景别：**陈国锋中近景
+[word/document.xml#p00822] **机位：**林浩肩后
+[word/document.xml#p00823] **构图：**陈国锋进入桌边
+[word/document.xml#p00824] **运镜：**轻推
+[word/document.xml#p00826] **对白：**
+[word/document.xml#p00828] 陈国锋：“确认这笔订单？”
+[word/document.xml#p00830] 工作人员：“确认。”
+[word/document.xml#p00832] ---
+[word/document.xml#p00834] ### 镜头4｜13—18秒
+[word/document.xml#p00836] **景别：**三人中景
+[word/document.xml#p00837] **机位：**桌端
+[word/document.xml#p00838] **构图：**陈国锋居中，林浩和工作人员两侧
+[word/document.xml#p00839] **运镜：**缓慢侧移
+[word/document.xml#p00841] **对白：**
+[word/document.xml#p00843] 陈国锋：“查司机。查车。调13点以后的车辆轨迹。”
+[word/document.xml#p00845] **主体动作：**林浩马上转向电脑开始操作。
+[word/document.xml#p00847] ---
+[word/document.xml#p00849] # 第九段｜车进了山
+[word/document.xml#p00851] **总时长：22秒**
+[word/document.xml#p00853] ## 1. 基础设定
+[word/document.xml#p00855] **人物：**
+[word/document.xml#p00857] 陈国锋、林浩。
+[word/document.xml#p00859] **场景：**
+[word/document.xml#p00861] 南川案件调查室，同第八段保持完全一致。
+[word/document.xml#p00863] **道具：**
+[word/document.xml#p00865] 道路监控、电脑、区域地图、白板、记号笔。
+[word/document.xml#p00867] **声音：**
+[word/document.xml#p00869] 无背景音乐、无旁白；键盘、鼠标、电脑设备、对白。
+[word/document.xml#p00871] ## 2. 氛围与画质
+[word/document.xml#p00873] 16:9、24fps、4K，Photorealism真人实景。
+[word/document.xml#p00875] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片质感、轻微自然颗粒。
+[word/document.xml#p00877] 整体低饱和冷青灰，室内冷白灯，电脑屏幕提供局部冷蓝光。
+[word/document.xml#p00879] 无背景音乐，无旁白，无额外字幕。
+[word/document.xml#p00881] ## 3. 分镜内容
+[word/document.xml#p00883] ### 镜头1｜0—5秒
+[word/document.xml#p00885] **景别：**电脑屏幕近景
+[word/document.xml#p00886] **机位：**林浩肩后
+[word/document.xml#p00887] **构图：**道路监控画面
+[word/document.xml#p00888] **运镜：**轻推
+[word/document.xml#p00889] **主体动作：**林浩快速逐段查看监控后突然按暂停
+[word/document.xml#p00890] **声音：**鼠标点击
+[word/document.xml#p00892] ---
+[word/document.xml#p00894] ### 镜头2｜5—9秒
+[word/document.xml#p00896] **景别：**屏幕极近特写
+[word/document.xml#p00897] **机位：**正面
+[word/document.xml#p00898] **构图：**黑色轿车与车牌区域
+[word/document.xml#p00899] **运镜：**数字放大模拟真实监控软件
+[word/document.xml#p00900] **画面内容：**
+[word/document.xml#p00902] **江ANB666**
+[word/document.xml#p00904] 监控时间：
+[word/document.xml#p00906] **13:48**
+[word/document.xml#p00908] **对白：**
+[word/document.xml#p00910] 林浩：“进入青溪镇方向。”
+[word/document.xml#p00912] ---
+[word/document.xml#p00914] ### 镜头3｜9—13秒
+[word/document.xml#p00916] **景别：**屏幕近景
+[word/document.xml#p00917] **机位：**同位置
+[word/document.xml#p00918] **构图：**另一段15:39监控
+[word/document.xml#p00919] **运镜：**硬切
+[word/document.xml#p00920] **主体动作：**同一车辆重新驶出
+[word/document.xml#p00921] **声音：**鼠标点击
+[word/document.xml#p00923] ---
+[word/document.xml#p00925] ### 镜头4｜13—18秒
+[word/document.xml#p00927] **景别：**白板特写
+[word/document.xml#p00928] **机位：**侧后方
+[word/document.xml#p00929] **构图：**林浩手写两个时间
+[word/document.xml#p00930] **运镜：**跟手移动
+[word/document.xml#p00932] 画面：
+[word/document.xml#p00934] **13:48进入**
+[word/document.xml#p00936] **15:39离开**
+[word/document.xml#p00938] ---
+[word/document.xml#p00940] ### 镜头5｜18—22秒
+[word/document.xml#p00942] **景别：**双人中近景
+[word/document.xml#p00943] **机位：**白板侧面
+[word/document.xml#p00944] **构图：**林浩前景，陈国锋后方
+[word/document.xml#p00945] **运镜：**缓慢推近
+[word/document.xml#p00947] **对白：**
+[word/document.xml#p00949] 林浩：“苏雨晴本来是去安和镇。这辆车为什么进山区？”
+[word/document.xml#p00951] 陈国锋：“先别下结论。找到周启明再说。”
+[word/document.xml#p00953] ---
+[word/document.xml#p00955] # 第十段｜前一天，还有一个女人
+[word/document.xml#p00957] **总时长：18秒**
+[word/document.xml#p00959] ## 1. 基础设定
+[word/document.xml#p00961] **人物：**
+[word/document.xml#p00963] 陈国锋、林浩。
+[word/document.xml#p00965] **场景：**
+[word/document.xml#p00967] 南川案件调查室。
+[word/document.xml#p00969] **道具：**
+[word/document.xml#p00971] 平台订单记录、电脑、打印件、白板。
+[word/document.xml#p00973] **声音：**
+[word/document.xml#p00975] 无背景音乐、无旁白；鼠标、打印纸、对白。
+[word/document.xml#p00977] ## 2. 氛围与画质
+[word/document.xml#p00979] 16:9、24fps、4K写实电影质感，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm轻颗粒。
+[word/document.xml#p00981] 低饱和冷灰、冷青灰，夜幕逐渐形成，调查室保持冷白灯。
+[word/document.xml#p00983] 无背景音乐、无旁白、无字幕。
+[word/document.xml#p00985] ## 3. 分镜内容
+[word/document.xml#p00987] ### 镜头1｜0—5秒
+[word/document.xml#p00989] **景别：**林浩肩后屏幕中近景
+[word/document.xml#p00990] **机位：**后侧
+[word/document.xml#p00991] **构图：**订单列表占画面
+[word/document.xml#p00992] **运镜：**缓慢推近
+[word/document.xml#p00993] **主体动作：**林浩向前翻查前一日订单
+[word/document.xml#p00995] ---
+[word/document.xml#p00997] ### 镜头2｜5—9秒
+[word/document.xml#p00999] **景别：**屏幕特写
+[word/document.xml#p01000] **机位：**正面
+[word/document.xml#p01001] **构图：**8月23日订单，乘客“陈佳慧”
+[word/document.xml#p01002] **运镜：**固定
+[word/document.xml#p01003] **主体动作：**林浩停住鼠标
+[word/document.xml#p01005] ---
+[word/document.xml#p01007] ### 镜头3｜9—14秒
+[word/document.xml#p01009] **景别：**双人中近景
+[word/document.xml#p01010] **机位：**电脑桌侧面
+[word/document.xml#p01011] **构图：**林浩看向陈国锋
+[word/document.xml#p01012] **运镜：**轻推
+[word/document.xml#p01014] **对白：**
+[word/document.xml#p01016] 林浩：“昨天周启明也接过一个女乘客。”
+[word/document.xml#p01018] 陈国锋：“订单正常吗？”
+[word/document.xml#p01020] 林浩：“也取消过。”
+[word/document.xml#p01022] ---
+[word/document.xml#p01024] ### 镜头4｜14—18秒
+[word/document.xml#p01026] **景别：**陈国锋近景
+[word/document.xml#p01027] **机位：**林浩肩后
+[word/document.xml#p01028] **构图：**陈国锋面部居中
+[word/document.xml#p01029] **运镜：**极轻推近
+[word/document.xml#p01031] **对白：**
+[word/document.xml#p01033] 陈国锋：“把陈佳慧找到。”
+[word/document.xml#p01035] ---
+[word/document.xml#p01037] # 第十一段｜陈佳慧的经历
+[word/document.xml#p01039] **总时长：28秒**
+[word/document.xml#p01041] ## 1. 基础设定
+[word/document.xml#p01043] **人物：**
+[word/document.xml#p01045] 陈佳慧，20多岁中国年轻女性，普通上班族，黑色中长发，简单米灰衬衫或针织上衣、蓝色牛仔裤，神情紧张但理智。
+[word/document.xml#p01047] 陈国锋、林浩，外观保持一致。
+[word/document.xml#p01049] **场景：**
+[word/document.xml#p01051] 普通询问室，浅灰墙、矩形桌、三把椅子。
+[word/document.xml#p01053] **道具：**
+[word/document.xml#p01055] 笔录本、水杯、订单打印件、圆珠笔。
+[word/document.xml#p01057] **声音：**
+[word/document.xml#p01059] 无背景音乐、无旁白；空调轻声、纸张、笔尖、同期对白。
+[word/document.xml#p01061] ## 2. 氛围与画质
+[word/document.xml#p01063] 16:9、24fps、4K真人电影质感。
+[word/document.xml#p01065] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻颗粒。
+[word/document.xml#p01067] 低饱和冷灰色调，均匀冷白顶灯，但人物一侧自然落暗。
+[word/document.xml#p01069] 标准正反打，严格180度轴线。
+[word/document.xml#p01071] 无背景音乐、无旁白、无额外字幕。
+[word/document.xml#p01073] ## 3. 分镜内容
+[word/document.xml#p01075] ### 镜头1｜0—5秒
+[word/document.xml#p01077] **景别：**双人过肩中近景
+[word/document.xml#p01078] **机位：**陈国锋肩后
+[word/document.xml#p01079] **构图：**陈佳慧居中
+[word/document.xml#p01080] **运镜：**固定
+[word/document.xml#p01082] **对白：**
+[word/document.xml#p01084] 陈国锋：“昨天坐过周启明的车？”
+[word/document.xml#p01086] 陈佳慧：“对。他一开始就让我取消订单。”
+[word/document.xml#p01088] ---
+[word/document.xml#p01090] ### 镜头2｜5—10秒
+[word/document.xml#p01092] **景别：**标准反打
+[word/document.xml#p01093] **机位：**陈佳慧肩后
+[word/document.xml#p01094] **构图：**陈国锋正面
+[word/document.xml#p01095] **运镜：**轻推
+[word/document.xml#p01097] **对白：**
+[word/document.xml#p01099] 陈国锋：“为什么？”
+[word/document.xml#p01101] ---
+[word/document.xml#p01103] ### 镜头3｜10—16秒
+[word/document.xml#p01105] **景别：**陈佳慧近景
+[word/document.xml#p01106] **机位：**陈国锋肩后
+[word/document.xml#p01107] **构图：**面部占画面主体
+[word/document.xml#p01108] **运镜：**缓慢推近
+[word/document.xml#p01110] **对白：**
+[word/document.xml#p01112] 陈佳慧：“说微信付就行。”
+[word/document.xml#p01114] 陈国锋画外音：“后来呢？”
+[word/document.xml#p01116] 陈佳慧：“越开越偏。”
+[word/document.xml#p01118] ---
+[word/document.xml#p01120] ### 镜头4｜16—22秒
+[word/document.xml#p01122] **景别：**陈佳慧中近景
+[word/document.xml#p01123] **机位：**略侧前方
+[word/document.xml#p01124] **构图：**双手轻握水杯
+[word/document.xml#p01125] **运镜：**固定
+[word/document.xml#p01127] **对白：**
+[word/document.xml#p01129] 陈佳慧：“他说前面还要接人。可我一直没看见人。我觉得不对，就一直让他停车。”
+[word/document.xml#p01131] ---
+[word/document.xml#p01133] ### 镜头5｜22—28秒
+[word/document.xml#p01135] **景别：**陈佳慧近景→陈国锋林浩双人反应
+[word/document.xml#p01136] **机位：**标准正反打
+[word/document.xml#p01137] **构图：**先陈佳慧，再切两名调查人员
+[word/document.xml#p01138] **运镜：**硬切
+[word/document.xml#p01140] **对白：**
+[word/document.xml#p01142] 陈国锋：“最后呢？”
+[word/document.xml#p01144] 陈佳慧：“我下车了。他还开车跟了我一段。”
+[word/document.xml#p01146] **主体动作：**陈国锋和林浩短暂对视，没有说话。
+[word/document.xml#p01148] ---
+[word/document.xml#p01150] # 第十二段｜调查组升级布控
+[word/document.xml#p01152] **总时长：15秒**
+[word/document.xml#p01154] ## 1. 基础设定
+[word/document.xml#p01156] **人物：**
+[word/document.xml#p01158] 陈国锋、林浩、背景调查人员。
+[word/document.xml#p01160] **场景：**
+[word/document.xml#p01162] 南川案件调查室。
+[word/document.xml#p01164] **道具：**
+[word/document.xml#p01166] 陈佳慧笔录、两天订单、周启明照片、债务资料、电脑、白板。
+[word/document.xml#p01168] **声音：**
+[word/document.xml#p01170] 无背景音乐、无旁白；翻页、键盘、打印机、同期对白。
+[word/document.xml#p01172] ## 2. 氛围与画质
+[word/document.xml#p01174] 16:9、24fps、4K，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片轻微颗粒。
+[word/document.xml#p01176] 整体冷青灰、低饱和，夜间调查室冷白灯，桌面局部暖色台灯。
+[word/document.xml#p01178] 真实动态范围。
+[word/document.xml#p01180] 无背景音乐、无旁白、无字幕。
+[word/document.xml#p01182] ## 3. 分镜内容
+[word/document.xml#p01184] ### 镜头1｜0—5秒
+[word/document.xml#p01186] **景别：**桌面俯拍近景
+[word/document.xml#p01187] **机位：**正上方
+[word/document.xml#p01188] **构图：**陈佳慧笔录、8月23日订单、8月24日订单、周启明照片
+[word/document.xml#p01189] **运镜：**缓慢滑动
+[word/document.xml#p01190] **主体动作：**林浩把经济资料放到桌上
+[word/document.xml#p01191] **声音：**纸张落桌
+[word/document.xml#p01193] ---
+[word/document.xml#p01195] ### 镜头2｜5—10秒
+[word/document.xml#p01197] **景别：**林浩中近景
+[word/document.xml#p01198] **机位：**陈国锋肩后
+[word/document.xml#p01199] **构图：**林浩手里拿资料
+[word/document.xml#p01200] **运镜：**轻推
+[word/document.xml#p01202] **对白：**
+[word/document.xml#p01204] 林浩：“有赌博记录。还有不少债务。”
+[word/document.xml#p01206] ---
+[word/document.xml#p01208] ### 镜头3｜10—15秒
+[word/document.xml#p01210] **景别：**陈国锋近景
+[word/document.xml#p01211] **机位：**林浩肩后
+[word/document.xml#p01212] **构图：**周启明照片位于画面下方前景
+[word/document.xml#p01213] **运镜：**缓慢推近
+[word/document.xml#p01215] **对白：**
+[word/document.xml#p01217] 陈国锋：“按重大嫌疑人处理。全力找人。”
+[word/document.xml#p01219] ---
+[word/document.xml#p01221] # 第十三段｜凌晨四点，周启明落网
+[word/document.xml#p01223] **总时长：20秒**
+[word/document.xml#p01225] ## 1. 基础设定
+[word/document.xml#p01227] **人物：**
+[word/document.xml#p01229] 周启明，保持第一段完全一致的面部和体型，夜间衣着仍为深色上衣、深色长裤。
+[word/document.xml#p01231] 陈国锋、林浩、数名调查人员。
+[word/document.xml#p01233] **场景：**
+[word/document.xml#p01235] 南川市柳安镇凌晨街区。
+[word/document.xml#p01237] **道具：**
+[word/document.xml#p01239] 普通车辆、路灯、手电、手铐。
+[word/document.xml#p01241] **声音：**
+[word/document.xml#p01243] 无背景音乐、无旁白；夜间风声、远处车辆声、脚步声、衣料摩擦、金属扣合声、同期对白。
+[word/document.xml#p01245] ## 2. 氛围与画质
+[word/document.xml#p01247] 16:9横屏，24fps，4K电影级真人写实。
+[word/document.xml#p01249] ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片质感，轻微自然颗粒。
+[word/document.xml#p01251] 凌晨低饱和冷蓝灰色调，路灯偏暗黄色，形成真实冷暖混合。
+[word/document.xml#p01253] 不做动作大片式夸张追捕。
+[word/document.xml#p01255] 无背景音乐、无旁白、无额外字幕。
+[word/document.xml#p01257] ## 3. 分镜内容
+[word/document.xml#p01259] ### 镜头1｜0—4秒
+[word/document.xml#p01261] **时间：**凌晨4点左右
+[word/document.xml#p01262] **景别：**长焦中远景
+[word/document.xml#p01263] **机位：**街道另一端隐藏观察位置
+[word/document.xml#p01264] **构图：**周启明独自从街角出现
+[word/document.xml#p01265] **运镜：**轻微手持跟踪
+[word/document.xml#p01266] **环境细节：**关闭的卷帘门、电动车、路灯
+[word/document.xml#p01267] **声音：**夜风、脚步
+[word/document.xml#p01269] ---
+[word/document.xml#p01271] ### 镜头2｜4—8秒
+[word/document.xml#p01273] **景别：**林浩近景→手机照片特写
+[word/document.xml#p01274] **机位：**车内或街角
+[word/document.xml#p01275] **构图：**林浩比对照片再看真人
+[word/document.xml#p01276] **运镜：**快速切换
+[word/document.xml#p01278] **对白：**
+[word/document.xml#p01280] 林浩：“是他。”
+[word/document.xml#p01282] 陈国锋：“上。”
+[word/document.xml#p01284] ---
+[word/document.xml#p01286] ### 镜头3｜8—14秒
+[word/document.xml#p01288] **景别：**中景
+[word/document.xml#p01289] **机位：**侧后方跟拍
+[word/document.xml#p01290] **构图：**数名调查人员从两侧接近
+[word/document.xml#p01291] **运镜：**快速但稳定跟随
+[word/document.xml#p01292] **主体动作：**周启明听见名字回头，刚想移动，两侧人员直接控制双臂
+[word/document.xml#p01293] **声音：**脚步、衣料摩擦
+[word/document.xml#p01295] **对白：**
+[word/document.xml#p01297] 调查人员：“周启明！”
+[word/document.xml#p01299] ---
+[word/document.xml#p01301] ### 镜头4｜14—20秒
+[word/document.xml#p01303] **景别：**周启明中近景→陈国锋近景
+[word/document.xml#p01304] **机位：**侧面
+[word/document.xml#p01305] **构图：**周启明双手被反扣，陈国锋进入画面
+[word/document.xml#p01306] **运镜：**缓慢推近
+[word/document.xml#p01307] **声音：**手铐金属扣合
+[word/document.xml#p01309] **对白：**
+[word/document.xml#p01311] 陈国锋：“苏雨晴在哪？”
+[word/document.xml#p01313] 周启明沉默。
+[word/document.xml#p01315] 陈国锋：“带走。”
+[word/document.xml#p01317] ---
+[word/document.xml#p01319] # 第十四段｜人在哪
+[word/document.xml#p01321] **总时长：25秒**
+[word/document.xml#p01323] ## 1. 基础设定
+[word/document.xml#p01325] **人物：**
+[word/document.xml#p01327] 周启明、陈国锋、林浩。
+[word/document.xml#p01329] **场景：**
+[word/document.xml#p01331] 正式询问室，浅灰冷墙、矩形桌，固定180°轴线。
+[word/document.xml#p01333] **道具：**
+[word/document.xml#p01335] 苏雨晴照片、江ANB666车辆照片、13:48监控截图、15:39监控截图、陈佳慧笔录。
+[word/document.xml#p01337] **声音：**
+[word/document.xml#p01339] 无背景音乐、无旁白；空调低频、纸张声、人物同期对白。
+[word/document.xml#p01341] ## 2. 氛围与画质
+[word/document.xml#p01343] 16:9、24fps、4K电影级真人写实，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻微颗粒。
+[word/document.xml#p01345] 整体冷灰、冷青灰，冷白顶灯，人物面部一侧自然落暗。
+[word/document.xml#p01347] 所有对白使用标准正反打，严格180度轴线。
+[word/document.xml#p01349] 周启明右侧，陈国锋左侧，林浩与陈国锋同侧，位置全段不变化。
+[word/document.xml#p01351] 无背景音乐、无旁白、无字幕。
+[word/document.xml#p01353] ## 3. 分镜内容
+[word/document.xml#p01355] ### 镜头1｜0—5秒
+[word/document.xml#p01357] **景别：**周启明中近景
+[word/document.xml#p01358] **机位：**陈国锋肩后
+[word/document.xml#p01359] **构图：**周启明居中，桌面照片模糊前景
+[word/document.xml#p01360] **运镜：**缓慢推近
+[word/document.xml#p01362] **对白：**
+[word/document.xml#p01364] 陈国锋：“认识她吗？”
+[word/document.xml#p01366] 周启明：“坐过我的车。”
+[word/document.xml#p01368] ---
+[word/document.xml#p01370] ### 镜头2｜5—10秒
+[word/document.xml#p01372] **景别：**陈国锋中近景
+[word/document.xml#p01373] **机位：**周启明肩后
+[word/document.xml#p01374] **构图：**陈国锋面前只有少量材料
+[word/document.xml#p01375] **运镜：**固定
+[word/document.xml#p01377] **对白：**
+[word/document.xml#p01379] 陈国锋：“送到了吗？”
+[word/document.xml#p01381] ---
+[word/document.xml#p01383] ### 镜头3｜10—14秒
+[word/document.xml#p01385] **景别：**周启明近景
+[word/document.xml#p01386] **机位：**陈国锋肩后
+[word/document.xml#p01387] **构图：**脸部居中
+[word/document.xml#p01388] **运镜：**极慢推近
+[word/document.xml#p01390] **对白：**
+[word/document.xml#p01392] 周启明：“没有。”
+[word/document.xml#p01394] ---
+[word/document.xml#p01396] ### 镜头4｜14—20秒
+[word/document.xml#p01398] **景别：**桌面特写→陈国锋近景
+[word/document.xml#p01399] **机位：**侧俯拍
+[word/document.xml#p01400] **构图：**13:48和15:39截图依次落桌
+[word/document.xml#p01401] **运镜：**跟随手部动作
+[word/document.xml#p01403] **对白：**
+[word/document.xml#p01405] 陈国锋：“13点48，你的车进青溪镇山区。15点39才出来。”
+[word/document.xml#p01407] ---
+[word/document.xml#p01409] ### 镜头5｜20—25秒
+[word/document.xml#p01411] **景别：**周启明近景
+[word/document.xml#p01412] **机位：**陈国锋肩后
+[word/document.xml#p01413] **构图：**陈佳慧笔录和苏雨晴照片被推入前景
+[word/document.xml#p01414] **运镜：**缓慢前推
+[word/document.xml#p01416] **对白：**
+[word/document.xml#p01418] 陈国锋：“昨天那个女乘客，我们也找到了。”
+[word/document.xml#p01420] 周启明抬眼。
+[word/document.xml#p01422] 陈国锋：“人在哪？”
+[word/document.xml#p01424] 周启明长时间沉默，最后嘴唇轻微动了一下，准备开口，镜头切断。
+[word/document.xml#p01426] ---
+[word/document.xml#p01428] # 第十五段｜山坡下
+[word/document.xml#p01430] **总时长：22秒**
+[word/document.xml#p01432] ## 1. 基础设定
+[word/document.xml#p01434] **人物：**
+[word/document.xml#p01436] 陈国锋、林浩、调查人员、救援人员。
+[word/document.xml#p01438] **场景：**
+[word/document.xml#p01440] 青溪镇青石坳村附近山区，凌晨天未亮，山路一侧陡坡。
+[word/document.xml#p01442] **道具：**
+[word/document.xml#p01444] 手电、搜索灯、安全绳、车辆。
+[word/document.xml#p01446] **声音：**
+[word/document.xml#p01448] 无背景音乐、无旁白；风声、树林摩擦、脚步、绳索摩擦、远处呼喊。
+[word/document.xml#p01450] ## 2. 氛围与画质
+[word/document.xml#p01452] 16:9、24fps、4K，Photorealism真人实景。
+[word/document.xml#p01454] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm自然颗粒。
+[word/document.xml#p01456] 凌晨低饱和冷蓝灰，主要依靠车灯、手电与自然天光。
+[word/document.xml#p01458] 真实山区湿气，树叶、泥土、护栏材质清楚。
+[word/document.xml#p01460] 不展示遗体，不做猎奇特写。
+[word/document.xml#p01462] 无背景音乐、无旁白、无字幕。
+[word/document.xml#p01464] ## 3. 分镜内容
+[word/document.xml#p01466] ### 镜头1｜0—5秒
+[word/document.xml#p01468] **景别：**山路大全景
+[word/document.xml#p01469] **机位：**道路斜后方
+[word/document.xml#p01470] **构图：**车辆停靠，调查人员沿护栏散开
+[word/document.xml#p01471] **运镜：**缓慢向前推进
+[word/document.xml#p01472] **环境细节：**护栏外陡坡、杂树林
+[word/document.xml#p01473] **声音：**车辆怠速、风声
+[word/document.xml#p01475] ---
+[word/document.xml#p01477] ### 镜头2｜5—10秒
+[word/document.xml#p01479] **景别：**中景
+[word/document.xml#p01480] **机位：**护栏侧面
+[word/document.xml#p01481] **构图：**救援人员固定安全绳
+[word/document.xml#p01482] **运镜：**轻跟
+[word/document.xml#p01483] **主体动作：**两人沿坡下降
+[word/document.xml#p01484] **声音：**绳索摩擦、碎石滚落
+[word/document.xml#p01486] ---
+[word/document.xml#p01488] ### 镜头3｜10—16秒
+[word/document.xml#p01490] **景别：**坡下第一视角式中远景
+[word/document.xml#p01491] **机位：**跟随搜索人员
+[word/document.xml#p01492] **构图：**手电光在树木与灌木之间扫动
+[word/document.xml#p01493] **运镜：**稳定手持
+[word/document.xml#p01494] **声音：**呼吸、树枝踩断声
+[word/document.xml#p01496] 突然坡下传来：
+[word/document.xml#p01498] “陈队！”
+[word/document.xml#p01500] ---
+[word/document.xml#p01502] ### 镜头4｜16—22秒
+[word/document.xml#p01504] **景别：**陈国锋中近景
+[word/document.xml#p01505] **机位：**护栏侧前方
+[word/document.xml#p01506] **构图：**陈国锋站在护栏旁，后方林浩停下
+[word/document.xml#p01507] **运镜：**缓慢推近
+[word/document.xml#p01509] 坡下再次传来：
+[word/document.xml#p01511] “找到了。”
+[word/document.xml#p01513] **主体动作：**陈国锋没有回答，只盯向坡下。
+[word/document.xml#p01515] **声音：**风声重新占据画面。
+[word/document.xml#p01517] ---
+[word/document.xml#p01519] # 第十六段｜车也找到了
+[word/document.xml#p01521] **总时长：15秒**
+[word/document.xml#p01523] ## 1. 基础设定
+[word/document.xml#p01525] **人物：**
+[word/document.xml#p01527] 林浩、技术人员。
+[word/document.xml#p01529] **场景：**
+[word/document.xml#p01531] 云溪县南桥村外围偏僻道路或空地，上午9点。
+[word/document.xml#p01533] **车辆：**
+[word/document.xml#p01535] 黑色三厢轿车，外观与第一段完全一致，车牌固定：
+[word/document.xml#p01537] **江ANB666**
+[word/document.xml#p01539] **道具：**
+[word/document.xml#p01541] 摄影设备、证物编号牌、手套、车辆。
+[word/document.xml#p01543] **声音：**
+[word/document.xml#p01545] 无背景音乐、无旁白；相机快门、脚步、车辆环境声、同期对白。
+[word/document.xml#p01547] ## 2. 氛围与画质
+[word/document.xml#p01549] 16:9、24fps、4K，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm轻颗粒。
+[word/document.xml#p01551] 清晨阴天冷灰光，低饱和冷青灰，真实乡村环境。
+[word/document.xml#p01553] 无背景音乐、无旁白、无字幕。
+[word/document.xml#p01555] ## 3. 分镜内容
+[word/document.xml#p01557] ### 镜头1｜0—5秒
+[word/document.xml#p01559] **景别：**大全景
+[word/document.xml#p01560] **机位：**村道入口
+[word/document.xml#p01561] **构图：**黑色轿车停在偏僻路边，周围杂草与旧墙
+[word/document.xml#p01562] **运镜：**缓慢前推
+[word/document.xml#p01563] **声音：**鸟声、风声
+[word/document.xml#p01565] ---
+[word/document.xml#p01567] ### 镜头2｜5—10秒
+[word/document.xml#p01569] **景别：**车辆局部连续近景
+[word/document.xml#p01570] **机位：**低位环绕
+[word/document.xml#p01571] **构图：**车牌、车门、轮胎、后排
+[word/document.xml#p01572] **运镜：**慢速侧移
+[word/document.xml#p01574] 车牌清楚：
+[word/document.xml#p01576] **江ANB666**
+[word/document.xml#p01578] ---
+[word/document.xml#p01580] ### 镜头3｜10—15秒
+[word/document.xml#p01582] **景别：**林浩与技术人员中景
+[word/document.xml#p01583] **机位：**车辆右后侧
+[word/document.xml#p01584] **构图：**林浩前景，技术人员戴手套准备勘查
+[word/document.xml#p01585] **运镜：**固定
+[word/document.xml#p01587] **对白：**
+[word/document.xml#p01589] 林浩：“就是这辆。”
+[word/document.xml#p01591] 技术人员：“先完整固定。”
+[word/document.xml#p01593] ---
+[word/document.xml#p01595] # 第十七段｜完整案件被拼出来
+[word/document.xml#p01597] **总时长：28秒**
+[word/document.xml#p01599] ## 1. 基础设定
+[word/document.xml#p01601] **人物：**
+[word/document.xml#p01603] 陈国锋、林浩及少量调查人员。
+[word/document.xml#p01605] **场景：**
+[word/document.xml#p01607] 案件最终还原会议室。
+[word/document.xml#p01609] **道具：**
+[word/document.xml#p01611] 大型白板、8月23日与24日时间线、订单、周启明照片、苏雨晴照片、陈佳慧资料、江ANB666车辆照片、道路地图、转账资料。
+[word/document.xml#p01613] **声音：**
+[word/document.xml#p01615] 无背景音乐、无旁白；纸张、记号笔、桌椅、环境低噪。
+[word/document.xml#p01617] ## 2. 氛围与画质
+[word/document.xml#p01619] 16:9、24fps、4K现实刑侦电影质感。
+[word/document.xml#p01621] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm自然颗粒，低饱和冷灰、冷青灰。
+[word/document.xml#p01623] 室内均匀冷白灯，白板略亮，人物一侧轻微负补光。
+[word/document.xml#p01625] 无背景音乐、无旁白、无额外字幕；时间线文字属于场景白板内容。
+[word/document.xml#p01627] ## 3. 分镜内容
+[word/document.xml#p01629] ### 镜头1｜0—5秒
+[word/document.xml#p01631] **景别：**白板中近景
+[word/document.xml#p01632] **机位：**正面
+[word/document.xml#p01633] **构图：**左侧8月23日，右侧8月24日
+[word/document.xml#p01634] **运镜：**缓慢横移
+[word/document.xml#p01635] **画面内容：**
+[word/document.xml#p01637] 8月23日：
+[word/document.xml#p01639] 陈佳慧
+[word/document.xml#p01640] 取消订单
+[word/document.xml#p01641] 偏僻路线
+[word/document.xml#p01642] 提前下车
+[word/document.xml#p01644] ---
+[word/document.xml#p01646] ### 镜头2｜5—11秒
+[word/document.xml#p01648] **景别：**陈国锋中景
+[word/document.xml#p01649] **机位：**会议桌另一端
+[word/document.xml#p01650] **构图：**陈国锋站在白板前
+[word/document.xml#p01651] **运镜：**缓慢前推
+[word/document.xml#p01652] **主体动作：**指向8月23日材料
+[word/document.xml#p01653] **画面内容：**周启明因赌博和债务产生抢劫女乘客钱财的念头，并提前准备尖刀、头套、胶带；陈佳慧察觉异常提前下车，第一次未得逞。
+[word/document.xml#p01655] ---
+[word/document.xml#p01657] ### 镜头3｜11—17秒
+[word/document.xml#p01659] **景别：**桌面俯拍
+[word/document.xml#p01660] **机位：**正上方
+[word/document.xml#p01661] **构图：**订单、工具记录、陈佳慧笔录依次排列
+[word/document.xml#p01662] **运镜：**平缓滑动
+[word/document.xml#p01663] **声音：**文件翻动
+[word/document.xml#p01664] **画面内容：**不靠人物口述堆信息，而通过证据排列完成视觉拼图。
+[word/document.xml#p01666] ---
+[word/document.xml#p01668] ### 镜头4｜17—23秒
+[word/document.xml#p01670] **景别：**白板近景
+[word/document.xml#p01671] **机位：**侧前方
+[word/document.xml#p01672] **构图：**8月24日时间线
+[word/document.xml#p01673] **运镜：**沿时间线缓慢移动
+[word/document.xml#p01675] 画面：
+[word/document.xml#p01677] 上午接单
+[word/document.xml#p01678] 苏雨晴拒绝取消
+[word/document.xml#p01679] 13:28上车
+[word/document.xml#p01680] 14:15进入岭上村附近山区
+[word/document.xml#p01682] ---
+[word/document.xml#p01684] ### 镜头5｜23—28秒
+[word/document.xml#p01686] **景别：**陈国锋近景→黑色车辆行驶外景
+[word/document.xml#p01687] **机位：**白板侧后
+[word/document.xml#p01688] **构图：**陈国锋看向14:15节点，随即切案件还原
+[word/document.xml#p01689] **运镜：**利用白板黑线遮挡转场
+[word/document.xml#p01690] **光影效果：**室内冷白切至山路阴冷绿色
+[word/document.xml#p01691] **画面内容：**黑色轿车江ANB666进入偏僻山路。
+[word/document.xml#p01693] ---
+[word/document.xml#p01695] # 第十八段｜9000元
+[word/document.xml#p01697] **总时长：25秒**
+[word/document.xml#p01699] ## 1. 基础设定
+[word/document.xml#p01701] **人物：**
+[word/document.xml#p01703] 苏雨晴、周启明。
+[word/document.xml#p01705] 两人外观与第一段完全一致，不得变脸、换衣、改变发型。
+[word/document.xml#p01707] **场景：**
+[word/document.xml#p01709] 青溪镇岭上村附近偏僻山路，下午14:15左右；江ANB666车内。
+[word/document.xml#p01711] **道具：**
+[word/document.xml#p01713] 尖刀、胶带、手机、支付页面、黑色轿车。
+[word/document.xml#p01715] **声音：**
+[word/document.xml#p01717] 无背景音乐、无旁白；汽车怠速、车门机械声、衣物摩擦、呼吸、手机操作声、同期对白。
+[word/document.xml#p01719] ## 2. 氛围与画质
+[word/document.xml#p01721] 16:9、24fps、4K电影级真人写实。
+[word/document.xml#p01723] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm轻颗粒。
+[word/document.xml#p01725] 山区整体低饱和冷绿色、灰绿色，车内自然光被树木遮挡形成明暗移动。
+[word/document.xml#p01727] 犯罪过程动作必须清楚易懂，但不展示开放伤口、不展示喷血、不做猎奇特写。
+[word/document.xml#p01729] 无背景音乐、无旁白、无额外字幕。
+[word/document.xml#p01731] ## 3. 分镜内容
+[word/document.xml#p01733] ### 镜头1｜0—5秒
+[word/document.xml#p01735] **景别：**车内苏雨晴中近景
+[word/document.xml#p01736] **机位：**副驾驶后侧
+[word/document.xml#p01737] **构图：**苏雨晴坐在后排，窗外是明显偏僻山路
+[word/document.xml#p01738] **运镜：**轻微车体自然晃动
+[word/document.xml#p01739] **主体动作：**她不断看窗外，意识到路线异常
+[word/document.xml#p01741] **对白：**
+[word/document.xml#p01743] 苏雨晴：“麻烦停车。”
+[word/document.xml#p01745] ---
+[word/document.xml#p01747] ### 镜头2｜5—10秒
+[word/document.xml#p01749] **景别：**车辆外部中远景→车内中景
+[word/document.xml#p01750] **机位：**山路侧面
+[word/document.xml#p01751] **构图：**黑色车辆靠边停下
+[word/document.xml#p01752] **运镜：**外景固定后快速切车内
+[word/document.xml#p01753] **主体动作：**周启明停车，突然从前排转身，拿出事先准备的尖刀
+[word/document.xml#p01755] **对白：**
+[word/document.xml#p01757] 周启明：“手机拿出来。”
+[word/document.xml#p01759] ---
+[word/document.xml#p01761] ### 镜头3｜10—16秒
+[word/document.xml#p01763] **景别：**车内中景
+[word/document.xml#p01764] **机位：**右后车门侧面
+[word/document.xml#p01765] **构图：**两人完整上半身和手部动作都能看清
+[word/document.xml#p01766] **运镜：**轻微手持增强紧张感
+[word/document.xml#p01767] **主体动作：**苏雨晴本能后退并反抗，周启明强行控制其手臂，随后用胶带限制她的行动
+[word/document.xml#p01768] **声音：**急促呼吸、胶带拉扯声、座椅摩擦
+[word/document.xml#p01769] **光影效果：**树林阴影不断扫过车内
+[word/document.xml#p01770] **画面内容：**明确表现控制过程，不用剪影替代，不拍创口。
+[word/document.xml#p01772] ---
+[word/document.xml#p01774] ### 镜头4｜16—25秒
+[word/document.xml#p01776] **景别：**手机特写→苏雨晴近景→周启明中近景
+[word/document.xml#p01777] **机位：**后排侧面
+[word/document.xml#p01778] **构图：**手机支付界面清楚
+[word/document.xml#p01779] **运镜：**慢推
+[word/document.xml#p01781] 转账金额：
+[word/document.xml#p01783] **9000元**
+[word/document.xml#p01785] 页面显示：
+[word/document.xml#p01787] **转账成功**
+[word/document.xml#p01789] **对白：**
+[word/document.xml#p01791] 苏雨晴：“钱你已经拿到了。放我走。”
+[word/document.xml#p01793] 周启明没有回答。
+[word/document.xml#p01795] **主体动作：**他把手机放下，转身重新发动车辆。
+[word/document.xml#p01797] ---
+[word/document.xml#p01799] # 第十九段｜他没有放人
+[word/document.xml#p01801] **总时长：28秒**
+[word/document.xml#p01803] ## 1. 基础设定
+[word/document.xml#p01805] **人物：**
+[word/document.xml#p01807] 苏雨晴、周启明。
+[word/document.xml#p01809] 人物外观、服饰、车内位置严格延续第十八段。
+[word/document.xml#p01811] **场景：**
+[word/document.xml#p01813] 江ANB666车内→青石坳村附近更偏僻山区道路。
+[word/document.xml#p01815] **道具：**
+[word/document.xml#p01817] 黑色轿车、胶带、尖刀。
+[word/document.xml#p01819] **声音：**
+[word/document.xml#p01821] 无背景音乐、无旁白；发动机、轮胎、风声、树林声、人物呼吸、同期对白。
+[word/document.xml#p01823] ## 2. 氛围与画质
+[word/document.xml#p01825] 16:9、24fps、4K电影级真人写实，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm自然颗粒。
+[word/document.xml#p01827] 整体低饱和冷绿色、冷青灰，下午接近傍晚，树林逐渐遮挡自然光。
+[word/document.xml#p01829] 涉及性侵害的部分不直接展示、不情色化、不出现身体敏感部位。
+[word/document.xml#p01831] 后续杀害过程必须让观众理解具体发生了什么，但保持非血腥：不展示喷血、不展示开放伤口、不做伤口特写。
+[word/document.xml#p01833] 无背景音乐、无旁白、无字幕。
+[word/document.xml#p01835] ## 3. 分镜内容
+[word/document.xml#p01837] ### 镜头1｜0—6秒
+[word/document.xml#p01839] **景别：**车辆外部跟车中远景→车内后排中景
+[word/document.xml#p01840] **机位：**山路侧后方
+[word/document.xml#p01841] **构图：**江ANB666继续驶向更深山区
+[word/document.xml#p01842] **运镜：**跟车后切车内
+[word/document.xml#p01843] **主体动作：**苏雨晴仍受控制，望向窗外
+[word/document.xml#p01844] **声音：**发动机、轮胎压路
+[word/document.xml#p01846] **对白：**
+[word/document.xml#p01848] 苏雨晴：“钱你都拿走了。你还要去哪？”
+[word/document.xml#p01850] 周启明不回答。
+[word/document.xml#p01852] ---
+[word/document.xml#p01854] ### 镜头2｜6—13秒
+[word/document.xml#p01856] **景别：**车辆外部固定远景
+[word/document.xml#p01857] **机位：**树林另一侧远距离
+[word/document.xml#p01858] **构图：**黑色轿车停在空旷偏僻山路边
+[word/document.xml#p01859] **运镜：**固定，不进入车内
+[word/document.xml#p01860] **主体动作：**车辆保持停靠
+[word/document.xml#p01861] **环境细节：**树林、护栏、风吹树叶
+[word/document.xml#p01862] **声音：**仅环境风声与远处鸟叫
+[word/document.xml#p01863] **画面内容：**这段时间代表周启明实施性侵害，不展示过程，不出现情色化内容。
+[word/document.xml#p01865] ---
+[word/document.xml#p01867] ### 镜头3｜13—20秒
+[word/document.xml#p01869] **景别：**车内中近景
+[word/document.xml#p01870] **机位：**后排侧前方
+[word/document.xml#p01871] **构图：**苏雨晴靠在后排一侧，明显虚弱；周启明进入另一侧
+[word/document.xml#p01872] **运镜：**缓慢推近
+[word/document.xml#p01873] **主体动作：**苏雨晴抬头看他，声音很轻
+[word/document.xml#p01875] **对白：**
+[word/document.xml#p01877] 苏雨晴：“我不会说出去。让我走。”
+[word/document.xml#p01879] 周启明没有回答。
+[word/document.xml#p01881] ---
+[word/document.xml#p01883] ### 镜头4｜20—28秒
+[word/document.xml#p01885] **景别：**中景，不用极近景
+[word/document.xml#p01886] **机位：**后排侧面，保持两人上半身完整可见
+[word/document.xml#p01887] **构图：**周启明和苏雨晴均处画面内
+[word/document.xml#p01888] **运镜：**轻微手持，最后缓慢停住
+[word/document.xml#p01889] **主体动作：**周启明突然上前控制苏雨晴颈部，苏雨晴挣扎；随后周启明另一只手拿起尖刀，对其颈部位置实施攻击动作。镜头保持肩颈以上和上半身范围，动作清楚，但刀锋与身体接触处被人物肩部自然遮住，不展示创口、喷血或血液。苏雨晴挣扎逐渐停止。
+[word/document.xml#p01891] 随后切外景：周启明打开后车门，将已经失去反应的苏雨晴从车内拖出，沿护栏方向移动。只拍中远景，明确看到他把人移向陡坡；到达护栏附近后将身体推向坡下，镜头停在周启明身上，不跟随身体下坠。
+[word/document.xml#p01893] **声音：**急促呼吸、衣物摩擦、车门声、风声，最后只剩树林风声。
+[word/document.xml#p01895] ---
+[word/document.xml#p01897] # 第二十段｜判决与结尾
+[word/document.xml#p01899] **总时长：30秒**
+[word/document.xml#p01901] ## 1. 基础设定
+[word/document.xml#p01903] **人物：**
+[word/document.xml#p01905] 周启明、法官、少量法庭工作人员；随后回到苏雨晴、林晓雯。
+[word/document.xml#p01907] **场景：**
+[word/document.xml#p01909] 临江省刑事法庭→第一段清河镇上车点。
+[word/document.xml#p01911] **道具：**
+[word/document.xml#p01913] 判决文件、法官桌、案件卷宗、江ANB666黑色轿车、手机、行李箱。
+[word/document.xml#p01915] **声音：**
+[word/document.xml#p01917] 无背景音乐，无旁白；法庭环境低噪、纸张声、法官同期宣判；回到第一段后恢复街道车辆声与手机通话声。
+[word/document.xml#p01919] ## 2. 氛围与画质
+[word/document.xml#p01921] 16:9、24fps、4K真人电影质感。
+[word/document.xml#p01923] ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻微颗粒。
+[word/document.xml#p01925] 法庭使用中性冷灰色调、克制均匀顶灯；回到第一段时恢复下午自然灰白色调。
+[word/document.xml#p01927] 真实中国刑事审判空间，不使用美式陪审团结构，不出现具体真实机构名称。
+[word/document.xml#p01929] 无背景音乐、无旁白。
+[word/document.xml#p01931] 仅允许剧本规定的结案日期和司法结果作为极简剧情卡片出现，不增加其他字幕。
+[word/document.xml#p01933] ## 3. 分镜内容
+[word/document.xml#p01935] ### 镜头1｜0—6秒
+[word/document.xml#p01937] **景别：**法庭大全景→法官中景
+[word/document.xml#p01938] **机位：**被告席后侧
+[word/document.xml#p01939] **构图：**法官位于画面中心，周启明在前景一侧
+[word/document.xml#p01940] **运镜：**缓慢前推
+[word/document.xml#p01941] **声音：**室内低噪、纸张翻动
+[word/document.xml#p01943] **对白：**
+[word/document.xml#p01945] 法官：“被告人周启明犯抢劫罪。犯强奸罪。犯故意杀人罪。”
+[word/document.xml#p01947] ---
+[word/document.xml#p01949] ### 镜头2｜6—11秒
+[word/document.xml#p01951] **景别：**法官近景→周启明中近景
+[word/document.xml#p01952] **机位：**正面标准轴线
+[word/document.xml#p01953] **构图：**法官宣判后切周启明
+[word/document.xml#p01954] **运镜：**固定
+[word/document.xml#p01956] **对白：**
+[word/document.xml#p01958] 法官：“决定执行死刑。”
+[word/document.xml#p01960] 周启明没有夸张反应，只是低头。
+[word/document.xml#p01962] ---
+[word/document.xml#p01964] ### 镜头3｜11—16秒
+[word/document.xml#p01966] **景别：**判决文件近景
+[word/document.xml#p01967] **机位：**桌面低俯角
+[word/document.xml#p01968] **构图：**文件合拢占画面主体
+[word/document.xml#p01969] **运镜：**缓慢下压
+[word/document.xml#p01971] 画面渐黑。
+[word/document.xml#p01973] 仅出现剧本规定的极简结案文字：
+[word/document.xml#p01975] **临江省高级人民法院二审维持原判**
+[word/document.xml#p01977] **最高人民法院依法核准死刑**
+[word/document.xml#p01979] 随后：
+[word/document.xml#p01981] **2019年8月30日**
+[word/document.xml#p01983] **周启明被依法执行死刑**
+[word/document.xml#p01985] ---
+[word/document.xml#p01987] ### 镜头4｜16—23秒
+[word/document.xml#p01989] **时间：**重新回到2018年8月24日13:28
+[word/document.xml#p01990] **景别：**中景
+[word/document.xml#p01991] **机位：**清河镇上车点右后侧
+[word/document.xml#p01992] **构图：**苏雨晴拉开江ANB666右后车门
+[word/document.xml#p01993] **运镜：**缓慢推近
+[word/document.xml#p01994] **主体动作：**苏雨晴坐进车里，拿手机
+[word/document.xml#p01995] **环境细节：**与第一段完全一致的街道、车辆位置、服装、天气和光线
+[word/document.xml#p01996] **声音：**车门、街道环境、电话接通
+[word/document.xml#p01998] **对白：**
+[word/document.xml#p02000] 林晓雯：“上车了？”
+[word/document.xml#p02002] 苏雨晴：“刚上。”
+[word/document.xml#p02004] ---
+[word/document.xml#p02006] ### 镜头5｜23—30秒
+[word/document.xml#p02008] **景别：**车外中远景逐渐变大全景
+[word/document.xml#p02009] **机位：**道路后方固定
+[word/document.xml#p02010] **构图：**黑色轿车从前景驶向道路尽头
+[word/document.xml#p02011] **运镜：**不跟车，固定让车辆越来越小
+[word/document.xml#p02012] **主体动作：**车辆缓慢驶远
+[word/document.xml#p02013] **声音：**手机通话继续短暂传出，随后车辆声渐远
+[word/document.xml#p02015] **对白：**
+[word/document.xml#p02017] 林晓雯：“三点前后应该能到。快到了给我电话。”
+[word/document.xml#p02019] 苏雨晴：“好。”
+[word/document.xml#p02021] 车辆越来越远。
+[word/document.xml#p02023] 画面自然渐暗。
+[word/document.xml#p02025] 最终黑屏。
+[word/document.xml#p02027] **《最后一单》完。**

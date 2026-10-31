@@ -1,0 +1,11 @@
+{
+  "test_module": "tests/test_workflow_io.py",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "success": true,
+  "helper_sha256": "0b552f949078a991a45518826a196a1495d85a3b3df91a0436911d354994faca",
+  "render_review": "Not performed by this independent IO pass; text, style and package integrity only. Parent owns render check.",
+  "test_fixtures": "E:\\shju\\audit\\20261031_build\\independent-io-test",
+  "original_source_materials_modified": false
+}

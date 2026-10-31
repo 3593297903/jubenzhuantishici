@@ -1,0 +1,19 @@
+{
+  "completed_ranges": [
+    "话音V001—V008"
+  ],
+  "reviewed_ranges": [
+    "V001—V008译义/类别/非话音范围"
+  ],
+  "next_start": "V009 / word/document.xml#p00021",
+  "content_files": [
+    "work/translation-batch1.docx",
+    "work/translation-patch.json"
+  ],
+  "issues": [],
+  "names": {
+    "莉娅/莉亚": "Lia",
+    "克莱尔": "Claire",
+    "格蕾": "Gray"
+  }
+}

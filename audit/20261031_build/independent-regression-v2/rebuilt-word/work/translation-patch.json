@@ -1,0 +1,13 @@
+{
+  "source_sha256": "2bb4dccda54356be4614656dc35acfeccd34caeaa32d1a83b874014d194af0b0",
+  "replacements": [
+    {
+      "id": "V001",
+      "location": "word/document.xml#p00001",
+      "start": 13,
+      "end": 22,
+      "before": "别把那本书弄湿了。",
+      "after": "Don't get that book wet."
+    }
+  ]
+}

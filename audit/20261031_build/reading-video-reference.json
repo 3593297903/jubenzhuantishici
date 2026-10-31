@@ -1,0 +1,122 @@
+{
+  "resource": "参考提示词1.docx",
+  "source_sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a",
+  "extracted_sha256": "d7d8ac6f495ec8367b2d0322da3171d7d1562c3b8fb93b6cb5174e54361a0ca2",
+  "source_record_count": 9861,
+  "main_document_paragraphs": 9860,
+  "footer_paragraphs": 1,
+  "table_count": 1,
+  "table_rows": 14,
+  "table_cells": 70,
+  "reading_method": "精确去重全文批读：首现顺序的4447条不同段落全部逐条实际读取；5414条与此前段落逐字相同的记录以完整line-map对应回原位置。另复核源顺序全部13集和95段标题、第一段完整逐行结构及footer。未将抽取成功当作阅读完成。",
+  "unique_view_sha256": "8444578c61f3f1f04e6ffd0e28dea1d864e737c30f31aae384b8ecc3b29dcdc4",
+  "actual_read_batches_0_based_inclusive": [
+    {
+      "range": [
+        0,
+        599
+      ],
+      "tool_chunk": "16cf4d"
+    },
+    {
+      "range": [
+        600,
+        1199
+      ],
+      "tool_chunk": "3d5c79"
+    },
+    {
+      "range": [
+        1200,
+        1799
+      ],
+      "tool_chunk": "8f9848"
+    },
+    {
+      "range": [
+        1800,
+        2399
+      ],
+      "tool_chunk": "5a748a"
+    },
+    {
+      "range": [
+        2400,
+        2999
+      ],
+      "tool_chunk": "b20258",
+      "truncation_recovered_range": [
+        2667,
+        2694
+      ],
+      "recovery_chunk": "1fac4f"
+    },
+    {
+      "range": [
+        3000,
+        3499
+      ],
+      "tool_chunk": "88a3e0"
+    },
+    {
+      "range": [
+        3500,
+        3949
+      ],
+      "tool_chunk": "0db6c8"
+    },
+    {
+      "range": [
+        3950,
+        4446
+      ],
+      "tool_chunk": "554a23"
+    }
+  ],
+  "source_order_segment_index_review_chunk": "b89b2a",
+  "duplicate_mapping": "video-reference-line-map.json",
+  "all_distinct_text_read": true,
+  "all_source_records_mapped": true,
+  "notes": [
+    "正文中的索引表格已纳入段落抽取；表格14行70格包含表头与13集索引。",
+    "header、footnote、endnote无非空可读正文；footer实际读到part 1 完整视频提示词。",
+    "没有图像、文本框或修订插删需要另行解释。",
+    "这份阅读记录属于模型阅读证据，不代替文档渲染、剧情质量或原音时长的判断。"
+  ],
+  "findings": [
+    {
+      "location": "word/document.xml#p00080—p00212",
+      "method": "完整主体结构按段列基础人物、场景、道具、声音，再氛围画质，再逐镜摄影字段与实际声音。"
+    },
+    {
+      "location": "word/document.xml#p00132、p00144、p00153、p00167—p00199",
+      "method": "话音正文在起声位置仅列一次；后续镜头标承接原发声者，不将听者对口型或再次播放。"
+    },
+    {
+      "location": "word/document.xml#p00076、p00082、p00100、p00111",
+      "method": "全片来源坐标与段内坐标并列，可借鉴双坐标定位方法；本任务无视频时改为对应主稿定位。"
+    },
+    {
+      "location": "word/document.xml#p04315—p04438",
+      "method": "医院现实与回忆插镜区分；明确回忆不成为当前事件，不能重复安排现在的表演。"
+    },
+    {
+      "location": "word/document.xml#p08625—p08734",
+      "method": "同镜光增强属于镜内状态变化，既有同镜标记不虚构一次剪切。"
+    },
+    {
+      "location": "word/document.xml#p09732—p09859",
+      "method": "放到地上再抱腿的持物与动作因果，跨段继承最后状态而非重放。"
+    }
+  ],
+  "must_filter": [
+    "龙族小女儿的人物、龙族世界与剧情、专属法术和动物话音。",
+    "13集、95段、694镜、全片19:57及单集一分多钟不超过两分钟；本任务阶段2每集≤90秒、段4—15秒。",
+    "源480×848、30fps、9:16、2160×3840、ARRI ALEXA35、CookeS4/i、BlackProMist1/8等示例生产参数。",
+    "原视频时码、对应参考画面、原音轨、海报卡、EP题字、预告插镜、英文字幕、姓名场景叠字等；没有本次主稿依据不得生成。",
+    "泛称与参考视频一致、动作音效对应本镜或配乐沿源视频接续，不能替代本任务第二阶段已定具体声音与动作。",
+    "同前镜机位和原文的某些泛化构图不能变成新成品的省略。",
+    "Grandpa/Grandma、Salvin/Solvin/Solven等范例异写不传播到新作品；也不因此赋予第三阶段修改主稿英文权限。"
+  ],
+  "status": "full_distinct_text_read_and_source_order_index_reviewed"
+}

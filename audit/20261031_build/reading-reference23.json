@@ -1,0 +1,161 @@
+{
+  "reviewer": "/root/reference23_forward_review",
+  "date": "2026-10-31 Asia/Shanghai",
+  "purpose": "独立材料读取与方法适用性核对，供三阶段技能建设及小样设计使用",
+  "files": [
+    {
+      "name": "参考剧本2.docx",
+      "source_sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+      "extracted_sha256": "e31977ffd6579b79b44ba5a02ae0e9dbff380ac2a8e5026e30ad54d14f55d456",
+      "reading_method": "模型按完整提取原顺序分批读取；显示时仅去除重复位置前缀，保留逐行编号。未使用unique替代原文。",
+      "line_count": 1218,
+      "read_batches_1_based_inclusive": [
+        {
+          "lines": [
+            1,
+            500
+          ],
+          "tool_chunk_id": "bcb39f"
+        },
+        {
+          "lines": [
+            501,
+            900
+          ],
+          "tool_chunk_id": "675ace"
+        },
+        {
+          "lines": [
+            901,
+            1218
+          ],
+          "tool_chunk_id": "ec3d25"
+        }
+      ],
+      "coverage_complete": true,
+      "unread_ranges": [],
+      "body_tables_and_related_notes_read": true,
+      "visual_render_review": false
+    },
+    {
+      "name": "参考剧本3.docx",
+      "source_sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8",
+      "extracted_sha256": "afa934aea777d13fea10ab7ed717397732f734f8c74dab332f9cc69285501e05",
+      "reading_method": "模型按完整提取原顺序分批读取；显示时仅去除重复位置前缀，保留逐行编号。未使用unique替代原文。",
+      "line_count": 4607,
+      "read_batches_1_based_inclusive": [
+        {
+          "lines": [
+            1,
+            400
+          ],
+          "tool_chunk_id": "85083e"
+        },
+        {
+          "lines": [
+            401,
+            800
+          ],
+          "tool_chunk_id": "1276c3"
+        },
+        {
+          "lines": [
+            801,
+            1200
+          ],
+          "tool_chunk_id": "6fdb09"
+        },
+        {
+          "lines": [
+            1201,
+            1600
+          ],
+          "tool_chunk_id": "317f32"
+        },
+        {
+          "lines": [
+            1601,
+            2000
+          ],
+          "tool_chunk_id": "c0d77f"
+        },
+        {
+          "lines": [
+            2001,
+            2400
+          ],
+          "tool_chunk_id": "eeb4d5"
+        },
+        {
+          "lines": [
+            2191,
+            2211
+          ],
+          "tool_chunk_id": "e8176f"
+        },
+        {
+          "lines": [
+            2401,
+            2700
+          ],
+          "tool_chunk_id": "e8176f"
+        },
+        {
+          "lines": [
+            2701,
+            3000
+          ],
+          "tool_chunk_id": "500fdc"
+        },
+        {
+          "lines": [
+            3001,
+            3300
+          ],
+          "tool_chunk_id": "2e9514"
+        },
+        {
+          "lines": [
+            3301,
+            3600
+          ],
+          "tool_chunk_id": "c00e2d"
+        },
+        {
+          "lines": [
+            3601,
+            3900
+          ],
+          "tool_chunk_id": "79800a"
+        },
+        {
+          "lines": [
+            3901,
+            4200
+          ],
+          "tool_chunk_id": "6cc8aa"
+        },
+        {
+          "lines": [
+            4201,
+            4500
+          ],
+          "tool_chunk_id": "67fb55"
+        },
+        {
+          "lines": [
+            4501,
+            4607
+          ],
+          "tool_chunk_id": "8d09ea"
+        }
+      ],
+      "coverage_complete": true,
+      "unread_ranges": [],
+      "body_tables_and_related_notes_read": true,
+      "visual_render_review": false
+    }
+  ],
+  "truncation_recovery": "参考3第2001–2400行一次工具输出在约2197–2210行压缩；随后明确补读2191–2211行，已覆盖。",
+  "understanding_record": "见 reading-reference23.md。此记录证明团队模型收到并审读的文本范围，不声称视觉排版核对、语义自动保证或整剧效果验证。"
+}

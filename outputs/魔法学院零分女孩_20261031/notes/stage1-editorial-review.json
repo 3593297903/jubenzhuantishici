@@ -1,0 +1,19 @@
+{
+  "read_original_records": [
+    1,
+    1110
+  ],
+  "voice_count": 322,
+  "selected_scope_review": "引号对白逐项比对；p320无引号实际话音；p518/521嵌入动作；p669内心独白；p347明确闪回再次播放；非话音引号p88/p131/p836/p1078保持。",
+  "model_revisions": {
+    "V00584": "Who knows? She can't even find a guarantor, anyway.",
+    "V00789": "Yes. Judging by that, you seem to have magical power. It's just different from the kind most people use.",
+    "V00823": "She can make magic bigger on purpose now?",
+    "V01027": "In addition, Lia still has no confirmed guarantor for her care and training.",
+    "V01096": "Lia's formal guardianship guarantee is now in place."
+  },
+  "timing": "原稿未指定秒码，因此无既有时间冲突可测；二阶段按自然表演设计。",
+  "source_wording_retained": [
+    "p985今天发生的事情的时间措辞按原话保留，不补当日训练事实。"
+  ]
+}

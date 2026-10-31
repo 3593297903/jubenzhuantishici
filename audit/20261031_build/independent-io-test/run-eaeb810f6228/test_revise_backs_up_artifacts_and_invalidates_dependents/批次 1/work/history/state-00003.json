@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-31T05:09:16.775156+00:00",
+  "revision": 3,
+  "input": {
+    "source": "E:\\shju\\audit\\20261031_build\\independent-io-test\\run-eaeb810f6228\\test_revise_backs_up_artifacts_and_invalidates_dependents\\原稿 (中文).txt",
+    "copy": "input\\原稿 (中文).txt",
+    "sha256": "a35eb63ec43591037fa93a44d4db34df1e2888b0cebee8b1f1eb2e41c249c774"
+  },
+  "resources": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ],
+  "stage": 2,
+  "reads": {
+    "1": [
+      {
+        "test_fixture": true
+      }
+    ],
+    "2": [
+      {
+        "test_fixture": true
+      }
+    ]
+  },
+  "progress": {},
+  "stages": {
+    "1": {
+      "status": "complete",
+      "artifacts": {
+        "deliverables\\01_完整英文话音剧本.docx": "ad197a0789ca61eacb9a67fa8774e227f3121abf84565dca7fd23f6bdc12029f",
+        "deliverables\\01_完整英文话音剧本.txt": "d7cec92ac196227beaa54111c1f67fff3c90f39f5b1d40b22a62f4605cf4c25a",
+        "work/voices-stage1.json": "1d8afc383811429d5a93650943759dc361a93f61a3f12f8d30b90ce95fcbe628",
+        "work/reviews/1-fixture.json": "df8d43f75494751856037fecd337312015a93e333922580391b3af3efc23f928",
+        "work/translation-patch.json": "974f0f915890dde9272746b34966ba9a67568082811f9ef1615e4c8e09d092ce",
+        "work/stage1-scope-check.json": "65bb95e01b6c696e982668e299b7ded154efe7d9629bc91e39ea9e4871f0c0d3"
+      }
+    }
+  },
+  "issues": [],
+  "updated_at": "2026-10-31T05:09:17.536222+00:00",
+  "checkpoint_changes": [],
+  "revisions": [
+    {
+      "from": 2,
+      "reason": "独立验证：修改第二阶段一处制作安排",
+      "backup": "work\\versions\\20261031130917520274",
+      "at": "2026-10-31T05:09:17.536222+00:00"
+    }
+  ]
+}

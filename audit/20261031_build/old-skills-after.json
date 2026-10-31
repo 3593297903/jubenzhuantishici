@@ -1,0 +1,27 @@
+{
+  "short-drama-voice-translate": {
+    "agents\\openai.yaml": "ddb0640153b71e5f62877815df9feda4b9c73669ba283692a476b3cddb3ef135",
+    "references\\file-preservation.md": "ff4995cb0a5f504e293438c4c7b2e344a08359ac18a818d13b901d8066da41f8",
+    "references\\translation-quality.md": "49c294a40eca47b57f33efca78225872cf77e55037e0bc17fde225cde3ddcd27",
+    "scripts\\voice_text_io.py": "82979641732eb392628da5034c3ea31a6a7862636ca01260df1bf20ed7546224",
+    "SKILL.md": "328b1a4f20bf696ff8b16a5b30d427b7d3df8ff41216cb67fbed23c3c43fabbc"
+  },
+  "short-drama-adapt-localize": {
+    "agents\\openai.yaml": "9e1d8ae5d67b22a8711028c3256b1309429bc5d59467249b9bc302edae6c775c",
+    "references\\adaptation-contract.md": "b54c646f3f9428e4da6fce4a9a3be92d772feb751f14265229e1128c0a725d91",
+    "references\\data-contract.md": "1c14c867aaea99ded66b8791fdb155907032c3e4ca4756348d400a73f556eca3",
+    "references\\dialogue-and-narration.md": "e00e008c7dab95e1ce35cdc50c5018da51ba47452c318554704265f0bd22f68c",
+    "references\\locale-and-assets.md": "7ad0b96ccf0b3bc4cdbf43b1ab17d58612231509d08f2fab61ac1b739e1ac1a9",
+    "references\\validation-and-repair.md": "1b02894392a76d87aa6a11e1b8196c0c5ef211a587db842bb696b40714a5fb90",
+    "references\\video-prompt-output.md": "2ed625252493a29a33b9815352dd7aa916bc6e5643c633b81b9e0aa8a68aa74f",
+    "scripts\\check_deliverables.py": "7d930744665d994d1b42934d16efeec820bed7e5219a935163e8025d3311ff4c",
+    "scripts\\drama_core.py": "c5139109635061d72112669b70cb6c03931c21b27f4858064b5687d45152a157",
+    "scripts\\export_deliverables.py": "9b009456a011353fc5bef365fac0bf095653c290c8894ef91f600b223cb4e77b",
+    "scripts\\init_project.py": "65fc3c47c5eaef83671a58585958705a05e2155543ed5f5a109c148aa91ce9bc",
+    "scripts\\release_contract.py": "db2625e693af5a3f4be32a956bbe91b68e81d93b6dcd126707ae013456f84685",
+    "scripts\\revise_project.py": "bb1c65b85b4528a57839bc93b3b04395080806193d4d1229985cceea2e4ef98a",
+    "scripts\\source_io.py": "8ac130ac3d02fb2c2cdbd4ae0bd4bd8594f6b226fb3a147eb844562a84fe9e68",
+    "SKILL.md": "9e026a5a1d4ffc2f2870e029a2e237afb06ebd4810deed9a358f191857d69b21",
+    "version.json": "5361ab24c235fa07f35c56e5f26de0bcdb07e0cf45ef5e4e6879aa6bd48ca962"
+  }
+}

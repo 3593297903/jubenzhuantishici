@@ -1,0 +1,172 @@
+[
+  {
+    "id": "V001",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00003:5-8"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Lia!"
+  },
+  {
+    "id": "V002",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00006:4-18"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Claire... did you need something?"
+  },
+  {
+    "id": "V003",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00008:5-15"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Thank you for saving me back there."
+  },
+  {
+    "id": "V004",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00012:5-22"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Actually, I saw something strange back there."
+  },
+  {
+    "id": "V005",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00014:4-10"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Something strange?"
+  },
+  {
+    "id": "V006",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00015:5-37"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Our family has an inherited ability called the Eye of Observation. It lets us see fluctuations in magical energy."
+  },
+  {
+    "id": "V007",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00017:5-31"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "When that fireball came near me, I saw its magic suddenly contract inward."
+  },
+  {
+    "id": "V008",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00019:4-7"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Contract?"
+  },
+  {
+    "id": "V009",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00021:5-33"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Yeah. I don't think the fireball really disappeared. I think you made it really, really small."
+  },
+  {
+    "id": "V010",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00025:4-26"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "But... I always thought all I could do was make other people's magic disappear."
+  },
+  {
+    "id": "V011",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00026:5-22"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "That's why I thought maybe we could figure it out together."
+  },
+  {
+    "id": "V012",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00028:4-10"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "We really can?"
+  },
+  {
+    "id": "V013",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00030:5-36"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Of course. But we'll need Ms. Gray's help to find out if what I saw was right."
+  },
+  {
+    "id": "V014",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00034:5-28"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "By the way, Lia, would you be my partner in the paired magic assessment?"
+  },
+  {
+    "id": "V015",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00036:4-15"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "You... you want to team up with me?"
+  },
+  {
+    "id": "V016",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00038:5-15"
+    ],
+    "speaker": "克莱尔",
+    "kind": "同期对白",
+    "text": "Yeah! I'd like to give it a try with you."
+  },
+  {
+    "id": "V017",
+    "origin": "original",
+    "source_locations": [
+      "word/document.xml#p00041:4-11"
+    ],
+    "speaker": "莉娅",
+    "kind": "同期对白",
+    "text": "Yes! I'd love to!"
+  }
+]

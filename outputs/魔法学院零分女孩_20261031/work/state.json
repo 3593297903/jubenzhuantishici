@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-31T05:25:43.196467+00:00",
+  "revision": 8,
+  "input": {
+    "source": "C:\\Users\\Administrator\\Downloads\\魔法学院里的零分女孩_第01至22集_短法杖施法版_对白逐字保留.docx",
+    "copy": "input\\魔法学院里的零分女孩_第01至22集_短法杖施法版_对白逐字保留.docx",
+    "sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc"
+  },
+  "resources": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ],
+  "stage": 2,
+  "reads": {
+    "1": [
+      {
+        "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+        "start": 1,
+        "end": 150,
+        "total": 1110,
+        "chunk_sha256": "528e7d59f369046fe5ce64da8df1b7ddd0654ed085c47d3dbbb80d477daac0d8",
+        "note": "已读开篇入学零分、担保拒绝、校长维持试读及孤立情境；非话音标题与画面字不译。",
+        "acknowledged_at": "2026-10-31T05:26:50.446453+00:00"
+      },
+      {
+        "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+        "start": 151,
+        "end": 450,
+        "total": 1110,
+        "chunk_sha256": "b608bb91b029f4f80392aef3d2da2def32b55e84692f08671ebbadf003f79e6c",
+        "note": "已读组队拒绝、救人缩火、观察之眼、艾德蒙反应、验证与放大事故及安抚开头；p320内嵌格蕾话音须译；p347是明确回忆再播放。",
+        "acknowledged_at": "2026-10-31T05:26:51.343127+00:00"
+      },
+      {
+        "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+        "start": 451,
+        "end": 780,
+        "total": 1110,
+        "chunk_sha256": "25d51f831c557ec2f3e926eab4565de07c8c4a683a0f675f0ffdf8c7a3a7d9d5",
+        "note": "已读事故安抚、解释、父女争执与校长汇报、翌日坚持搭档、岩弹实验与反冲伤师；p518/521动作内对白、p669明确冒号思想属于话音；其他回忆动作不加旁白。",
+        "acknowledged_at": "2026-10-31T05:27:19.835959+00:00"
+      },
+      {
+        "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+        "start": 781,
+        "end": 1110,
+        "total": 1110,
+        "chunk_sha256": "75f0b223a2ff25345c5149ecf426cbceae96f0e61cc372c4947294b93ba47323",
+        "note": "已读伤后停训、校医、流言、母亲事故真相及托付、安全审查与格蕾担保结局；日期/古树直径/五十倍等事实保留；末尾签名格蕾是画面文字不朗读。",
+        "acknowledged_at": "2026-10-31T05:27:48.865117+00:00"
+      }
+    ],
+    "2": [
+      {
+        "source_sha256": "f5c90013a8ee052e19ea0dff5036e332bb57660c6d4076fa4daec2585136fbdd",
+        "start": 1,
+        "end": 1111,
+        "total": 1111,
+        "chunk_sha256": "c64d494a48d083bbc478b869da50bd57e9dea92a35c9ef7b50d3e4b0d87978bc",
+        "note": "已实际全文读取完成稿TXT1–1111行，依次三批输出1–380/381–760/761–1111；本read精确引用同一sha原序全文；322英语与全体未改动作均已读。",
+        "acknowledged_at": "2026-10-31T05:32:49.142846+00:00"
+      }
+    ]
+  },
+  "progress": {
+    "1": {
+      "completed_ranges": [
+        "第01至22集 p0–1109"
+      ],
+      "reviewed_ranges": [
+        "第01至22集；322话音；成品1–1111行"
+      ],
+      "next_start": "阶段二完整读取阶段一已提交成品",
+      "content_files": [
+        "deliverables/01_完整英文话音剧本.docx",
+        "deliverables/01_完整英文话音剧本.txt",
+        "work/translation-patch.json",
+        "work/voices.json"
+      ],
+      "issues": [],
+      "sha256": {
+        "deliverables/01_完整英文话音剧本.docx": "6d5390560c11d0b0aac8b48398a30f311df4e7bc436d75705c15be32efa6030b",
+        "deliverables/01_完整英文话音剧本.txt": "f5c90013a8ee052e19ea0dff5036e332bb57660c6d4076fa4daec2585136fbdd",
+        "work/translation-patch.json": "d630abead973bf72cc628e88fbcae025e907b737397d4b2acb2a830691419b90",
+        "work/voices.json": "7d90713ca7e5fd16d27ae1df496d3a8a31ff1f85d0c2dca798105e9e282fff92"
+      },
+      "snapshot": "work\\checkpoints\\1-20261031133024311303"
+    }
+  },
+  "stages": {
+    "1": {
+      "status": "complete",
+      "upstream_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+      "artifacts": {
+        "deliverables\\01_完整英文话音剧本.txt": "f5c90013a8ee052e19ea0dff5036e332bb57660c6d4076fa4daec2585136fbdd",
+        "deliverables\\01_完整英文话音剧本.docx": "6d5390560c11d0b0aac8b48398a30f311df4e7bc436d75705c15be32efa6030b",
+        "work/translation-patch.json": "d630abead973bf72cc628e88fbcae025e907b737397d4b2acb2a830691419b90",
+        "work/stage1-scope-check.json": "365fcb15791dfd95202612395b68d550e110066b8607bc3bfb6437c32a7e1a30",
+        "work\\voices-stage1.json": "7d90713ca7e5fd16d27ae1df496d3a8a31ff1f85d0c2dca798105e9e282fff92",
+        "work\\reviews\\1-20261031133026503620.json": "f54001466e6a8d368d2919c49418aaee51fa15bbfbc39f1dc026660f616a2297"
+      },
+      "checks": {
+        "body_equal": true
+      },
+      "completed_at": "2026-10-31T05:30:26.505620+00:00"
+    }
+  },
+  "issues": [],
+  "updated_at": "2026-10-31T05:32:49.142846+00:00",
+  "checkpoint_changes": []
+}

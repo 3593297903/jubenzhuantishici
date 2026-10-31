@@ -1,0 +1,2581 @@
+{
+  "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+  "replacements": [
+    {
+      "id": "V00006",
+      "location": "word/document.xml#p00006",
+      "start": 9,
+      "end": 22,
+      "before": "就是她，入学魔力测试是零。",
+      "after": "That's her. She got a zero on the entrance magic test."
+    },
+    {
+      "id": "V00007",
+      "location": "word/document.xml#p00007",
+      "start": 5,
+      "end": 18,
+      "before": "听说她能让别人的魔法失效。",
+      "after": "I heard she can make other people's magic stop working."
+    },
+    {
+      "id": "V00008",
+      "location": "word/document.xml#p00008",
+      "start": 5,
+      "end": 17,
+      "before": "连魔法都不会，这算什么？",
+      "after": "She can't even use magic. What good is that?"
+    },
+    {
+      "id": "V00014",
+      "location": "word/document.xml#p00014",
+      "start": 4,
+      "end": 42,
+      "before": "莉娅，文化课和魔法理论成绩都是满分，总分已经达到录取条件。下面进行魔力测试。",
+      "after": "Lia, you scored full marks in your academic subjects and magic theory. Your total meets our admission requirements. Now we'll test your magic."
+    },
+    {
+      "id": "V00018",
+      "location": "word/document.xml#p00018",
+      "start": 4,
+      "end": 27,
+      "before": "向检测口释放一点你自己的魔法。任何一种都可以。",
+      "after": "Release a little of your own magic into the testing port. Any kind will do."
+    },
+    {
+      "id": "V00024",
+      "location": "word/document.xml#p00024",
+      "start": 4,
+      "end": 12,
+      "before": "我能再试一次吗？",
+      "after": "Can I try again?"
+    },
+    {
+      "id": "V00025",
+      "location": "word/document.xml#p00025",
+      "start": 4,
+      "end": 11,
+      "before": "可以，慢慢来。",
+      "after": "Of course. Take your time."
+    },
+    {
+      "id": "V00031",
+      "location": "word/document.xml#p00031",
+      "start": 4,
+      "end": 14,
+      "before": "没有检测到外放魔力。",
+      "after": "No magical energy output detected."
+    },
+    {
+      "id": "V00033",
+      "location": "word/document.xml#p00033",
+      "start": 4,
+      "end": 10,
+      "before": "真的是零……",
+      "after": "It really is zero..."
+    },
+    {
+      "id": "V00041",
+      "location": "word/document.xml#p00041",
+      "start": 6,
+      "end": 64,
+      "before": "虽然你的总分以达到录取条件，但是你的魔法测试分数为0，学院允许你先试读。正式入学前，但后续需要落实符合资格的担保人。",
+      "after": "Although your total score meets the admission requirements, you scored zero on the magic test. The academy will let you attend on a trial basis. But before you can formally enroll, you'll need a qualified guarantor."
+    },
+    {
+      "id": "V00043",
+      "location": "word/document.xml#p00043",
+      "start": 8,
+      "end": 11,
+      "before": "好的。",
+      "after": "Okay."
+    },
+    {
+      "id": "V00044",
+      "location": "word/document.xml#p00044",
+      "start": 6,
+      "end": 46,
+      "before": "可以向愿意担保的家族或教师申请。符合资格、愿意承担照护和训练责任的个人，也可以。",
+      "after": "You can apply to a family or teacher willing to act as your guarantor. A qualified individual willing to take responsibility for your care and training can also do it."
+    },
+    {
+      "id": "V00049",
+      "location": "word/document.xml#p00049",
+      "start": 7,
+      "end": 14,
+      "before": "魔力测试是零？",
+      "after": "Zero on the magic test?"
+    },
+    {
+      "id": "V00050",
+      "location": "word/document.xml#p00050",
+      "start": 4,
+      "end": 19,
+      "before": "我的文化课和理论成绩都合格了。",
+      "after": "I passed my academic subjects and theory."
+    },
+    {
+      "id": "V00052",
+      "location": "word/document.xml#p00052",
+      "start": 7,
+      "end": 21,
+      "before": "我们也要考虑学生的施法能力。",
+      "after": "We also have to consider a student's ability to cast spells."
+    },
+    {
+      "id": "V00057",
+      "location": "word/document.xml#p00057",
+      "start": 7,
+      "end": 24,
+      "before": "你就是会让别人魔法失效的那个孩子？",
+      "after": "You're the child who can make other people's magic stop working?"
+    },
+    {
+      "id": "V00059",
+      "location": "word/document.xml#p00059",
+      "start": 4,
+      "end": 19,
+      "before": "有时候会……但我没有想伤害谁。",
+      "after": "Sometimes... But I never meant to hurt anyone."
+    },
+    {
+      "id": "V00060",
+      "location": "word/document.xml#p00060",
+      "start": 7,
+      "end": 32,
+      "before": "我们家族也有孩子在这里。这样的风险，我们承担不起。",
+      "after": "Our family has children here too. We can't take that risk."
+    },
+    {
+      "id": "V00065",
+      "location": "word/document.xml#p00065",
+      "start": 7,
+      "end": 30,
+      "before": "你的情况，我们已经听说了。抱歉，请另找别人吧。",
+      "after": "We've already heard about your situation. I'm sorry. Please find someone else."
+    },
+    {
+      "id": "V00071",
+      "location": "word/document.xml#p00071",
+      "start": 6,
+      "end": 22,
+      "before": "距离截止还有一个月。先把表收好。",
+      "after": "There's still a month until the deadline. Put the form away for now."
+    },
+    {
+      "id": "V00084",
+      "location": "word/document.xml#p00084",
+      "start": 6,
+      "end": 34,
+      "before": "她的担保申请都被退回了。有几个家族还要求学院先停她的课。",
+      "after": "All her guarantor applications have been returned. A few families have even asked the academy to suspend her classes."
+    },
+    {
+      "id": "V00086",
+      "location": "word/document.xml#p00086",
+      "start": 4,
+      "end": 13,
+      "before": "她违反过哪条校规？",
+      "after": "Which school rule has she broken?"
+    },
+    {
+      "id": "V00087",
+      "location": "word/document.xml#p00087",
+      "start": 6,
+      "end": 37,
+      "before": "没有。他们担心她影响其他学生导致其他学生从此再也无法使用魔法。",
+      "after": "None. They're worried she'll affect the other students and leave them unable to use magic ever again."
+    },
+    {
+      "id": "V00089",
+      "location": "word/document.xml#p00089",
+      "start": 4,
+      "end": 24,
+      "before": "她的试读期还没结束。该上的课，先照常上。",
+      "after": "Her trial period isn't over. Let her attend her classes as usual for now."
+    },
+    {
+      "id": "V00091",
+      "location": "word/document.xml#p00091",
+      "start": 6,
+      "end": 16,
+      "before": "那些家族再问起来呢？",
+      "after": "What if those families ask again?"
+    },
+    {
+      "id": "V00092",
+      "location": "word/document.xml#p00092",
+      "start": 4,
+      "end": 16,
+      "before": "就说这是校规，没法更改。",
+      "after": "Tell them these are the school rules. They can't be changed."
+    },
+    {
+      "id": "V00094",
+      "location": "word/document.xml#p00094",
+      "start": 4,
+      "end": 38,
+      "before": "还有，如果有人私下拿魔法攻击或试探她，立即制止。有异常，及时告诉我。",
+      "after": "Also, if anyone privately attacks her with magic or uses it to test her, stop them immediately. If anything unusual happens, tell me right away."
+    },
+    {
+      "id": "V00095",
+      "location": "word/document.xml#p00095",
+      "start": 6,
+      "end": 13,
+      "before": "好的我会照办。",
+      "after": "All right. I'll see to it."
+    },
+    {
+      "id": "V00107",
+      "location": "word/document.xml#p00107",
+      "start": 5,
+      "end": 13,
+      "before": "她还真来上课了。",
+      "after": "She actually showed up for class."
+    },
+    {
+      "id": "V00108",
+      "location": "word/document.xml#p00108",
+      "start": 5,
+      "end": 18,
+      "before": "不是说连担保人都找不到吗？",
+      "after": "Didn't they say she couldn't even find a guarantor?"
+    },
+    {
+      "id": "V00109",
+      "location": "word/document.xml#p00109",
+      "start": 5,
+      "end": 18,
+      "before": "还在试读呢，看她能待多久。",
+      "after": "She's only here on a trial basis. Let's see how long she lasts."
+    },
+    {
+      "id": "V00125",
+      "location": "word/document.xml#p00125",
+      "start": 4,
+      "end": 7,
+      "before": "安静。",
+      "after": "Quiet."
+    },
+    {
+      "id": "V00132",
+      "location": "word/document.xml#p00132",
+      "start": 4,
+      "end": 22,
+      "before": "接下来，我们将进行双人魔法协作考核。",
+      "after": "Next, we'll be doing a partner magic assessment."
+    },
+    {
+      "id": "V00134",
+      "location": "word/document.xml#p00134",
+      "start": 4,
+      "end": 28,
+      "before": "考核主要包括魔法释放和控制，以及两人之间的配合。",
+      "after": "The assessment will mainly cover releasing and controlling magic, and how well you work together."
+    },
+    {
+      "id": "V00136",
+      "location": "word/document.xml#p00136",
+      "start": 4,
+      "end": 21,
+      "before": "现在，你们可以开始选择自己的搭档。",
+      "after": "You may start choosing your partners now."
+    },
+    {
+      "id": "V00140",
+      "location": "word/document.xml#p00140",
+      "start": 5,
+      "end": 13,
+      "before": "我们两个一组吧！",
+      "after": "Let's be partners!"
+    },
+    {
+      "id": "V00141",
+      "location": "word/document.xml#p00141",
+      "start": 5,
+      "end": 8,
+      "before": "好啊！",
+      "after": "Sure!"
+    },
+    {
+      "id": "V00147",
+      "location": "word/document.xml#p00147",
+      "start": 4,
+      "end": 20,
+      "before": "那个……请问，你愿意和我一组吗？",
+      "after": "Um... Would you be my partner?"
+    },
+    {
+      "id": "V00149",
+      "location": "word/document.xml#p00149",
+      "start": 5,
+      "end": 16,
+      "before": "抱歉，我已经有搭档了。",
+      "after": "Sorry, I already have a partner."
+    },
+    {
+      "id": "V00151",
+      "location": "word/document.xml#p00151",
+      "start": 4,
+      "end": 8,
+      "before": "好的……",
+      "after": "Okay..."
+    },
+    {
+      "id": "V00154",
+      "location": "word/document.xml#p00154",
+      "start": 5,
+      "end": 16,
+      "before": "你不会是想跟我组队吧？",
+      "after": "You're not thinking of teaming up with me, are you?"
+    },
+    {
+      "id": "V00156",
+      "location": "word/document.xml#p00156",
+      "start": 5,
+      "end": 34,
+      "before": "你连最简单的魔法都放不出来，到时候难道要我一个人完成考核？",
+      "after": "You can't even cast the simplest spell. Am I supposed to do the whole assessment by myself?"
+    },
+    {
+      "id": "V00158",
+      "location": "word/document.xml#p00158",
+      "start": 4,
+      "end": 22,
+      "before": "就是，谁愿意跟一个零分的学生组队啊？",
+      "after": "Exactly. Who'd want to team up with a student who scored zero?"
+    },
+    {
+      "id": "V00165",
+      "location": "word/document.xml#p00165",
+      "start": 4,
+      "end": 14,
+      "before": "还有谁没有找到搭档？",
+      "after": "Who still needs a partner?"
+    },
+    {
+      "id": "V00172",
+      "location": "word/document.xml#p00172",
+      "start": 4,
+      "end": 24,
+      "before": "今天先进行基础练习，正式分组稍后再确定。",
+      "after": "We'll do some basic practice today. We'll finalize the pairs later."
+    },
+    {
+      "id": "V00174",
+      "location": "word/document.xml#p00174",
+      "start": 4,
+      "end": 15,
+      "before": "所有人准备前往练习场。",
+      "after": "Everyone, get ready to go to the practice field."
+    },
+    {
+      "id": "V00185",
+      "location": "word/document.xml#p00185",
+      "start": 4,
+      "end": 22,
+      "before": "今天先进行基础魔法的释放和控制练习。",
+      "after": "Today we'll practice releasing and controlling basic magic."
+    },
+    {
+      "id": "V00187",
+      "location": "word/document.xml#p00187",
+      "start": 4,
+      "end": 21,
+      "before": "注意施法方向，不要让魔法偏离目标。",
+      "after": "Watch where you're casting. Don't let your magic stray off target."
+    },
+    {
+      "id": "V00194",
+      "location": "word/document.xml#p00194",
+      "start": 4,
+      "end": 19,
+      "before": "维克托，让我们看看你的火球术！",
+      "after": "Viktor, show us your Fireball spell!"
+    },
+    {
+      "id": "V00196",
+      "location": "word/document.xml#p00196",
+      "start": 5,
+      "end": 12,
+      "before": "这有什么难的。",
+      "after": "That's easy."
+    },
+    {
+      "id": "V00201",
+      "location": "word/document.xml#p00201",
+      "start": 5,
+      "end": 9,
+      "before": "什么？！",
+      "after": "What?!"
+    },
+    {
+      "id": "V00205",
+      "location": "word/document.xml#p00205",
+      "start": 5,
+      "end": 7,
+      "before": "啊！",
+      "after": "Ah!"
+    },
+    {
+      "id": "V00210",
+      "location": "word/document.xml#p00210",
+      "start": 4,
+      "end": 7,
+      "before": "小心！",
+      "after": "Watch out!"
+    },
+    {
+      "id": "V00223",
+      "location": "word/document.xml#p00223",
+      "start": 4,
+      "end": 15,
+      "before": "克莱尔，你有没有受伤？",
+      "after": "Claire, are you hurt?"
+    },
+    {
+      "id": "V00225",
+      "location": "word/document.xml#p00225",
+      "start": 5,
+      "end": 11,
+      "before": "没有，老师。",
+      "after": "No, Ms. Grey."
+    },
+    {
+      "id": "V00227",
+      "location": "word/document.xml#p00227",
+      "start": 4,
+      "end": 15,
+      "before": "莉娅，刚才是你做的吗？",
+      "after": "Lia, was that you just now?"
+    },
+    {
+      "id": "V00229",
+      "location": "word/document.xml#p00229",
+      "start": 4,
+      "end": 21,
+      "before": "我……我只是想让那个火球停下来……",
+      "after": "I... I just wanted that fireball to stop..."
+    },
+    {
+      "id": "V00239",
+      "location": "word/document.xml#p00239",
+      "start": 5,
+      "end": 25,
+      "before": "刚才我的火球突然就没了，肯定是她搞的鬼！",
+      "after": "My fireball just vanished! She must've messed with it!"
+    },
+    {
+      "id": "V00240",
+      "location": "word/document.xml#p00240",
+      "start": 4,
+      "end": 24,
+      "before": "我就说她很奇怪，竟然能让别人的魔法消失。",
+      "after": "I told you there was something weird about her. She can actually make other people's magic disappear."
+    },
+    {
+      "id": "V00241",
+      "location": "word/document.xml#p00241",
+      "start": 5,
+      "end": 25,
+      "before": "谁知道她还会不会让我们的魔力也一起消失！",
+      "after": "Who knows if she'll make our magical power disappear too!"
+    },
+    {
+      "id": "V00248",
+      "location": "word/document.xml#p00248",
+      "start": 5,
+      "end": 8,
+      "before": "莉娅！",
+      "after": "Lia!"
+    },
+    {
+      "id": "V00251",
+      "location": "word/document.xml#p00251",
+      "start": 4,
+      "end": 18,
+      "before": "克莱尔……你找我有什么事吗？",
+      "after": "Claire... Did you need something?"
+    },
+    {
+      "id": "V00253",
+      "location": "word/document.xml#p00253",
+      "start": 5,
+      "end": 15,
+      "before": "刚才，谢谢你救了我。",
+      "after": "Thank you for saving me back there."
+    },
+    {
+      "id": "V00257",
+      "location": "word/document.xml#p00257",
+      "start": 5,
+      "end": 22,
+      "before": "其实，刚才我看见了一些奇怪的东西。",
+      "after": "Actually, I saw something strange back there."
+    },
+    {
+      "id": "V00259",
+      "location": "word/document.xml#p00259",
+      "start": 4,
+      "end": 10,
+      "before": "奇怪的东西？",
+      "after": "Something strange?"
+    },
+    {
+      "id": "V00260",
+      "location": "word/document.xml#p00260",
+      "start": 5,
+      "end": 37,
+      "before": "我们家族有一种遗传的能力，叫作观察之眼，可以看见魔法的魔力波动。",
+      "after": "My family has an inherited ability called the Eye of Observation. It lets us see fluctuations in magical energy."
+    },
+    {
+      "id": "V00262",
+      "location": "word/document.xml#p00262",
+      "start": 5,
+      "end": 31,
+      "before": "那个火球靠近我的时候，我看见它的魔力突然向里面收缩。",
+      "after": "When that fireball came toward me, I saw its magical energy suddenly shrink inward."
+    },
+    {
+      "id": "V00264",
+      "location": "word/document.xml#p00264",
+      "start": 4,
+      "end": 7,
+      "before": "收缩？",
+      "after": "Shrink?"
+    },
+    {
+      "id": "V00266",
+      "location": "word/document.xml#p00266",
+      "start": 5,
+      "end": 33,
+      "before": "嗯。我觉得那个火球并没有真正消失，而是被你变得很小很小。",
+      "after": "Yes. I don't think that fireball really disappeared. I think you made it really, really small."
+    },
+    {
+      "id": "V00270",
+      "location": "word/document.xml#p00270",
+      "start": 4,
+      "end": 26,
+      "before": "可是……我一直以为，我只会让别人的魔法消失。",
+      "after": "But... I always thought all I could do was make other people's magic disappear."
+    },
+    {
+      "id": "V00271",
+      "location": "word/document.xml#p00271",
+      "start": 5,
+      "end": 22,
+      "before": "所以我想，也许我们可以一起弄清楚。",
+      "after": "That's why I thought maybe we could figure it out together."
+    },
+    {
+      "id": "V00273",
+      "location": "word/document.xml#p00273",
+      "start": 4,
+      "end": 10,
+      "before": "真的可以吗？",
+      "after": "Could we really?"
+    },
+    {
+      "id": "V00275",
+      "location": "word/document.xml#p00275",
+      "start": 5,
+      "end": 36,
+      "before": "当然。不过我们还要找格蕾老师帮忙，才能知道我看见的到底对不对。",
+      "after": "Of course. But we'll need Ms. Grey's help to check whether what I saw is right."
+    },
+    {
+      "id": "V00279",
+      "location": "word/document.xml#p00279",
+      "start": 5,
+      "end": 28,
+      "before": "对了，莉娅，你愿意和我一起参加双人协作考核吗？",
+      "after": "Oh, Lia, would you take the partner magic assessment with me?"
+    },
+    {
+      "id": "V00281",
+      "location": "word/document.xml#p00281",
+      "start": 4,
+      "end": 15,
+      "before": "你……你愿意和我组队？",
+      "after": "You... You want to team up with me?"
+    },
+    {
+      "id": "V00283",
+      "location": "word/document.xml#p00283",
+      "start": 5,
+      "end": 15,
+      "before": "嗯！我想和你试一试。",
+      "after": "Yes! I'd like to try it with you."
+    },
+    {
+      "id": "V00286",
+      "location": "word/document.xml#p00286",
+      "start": 4,
+      "end": 11,
+      "before": "愿意！我愿意！",
+      "after": "Yes! I'd love to!"
+    },
+    {
+      "id": "V00294",
+      "location": "word/document.xml#p00294",
+      "start": 4,
+      "end": 27,
+      "before": "老爷，有件关于克莱尔小姐的事情，需要向您禀报。",
+      "after": "Sir, there's something about Miss Claire I need to report."
+    },
+    {
+      "id": "V00296",
+      "location": "word/document.xml#p00296",
+      "start": 5,
+      "end": 9,
+      "before": "什么事？",
+      "after": "What is it?"
+    },
+    {
+      "id": "V00297",
+      "location": "word/document.xml#p00297",
+      "start": 4,
+      "end": 37,
+      "before": "克莱尔小姐今天在学院里，主动选择了一名魔力测试为零的女孩作为搭档。",
+      "after": "Today at the academy, Miss Claire chose a girl who scored zero on the magic test as her partner."
+    },
+    {
+      "id": "V00299",
+      "location": "word/document.xml#p00299",
+      "start": 5,
+      "end": 8,
+      "before": "什么？",
+      "after": "What?"
+    },
+    {
+      "id": "V00300",
+      "location": "word/document.xml#p00300",
+      "start": 4,
+      "end": 24,
+      "before": "那个女孩叫莉娅，目前还只是学院的试读生。",
+      "after": "The girl's name is Lia. She's still only attending the academy on a trial basis."
+    },
+    {
+      "id": "V00308",
+      "location": "word/document.xml#p00308",
+      "start": 5,
+      "end": 28,
+      "before": "克莱尔……你竟然选了一个没有魔力的女孩做搭档？",
+      "after": "Claire... You actually chose a girl with no magical power as your partner?"
+    },
+    {
+      "id": "V00314",
+      "location": "word/document.xml#p00314",
+      "start": 5,
+      "end": 46,
+      "before": "那团火没有完全消失。我看见它变得很小，直至普通人肉眼看不见，魔力量也一起弱下去了。",
+      "after": "The fire didn't disappear completely. I saw it get so small you couldn't see it with the naked eye, and its magical energy weakened too."
+    },
+    {
+      "id": "V00320",
+      "location": "word/document.xml#p00320",
+      "start": 33,
+      "end": 45,
+      "before": "确实我有感受到微微的热量",
+      "after": "Yes, I can feel a little warmth."
+    },
+    {
+      "id": "V00333",
+      "location": "word/document.xml#p00333",
+      "start": 5,
+      "end": 13,
+      "before": "你看，我还能用。",
+      "after": "See? I can still use magic."
+    },
+    {
+      "id": "V00347",
+      "location": "word/document.xml#p00347",
+      "start": 5,
+      "end": 13,
+      "before": "你看，我还能用。",
+      "after": "See? I can still use magic."
+    },
+    {
+      "id": "V00357",
+      "location": "word/document.xml#p00357",
+      "start": 5,
+      "end": 13,
+      "before": "怎么会这么大？！",
+      "after": "How did it get so big?!"
+    },
+    {
+      "id": "V00361",
+      "location": "word/document.xml#p00361",
+      "start": 5,
+      "end": 8,
+      "before": "莉娅！",
+      "after": "Lia!"
+    },
+    {
+      "id": "V00363",
+      "location": "word/document.xml#p00363",
+      "start": 4,
+      "end": 12,
+      "before": "我……我刚才……",
+      "after": "I... I just..."
+    },
+    {
+      "id": "V00366",
+      "location": "word/document.xml#p00366",
+      "start": 4,
+      "end": 13,
+      "before": "怎么办……怎么办！",
+      "after": "What do I do... What do I do?!"
+    },
+    {
+      "id": "V00370",
+      "location": "word/document.xml#p00370",
+      "start": 5,
+      "end": 16,
+      "before": "老师！我快控制不住了！",
+      "after": "Ms. Grey! I can't hold it much longer!"
+    },
+    {
+      "id": "V00379",
+      "location": "word/document.xml#p00379",
+      "start": 4,
+      "end": 10,
+      "before": "别慌，稳住！",
+      "after": "Don't panic. Hold steady!"
+    },
+    {
+      "id": "V00381",
+      "location": "word/document.xml#p00381",
+      "start": 4,
+      "end": 18,
+      "before": "克莱尔，先稳住方向，听我的。",
+      "after": "Claire, keep it pointed the same way for now. Listen to me."
+    },
+    {
+      "id": "V00387",
+      "location": "word/document.xml#p00387",
+      "start": 4,
+      "end": 23,
+      "before": "那边没有人。朝空地中央，把火球发出去！",
+      "after": "There's no one over there. Fire it into the middle of that clearing!"
+    },
+    {
+      "id": "V00392",
+      "location": "word/document.xml#p00392",
+      "start": 5,
+      "end": 9,
+      "before": "啊——！",
+      "after": "Aah!"
+    },
+    {
+      "id": "V00402",
+      "location": "word/document.xml#p00402",
+      "start": 4,
+      "end": 7,
+      "before": "低头！",
+      "after": "Get down!"
+    },
+    {
+      "id": "V00412",
+      "location": "word/document.xml#p00412",
+      "start": 5,
+      "end": 20,
+      "before": "我刚才……只放了一颗普通火球。",
+      "after": "All I cast... was an ordinary fireball."
+    },
+    {
+      "id": "V00414",
+      "location": "word/document.xml#p00414",
+      "start": 4,
+      "end": 18,
+      "before": "莉亚，刚才是你把它放大了吗？",
+      "after": "Lia, did you make it bigger just now?"
+    },
+    {
+      "id": "V00422",
+      "location": "word/document.xml#p00422",
+      "start": 5,
+      "end": 13,
+      "before": "你怎么了，莉娅？",
+      "after": "What's wrong, Lia?"
+    },
+    {
+      "id": "V00425",
+      "location": "word/document.xml#p00425",
+      "start": 4,
+      "end": 20,
+      "before": "我不知道……我也不知道怎么回事。",
+      "after": "I don't know... I don't know what happened."
+    },
+    {
+      "id": "V00429",
+      "location": "word/document.xml#p00429",
+      "start": 4,
+      "end": 18,
+      "before": "我刚才明明是想让它变小的……",
+      "after": "I was trying to make it smaller..."
+    },
+    {
+      "id": "V00431",
+      "location": "word/document.xml#p00431",
+      "start": 4,
+      "end": 17,
+      "before": "我没有想到它会变成那样……",
+      "after": "I didn't know it would turn into that..."
+    },
+    {
+      "id": "V00438",
+      "location": "word/document.xml#p00438",
+      "start": 5,
+      "end": 13,
+      "before": "有没有哪里受伤？",
+      "after": "Are you hurt anywhere?"
+    },
+    {
+      "id": "V00440",
+      "location": "word/document.xml#p00440",
+      "start": 4,
+      "end": 16,
+      "before": "刚才差一点就伤到你了……",
+      "after": "I almost hurt you..."
+    },
+    {
+      "id": "V00442",
+      "location": "word/document.xml#p00442",
+      "start": 5,
+      "end": 17,
+      "before": "我没有怪你。我是担心你。",
+      "after": "I'm not blaming you. I'm worried about you."
+    },
+    {
+      "id": "V00446",
+      "location": "word/document.xml#p00446",
+      "start": 4,
+      "end": 20,
+      "before": "现在不用急着解释，先调整好心态。",
+      "after": "You don't have to explain right now. Let's get you feeling calm first."
+    },
+    {
+      "id": "V00448",
+      "location": "word/document.xml#p00448",
+      "start": 4,
+      "end": 13,
+      "before": "看着我，慢慢呼吸。",
+      "after": "Look at me. Breathe slowly."
+    },
+    {
+      "id": "V00455",
+      "location": "word/document.xml#p00455",
+      "start": 5,
+      "end": 12,
+      "before": "你还好吗莉亚。",
+      "after": "Are you okay, Lia?"
+    },
+    {
+      "id": "V00459",
+      "location": "word/document.xml#p00459",
+      "start": 4,
+      "end": 15,
+      "before": "你只说自己记得的就好。",
+      "after": "Just tell me what you remember."
+    },
+    {
+      "id": "V00462",
+      "location": "word/document.xml#p00462",
+      "start": 7,
+      "end": 18,
+      "before": "我刚才……好像走神了。",
+      "after": "I think... I got distracted."
+    },
+    {
+      "id": "V00471",
+      "location": "word/document.xml#p00471",
+      "start": 4,
+      "end": 16,
+      "before": "走神的时候，你在想什么？",
+      "after": "What were you thinking about when you got distracted?"
+    },
+    {
+      "id": "V00473",
+      "location": "word/document.xml#p00473",
+      "start": 4,
+      "end": 39,
+      "before": "我在想……她还能用魔法。我并没有让她的魔力消失。也许我真的能帮到克莱尔",
+      "after": "I was thinking... she can still use magic. I didn't make her magical power disappear. Maybe I really can help Claire."
+    },
+    {
+      "id": "V00476",
+      "location": "word/document.xml#p00476",
+      "start": 4,
+      "end": 12,
+      "before": "我就看了她一眼。",
+      "after": "I just looked at her for a second."
+    },
+    {
+      "id": "V00478",
+      "location": "word/document.xml#p00478",
+      "start": 4,
+      "end": 23,
+      "before": "后来她喊我，我才发现火球已经那么大了。",
+      "after": "Then she called out to me, and that was when I noticed how big the fireball had gotten."
+    },
+    {
+      "id": "V00480",
+      "location": "word/document.xml#p00480",
+      "start": 4,
+      "end": 19,
+      "before": "可是，我没再想着让火球变小了。",
+      "after": "But I wasn't thinking about making the fireball smaller anymore."
+    },
+    {
+      "id": "V00484",
+      "location": "word/document.xml#p00484",
+      "start": 5,
+      "end": 21,
+      "before": "我没有加大魔力，一直和刚才一样。",
+      "after": "I wasn't using any more magical power. I kept it the same as before."
+    },
+    {
+      "id": "V00486",
+      "location": "word/document.xml#p00486",
+      "start": 5,
+      "end": 21,
+      "before": "可它突然变强了，我才快控制不住。",
+      "after": "But it suddenly got stronger. That's why I almost lost control of it."
+    },
+    {
+      "id": "V00490",
+      "location": "word/document.xml#p00490",
+      "start": 4,
+      "end": 30,
+      "before": "看来，你可能不止能够让魔法变小，你还能够让魔法变大。",
+      "after": "It looks like you may be able to do more than make magic smaller. You can make it bigger, too."
+    },
+    {
+      "id": "V00492",
+      "location": "word/document.xml#p00492",
+      "start": 4,
+      "end": 34,
+      "before": "刚才你分心时，能力还在影响火球。控制可能就在那一刻出了差错。",
+      "after": "Your ability was still affecting the fireball when you got distracted. That may have been when your control slipped."
+    },
+    {
+      "id": "V00494",
+      "location": "word/document.xml#p00494",
+      "start": 4,
+      "end": 22,
+      "before": "可我真的不知道，自己怎么让它变大的。",
+      "after": "But I really don't know how I made it bigger."
+    },
+    {
+      "id": "V00497",
+      "location": "word/document.xml#p00497",
+      "start": 4,
+      "end": 22,
+      "before": "那就先记下来，后面我们再慢慢找原因。",
+      "after": "Then let's write that down for now. We can take our time figuring out why later."
+    },
+    {
+      "id": "V00501",
+      "location": "word/document.xml#p00501",
+      "start": 4,
+      "end": 19,
+      "before": "今天先休息，明天我们再找办法。",
+      "after": "Rest for today. We'll look for a way tomorrow."
+    },
+    {
+      "id": "V00505",
+      "location": "word/document.xml#p00505",
+      "start": 5,
+      "end": 13,
+      "before": "明天我们再一起。",
+      "after": "We'll do it together again tomorrow."
+    },
+    {
+      "id": "V00510",
+      "location": "word/document.xml#p00510",
+      "start": 4,
+      "end": 6,
+      "before": "嗯。",
+      "after": "Okay."
+    },
+    {
+      "id": "V00518",
+      "location": "word/document.xml#p00518",
+      "start": 31,
+      "end": 56,
+      "before": "克莱尔，听说你选择了那个魔力测试为零的女孩做搭档？",
+      "after": "Claire, I hear you chose that girl who scored zero on the magic test as your partner?"
+    },
+    {
+      "id": "V00519",
+      "location": "word/document.xml#p00519",
+      "start": 5,
+      "end": 11,
+      "before": "是的，父亲。",
+      "after": "Yes, Father."
+    },
+    {
+      "id": "V00521",
+      "location": "word/document.xml#p00521",
+      "start": 19,
+      "end": 62,
+      "before": "你可是阿什福德家族的人，还继承了家族的观察之眼，为什么要跟一个连魔法都不会的女孩组队？",
+      "after": "You're an Ashford, and you've inherited our family's Eye of Observation. Why would you team up with a girl who can't even use magic?"
+    },
+    {
+      "id": "V00523",
+      "location": "word/document.xml#p00523",
+      "start": 5,
+      "end": 21,
+      "before": "可是父亲，莉娅并不是你想的那样。",
+      "after": "But Father, Lia isn't what you think she is."
+    },
+    {
+      "id": "V00524",
+      "location": "word/document.xml#p00524",
+      "start": 5,
+      "end": 46,
+      "before": "不管她是什么样的人，一个魔力测试为零的学生，作为家族的继承者之一，你让外人怎么看？",
+      "after": "Whatever she's like, she's a student who scored zero on the magic test. You're one of this family's heirs. What will people think?"
+    },
+    {
+      "id": "V00526",
+      "location": "word/document.xml#p00526",
+      "start": 5,
+      "end": 17,
+      "before": "她救过我，而且我相信她。",
+      "after": "She saved me, and I believe in her."
+    },
+    {
+      "id": "V00528",
+      "location": "word/document.xml#p00528",
+      "start": 5,
+      "end": 20,
+      "before": "够了！我命令你明天换一个搭档。",
+      "after": "Enough! I order you to choose a different partner tomorrow."
+    },
+    {
+      "id": "V00529",
+      "location": "word/document.xml#p00529",
+      "start": 5,
+      "end": 16,
+      "before": "可是我已经答应莉娅了。",
+      "after": "But I already promised Lia."
+    },
+    {
+      "id": "V00532",
+      "location": "word/document.xml#p00532",
+      "start": 9,
+      "end": 27,
+      "before": "克莱尔！你要为了那个零分女孩违抗我？",
+      "after": "Claire! You'd defy me for that zero-score girl?"
+    },
+    {
+      "id": "V00534",
+      "location": "word/document.xml#p00534",
+      "start": 5,
+      "end": 25,
+      "before": "父亲，我已经决定了！我就是要和莉娅组队！",
+      "after": "Father, I've made up my mind! I'm teaming up with Lia!"
+    },
+    {
+      "id": "V00535",
+      "location": "word/document.xml#p00535",
+      "start": 5,
+      "end": 21,
+      "before": "那以后出事就不要再想着让我摆平！",
+      "after": "Then don't expect me to fix things for you if something goes wrong!"
+    },
+    {
+      "id": "V00537",
+      "location": "word/document.xml#p00537",
+      "start": 5,
+      "end": 10,
+      "before": "我不会的！",
+      "after": "I won't!"
+    },
+    {
+      "id": "V00543",
+      "location": "word/document.xml#p00543",
+      "start": 4,
+      "end": 24,
+      "before": "校长，关于莉娅的能力，我们有了新的发现。",
+      "after": "Headmaster, we've made a new discovery about Lia's ability."
+    },
+    {
+      "id": "V00545",
+      "location": "word/document.xml#p00545",
+      "start": 4,
+      "end": 9,
+      "before": "什么发现？",
+      "after": "What have you discovered?"
+    },
+    {
+      "id": "V00546",
+      "location": "word/document.xml#p00546",
+      "start": 4,
+      "end": 32,
+      "before": "莉娅并不是让别人的魔法失效或者消失，而是能够让魔法变小。",
+      "after": "Lia doesn't make other people's magic fail or disappear. She can make it smaller."
+    },
+    {
+      "id": "V00548",
+      "location": "word/document.xml#p00548",
+      "start": 4,
+      "end": 7,
+      "before": "变小？",
+      "after": "Smaller?"
+    },
+    {
+      "id": "V00549",
+      "location": "word/document.xml#p00549",
+      "start": 4,
+      "end": 57,
+      "before": "是的。她能将魔法缩小到普通人肉眼无法察觉的程度，所以大家包括她自己才会以为魔法消失了，但实际上魔法还存在。",
+      "after": "Yes. She can shrink magic until ordinary people can't see it with the naked eye. That's why everyone, including Lia herself, thought it had disappeared. But it's actually still there."
+    },
+    {
+      "id": "V00553",
+      "location": "word/document.xml#p00553",
+      "start": 4,
+      "end": 21,
+      "before": "不过，今天我们还发现了另外一件事。",
+      "after": "But we discovered something else today, too."
+    },
+    {
+      "id": "V00555",
+      "location": "word/document.xml#p00555",
+      "start": 4,
+      "end": 8,
+      "before": "什么事？",
+      "after": "What is it?"
+    },
+    {
+      "id": "V00556",
+      "location": "word/document.xml#p00556",
+      "start": 4,
+      "end": 28,
+      "before": "莉娅似乎不只能让魔法变小……她还能够让魔法变大。",
+      "after": "It seems Lia can do more than make magic smaller... She can make it bigger, too."
+    },
+    {
+      "id": "V00558",
+      "location": "word/document.xml#p00558",
+      "start": 4,
+      "end": 17,
+      "before": "什么？！她还能让魔法变大？",
+      "after": "What?! She can make magic bigger, too?"
+    },
+    {
+      "id": "V00559",
+      "location": "word/document.xml#p00559",
+      "start": 4,
+      "end": 36,
+      "before": "是的。今天她在训练中，意外将克莱尔释放的一颗普通火球放大了十倍。",
+      "after": "Yes. During training today, she accidentally made an ordinary fireball Claire had cast ten times its original size."
+    },
+    {
+      "id": "V00560",
+      "location": "word/document.xml#p00560",
+      "start": 4,
+      "end": 8,
+      "before": "十倍？！",
+      "after": "Ten times?!"
+    },
+    {
+      "id": "V00561",
+      "location": "word/document.xml#p00561",
+      "start": 4,
+      "end": 38,
+      "before": "最后我们只能将火球发射到空地上，威力也达到了十倍，但幸好没有人受伤。",
+      "after": "In the end, we had no choice but to fire it into a clearing. It had ten times the power, too. Fortunately, no one was hurt."
+    },
+    {
+      "id": "V00566",
+      "location": "word/document.xml#p00566",
+      "start": 4,
+      "end": 18,
+      "before": "格蕾，这件事先不要对外透露。",
+      "after": "Grey, don't tell anyone else about this for now."
+    },
+    {
+      "id": "V00567",
+      "location": "word/document.xml#p00567",
+      "start": 4,
+      "end": 7,
+      "before": "校长？",
+      "after": "Headmaster?"
+    },
+    {
+      "id": "V00568",
+      "location": "word/document.xml#p00568",
+      "start": 4,
+      "end": 33,
+      "before": "莉娅的能力还没有完全弄清楚，现在传出去，只会引来更多麻烦。",
+      "after": "We still don't fully understand Lia's ability. If word gets out now, it'll only cause more trouble."
+    },
+    {
+      "id": "V00570",
+      "location": "word/document.xml#p00570",
+      "start": 4,
+      "end": 34,
+      "before": "你继续观察她，看看她究竟能做到什么程度。不过一定要注意安全。",
+      "after": "Keep observing her. See just how far her ability can go. But make sure you stay safe."
+    },
+    {
+      "id": "V00571",
+      "location": "word/document.xml#p00571",
+      "start": 4,
+      "end": 10,
+      "before": "明白，校长。",
+      "after": "Understood, Headmaster."
+    },
+    {
+      "id": "V00583",
+      "location": "word/document.xml#p00583",
+      "start": 5,
+      "end": 14,
+      "before": "她怎么还坐在这里？",
+      "after": "Why is she still sitting here?"
+    },
+    {
+      "id": "V00584",
+      "location": "word/document.xml#p00584",
+      "start": 4,
+      "end": 22,
+      "before": "谁知道呢。反正她连个担保人都找不到。",
+      "after": "Who knows? She can't even find a guarantor, anyway."
+    },
+    {
+      "id": "V00589",
+      "location": "word/document.xml#p00589",
+      "start": 5,
+      "end": 27,
+      "before": "克莱尔，你不会真的还要和那个零分女孩组队吧？",
+      "after": "Claire, you're not really still going to team up with that zero-score girl, are you?"
+    },
+    {
+      "id": "V00591",
+      "location": "word/document.xml#p00591",
+      "start": 4,
+      "end": 30,
+      "before": "你可是阿什福德家族的人，跟她组队，不怕给家族丢脸吗？",
+      "after": "You're an Ashford. Aren't you afraid you'll embarrass your family by teaming up with her?"
+    },
+    {
+      "id": "V00596",
+      "location": "word/document.xml#p00596",
+      "start": 5,
+      "end": 12,
+      "before": "早上好，莉娅。",
+      "after": "Good morning, Lia."
+    },
+    {
+      "id": "V00598",
+      "location": "word/document.xml#p00598",
+      "start": 4,
+      "end": 12,
+      "before": "早上好，克莱尔。",
+      "after": "Good morning, Claire."
+    },
+    {
+      "id": "V00605",
+      "location": "word/document.xml#p00605",
+      "start": 4,
+      "end": 13,
+      "before": "克莱尔，你怎么了？",
+      "after": "Claire, what's wrong?"
+    },
+    {
+      "id": "V00607",
+      "location": "word/document.xml#p00607",
+      "start": 5,
+      "end": 11,
+      "before": "嗯？怎么了？",
+      "after": "Huh? What's wrong?"
+    },
+    {
+      "id": "V00608",
+      "location": "word/document.xml#p00608",
+      "start": 4,
+      "end": 23,
+      "before": "你看起来好像有心事，是发生什么事了吗？",
+      "after": "You look like something's on your mind. Did something happen?"
+    },
+    {
+      "id": "V00611",
+      "location": "word/document.xml#p00611",
+      "start": 5,
+      "end": 13,
+      "before": "没什么，别担心。",
+      "after": "It's nothing. Don't worry."
+    },
+    {
+      "id": "V00614",
+      "location": "word/document.xml#p00614",
+      "start": 4,
+      "end": 18,
+      "before": "那……我们今天还一起练习吗？",
+      "after": "Then... are we still practicing together today?"
+    },
+    {
+      "id": "V00616",
+      "location": "word/document.xml#p00616",
+      "start": 5,
+      "end": 9,
+      "before": "当然了。",
+      "after": "Of course."
+    },
+    {
+      "id": "V00617",
+      "location": "word/document.xml#p00617",
+      "start": 4,
+      "end": 8,
+      "before": "真的吗？",
+      "after": "Really?"
+    },
+    {
+      "id": "V00619",
+      "location": "word/document.xml#p00619",
+      "start": 5,
+      "end": 22,
+      "before": "我们不是已经说好，要一起组队了吗？",
+      "after": "Didn't we already agree to be partners?"
+    },
+    {
+      "id": "V00621",
+      "location": "word/document.xml#p00621",
+      "start": 4,
+      "end": 6,
+      "before": "嗯！",
+      "after": "Yeah!"
+    },
+    {
+      "id": "V00629",
+      "location": "word/document.xml#p00629",
+      "start": 4,
+      "end": 24,
+      "before": "上次的火球太危险了。今天我们换一种魔法。",
+      "after": "That fireball was too dangerous last time. Today we'll use a different spell."
+    },
+    {
+      "id": "V00631",
+      "location": "word/document.xml#p00631",
+      "start": 4,
+      "end": 25,
+      "before": "这次由我来释放和控制魔法，克莱尔负责观察。",
+      "after": "This time, I'll cast and control the magic. Claire will observe."
+    },
+    {
+      "id": "V00635",
+      "location": "word/document.xml#p00635",
+      "start": 4,
+      "end": 49,
+      "before": "这是最基础的岩弹术。莉娅，你先试着回想，上次是怎么让火球变大的，这次我们的目的是让它变大。",
+      "after": "This is the most basic Rock Bolt spell. Lia, try to remember how you made the fireball bigger last time. This time, our goal is to make it bigger."
+    },
+    {
+      "id": "V00637",
+      "location": "word/document.xml#p00637",
+      "start": 4,
+      "end": 10,
+      "before": "好的，老师。",
+      "after": "Okay, Ms. Grey."
+    },
+    {
+      "id": "V00645",
+      "location": "word/document.xml#p00645",
+      "start": 5,
+      "end": 11,
+      "before": "它又变小了。",
+      "after": "It got smaller again."
+    },
+    {
+      "id": "V00647",
+      "location": "word/document.xml#p00647",
+      "start": 4,
+      "end": 12,
+      "before": "怎么又变小了……",
+      "after": "Why did it get smaller again..."
+    },
+    {
+      "id": "V00650",
+      "location": "word/document.xml#p00650",
+      "start": 4,
+      "end": 13,
+      "before": "没关系，再试一次。",
+      "after": "It's all right. Try again."
+    },
+    {
+      "id": "V00655",
+      "location": "word/document.xml#p00655",
+      "start": 4,
+      "end": 20,
+      "before": "老师，我明明已经很努力回想了……",
+      "after": "Ms. Grey, I'm trying so hard to remember..."
+    },
+    {
+      "id": "V00656",
+      "location": "word/document.xml#p00656",
+      "start": 4,
+      "end": 33,
+      "before": "别着急。你之前也是在无意中做到的，我们还需要慢慢找出原因。",
+      "after": "Don't rush. You did it without meaning to before. We still need to take our time figuring out why it happened."
+    },
+    {
+      "id": "V00662",
+      "location": "word/document.xml#p00662",
+      "start": 4,
+      "end": 14,
+      "before": "老师，我想再试一次。",
+      "after": "Ms. Grey, I'd like to try again."
+    },
+    {
+      "id": "V00664",
+      "location": "word/document.xml#p00664",
+      "start": 4,
+      "end": 6,
+      "before": "好。",
+      "after": "All right."
+    },
+    {
+      "id": "V00669",
+      "location": "word/document.xml#p00669",
+      "start": 0,
+      "end": 46,
+      "before": "既然之前是因为想帮助克莱尔练习魔法，那这次就试着帮助格蕾老师练习魔法，让老师的岩弹变得更强。",
+      "after": "Since it happened before because I wanted to help Claire practice her magic, this time I'll try helping Ms. Grey practice hers and make her rock bolt stronger."
+    },
+    {
+      "id": "V00674",
+      "location": "word/document.xml#p00674",
+      "start": 9,
+      "end": 20,
+      "before": "老师！这次真的变大了！",
+      "after": "Ms. Grey! It's really getting bigger this time!"
+    },
+    {
+      "id": "V00683",
+      "location": "word/document.xml#p00683",
+      "start": 5,
+      "end": 9,
+      "before": "十倍了！",
+      "after": "Ten times!"
+    },
+    {
+      "id": "V00685",
+      "location": "word/document.xml#p00685",
+      "start": 4,
+      "end": 13,
+      "before": "竟然真的成功了……",
+      "after": "It really worked..."
+    },
+    {
+      "id": "V00689",
+      "location": "word/document.xml#p00689",
+      "start": 5,
+      "end": 10,
+      "before": "二十倍了！",
+      "after": "Twenty times!"
+    },
+    {
+      "id": "V00693",
+      "location": "word/document.xml#p00693",
+      "start": 5,
+      "end": 14,
+      "before": "老师，您的手在抖！",
+      "after": "Ms. Grey, your hand is shaking!"
+    },
+    {
+      "id": "V00695",
+      "location": "word/document.xml#p00695",
+      "start": 4,
+      "end": 11,
+      "before": "我还能坚持住。",
+      "after": "I can still hold it."
+    },
+    {
+      "id": "V00697",
+      "location": "word/document.xml#p00697",
+      "start": 4,
+      "end": 14,
+      "before": "莉娅，不要停，继续！",
+      "after": "Lia, don't stop. Keep going!"
+    },
+    {
+      "id": "V00704",
+      "location": "word/document.xml#p00704",
+      "start": 5,
+      "end": 15,
+      "before": "三十倍……四十倍……",
+      "after": "Thirty times... forty times..."
+    },
+    {
+      "id": "V00706",
+      "location": "word/document.xml#p00706",
+      "start": 9,
+      "end": 14,
+      "before": "五十倍了！",
+      "after": "Fifty times!"
+    },
+    {
+      "id": "V00711",
+      "location": "word/document.xml#p00711",
+      "start": 4,
+      "end": 16,
+      "before": "不行……我快控制不住了！",
+      "after": "No... I can't hold it much longer!"
+    },
+    {
+      "id": "V00713",
+      "location": "word/document.xml#p00713",
+      "start": 4,
+      "end": 7,
+      "before": "老师！",
+      "after": "Ms. Grey!"
+    },
+    {
+      "id": "V00716",
+      "location": "word/document.xml#p00716",
+      "start": 4,
+      "end": 18,
+      "before": "你们退后！我要把它发射出去！",
+      "after": "Get back! I'm going to fire it!"
+    },
+    {
+      "id": "V00740",
+      "location": "word/document.xml#p00740",
+      "start": 8,
+      "end": 13,
+      "before": "格蕾老师！",
+      "after": "Ms. Grey!"
+    },
+    {
+      "id": "V00741",
+      "location": "word/document.xml#p00741",
+      "start": 5,
+      "end": 8,
+      "before": "老师！",
+      "after": "Ms. Grey!"
+    },
+    {
+      "id": "V00750",
+      "location": "word/document.xml#p00750",
+      "start": 4,
+      "end": 13,
+      "before": "老师！您怎么样了？",
+      "after": "Ms. Grey! How are you feeling?"
+    },
+    {
+      "id": "V00752",
+      "location": "word/document.xml#p00752",
+      "start": 5,
+      "end": 15,
+      "before": "老师，您有没有受伤？",
+      "after": "Ms. Grey, are you hurt?"
+    },
+    {
+      "id": "V00754",
+      "location": "word/document.xml#p00754",
+      "start": 4,
+      "end": 23,
+      "before": "我没事……先别扶我起来，先让我缓一下。",
+      "after": "I'm all right... Don't help me up yet. Just give me a moment."
+    },
+    {
+      "id": "V00757",
+      "location": "word/document.xml#p00757",
+      "start": 4,
+      "end": 12,
+      "before": "对不起，老师……",
+      "after": "I'm sorry, Ms. Grey..."
+    },
+    {
+      "id": "V00759",
+      "location": "word/document.xml#p00759",
+      "start": 4,
+      "end": 18,
+      "before": "我没想到岩弹会变得那么大……",
+      "after": "I didn't know the rock bolt would get so big..."
+    },
+    {
+      "id": "V00761",
+      "location": "word/document.xml#p00761",
+      "start": 4,
+      "end": 17,
+      "before": "都是因为我，您才会受伤……",
+      "after": "It's my fault you got hurt..."
+    },
+    {
+      "id": "V00765",
+      "location": "word/document.xml#p00765",
+      "start": 4,
+      "end": 47,
+      "before": "莉娅，刚刚的防御宝石帮我挡住了第一波的冲击，所以我现在还没有什么大碍，你不要责怪自己。",
+      "after": "Lia, the protective gem absorbed the first impact, so I haven't suffered any serious harm. Don't blame yourself."
+    },
+    {
+      "id": "V00767",
+      "location": "word/document.xml#p00767",
+      "start": 4,
+      "end": 23,
+      "before": "是我让你继续的。我以为自己还能控制住。",
+      "after": "I'm the one who told you to keep going. I thought I could still control it."
+    },
+    {
+      "id": "V00769",
+      "location": "word/document.xml#p00769",
+      "start": 4,
+      "end": 17,
+      "before": "看来，我也低估了你的能力。",
+      "after": "It looks like I underestimated your ability, too."
+    },
+    {
+      "id": "V00774",
+      "location": "word/document.xml#p00774",
+      "start": 5,
+      "end": 30,
+      "before": "老师……刚才那颗岩弹，真的是您最开始释放的那颗吗？",
+      "after": "Ms. Grey... was that really the same rock bolt you cast at the start?"
+    },
+    {
+      "id": "V00776",
+      "location": "word/document.xml#p00776",
+      "start": 4,
+      "end": 15,
+      "before": "是的。我一直在维持它。",
+      "after": "Yes. I was maintaining it the whole time."
+    },
+    {
+      "id": "V00777",
+      "location": "word/document.xml#p00777",
+      "start": 5,
+      "end": 29,
+      "before": "可它后来变得那么大，连我都看不清它的魔力变化了。",
+      "after": "But it got so big that even I couldn't make out the changes in its magic anymore."
+    },
+    {
+      "id": "V00779",
+      "location": "word/document.xml#p00779",
+      "start": 4,
+      "end": 32,
+      "before": "看来，莉娅改变魔法的大小，连它的威力也会跟着成倍的增大。",
+      "after": "It seems that when Lia changes a spell's size, its power increases by the same factor."
+    },
+    {
+      "id": "V00784",
+      "location": "word/document.xml#p00784",
+      "start": 7,
+      "end": 20,
+      "before": "我真的有那么强的魔力吗……",
+      "after": "Do I really have that much magical power...?"
+    },
+    {
+      "id": "V00786",
+      "location": "word/document.xml#p00786",
+      "start": 5,
+      "end": 17,
+      "before": "莉娅，你刚才真的做到了。",
+      "after": "Lia, you really did it."
+    },
+    {
+      "id": "V00789",
+      "location": "word/document.xml#p00789",
+      "start": 4,
+      "end": 34,
+      "before": "是的，从这一点判断你应该是具有魔力的，只是与常人所使用的不同",
+      "after": "Yes. Judging by that, you seem to have magical power. It's just different from the kind most people use."
+    },
+    {
+      "id": "V00792",
+      "location": "word/document.xml#p00792",
+      "start": 4,
+      "end": 22,
+      "before": "我真的没事，但今天的训练先到此为止。",
+      "after": "I'm really all right, but that's enough training for today."
+    },
+    {
+      "id": "V00794",
+      "location": "word/document.xml#p00794",
+      "start": 4,
+      "end": 21,
+      "before": "接下来，我们必须重新设计训练方法。",
+      "after": "We'll have to rethink how we train from here on."
+    },
+    {
+      "id": "V00795",
+      "location": "word/document.xml#p00795",
+      "start": 4,
+      "end": 20,
+      "before": "老师……那我以后还能继续练习吗？",
+      "after": "Ms. Grey... will I still be allowed to practice?"
+    },
+    {
+      "id": "V00797",
+      "location": "word/document.xml#p00797",
+      "start": 4,
+      "end": 28,
+      "before": "当然。但在找到安全的方法之前，不能再这样冒险了。",
+      "after": "Of course. But until we find a safe way, we can't take risks like this again."
+    },
+    {
+      "id": "V00809",
+      "location": "word/document.xml#p00809",
+      "start": 4,
+      "end": 33,
+      "before": "幸好防护宝石替你挡下了大部分冲击，不然伤势恐怕会严重得多。",
+      "after": "Luckily, the protective gem absorbed most of the impact. Otherwise, your injuries could have been much worse."
+    },
+    {
+      "id": "V00811",
+      "location": "word/document.xml#p00811",
+      "start": 4,
+      "end": 12,
+      "before": "我知道了，谢谢。",
+      "after": "I understand. Thank you."
+    },
+    {
+      "id": "V00812",
+      "location": "word/document.xml#p00812",
+      "start": 4,
+      "end": 25,
+      "before": "这两天尽量休息，先不要进行高强度魔法训练。",
+      "after": "Try to rest for the next couple of days. No intensive magic training for now."
+    },
+    {
+      "id": "V00818",
+      "location": "word/document.xml#p00818",
+      "start": 4,
+      "end": 25,
+      "before": "校长，关于莉娅的能力，今天又有了新的进展。",
+      "after": "Headmaster, we made more progress with Lia's ability today."
+    },
+    {
+      "id": "V00820",
+      "location": "word/document.xml#p00820",
+      "start": 4,
+      "end": 9,
+      "before": "什么进展？",
+      "after": "What progress?"
+    },
+    {
+      "id": "V00821",
+      "location": "word/document.xml#p00821",
+      "start": 4,
+      "end": 18,
+      "before": "这次她成功主动让魔法变大了。",
+      "after": "This time, she deliberately made a spell bigger."
+    },
+    {
+      "id": "V00823",
+      "location": "word/document.xml#p00823",
+      "start": 4,
+      "end": 17,
+      "before": "她已经能够主动控制放大了？",
+      "after": "She can make magic bigger on purpose now?"
+    },
+    {
+      "id": "V00824",
+      "location": "word/document.xml#p00824",
+      "start": 4,
+      "end": 23,
+      "before": "是的。不过她还无法准确控制放大的程度。",
+      "after": "Yes. But she still can't precisely control how much it grows."
+    },
+    {
+      "id": "V00826",
+      "location": "word/document.xml#p00826",
+      "start": 4,
+      "end": 52,
+      "before": "今天我用土系岩弹术进行实验。原本只是一颗普通大小的岩弹，但在莉娅的影响下，它最终变大到了五十倍。",
+      "after": "Today, I used an earth-magic Rock Bolt spell for the experiment. It started out as an ordinary-sized rock bolt, but under Lia's influence, it eventually grew to fifty times its size."
+    },
+    {
+      "id": "V00828",
+      "location": "word/document.xml#p00828",
+      "start": 4,
+      "end": 9,
+      "before": "五十倍？！",
+      "after": "Fifty times?!"
+    },
+    {
+      "id": "V00829",
+      "location": "word/document.xml#p00829",
+      "start": 4,
+      "end": 31,
+      "before": "是的。最后连我也控制不住，只能将岩弹发射到远处的树林。",
+      "after": "Yes. In the end, even I couldn't control it, so I had to launch it toward the distant woods."
+    },
+    {
+      "id": "V00831",
+      "location": "word/document.xml#p00831",
+      "start": 4,
+      "end": 27,
+      "before": "我被发射时的后坐力弹飞，防护宝石也因此碎裂了。",
+      "after": "The recoil from launching it threw me backward, and my protective gem shattered."
+    },
+    {
+      "id": "V00833",
+      "location": "word/document.xml#p00833",
+      "start": 4,
+      "end": 9,
+      "before": "你受伤了？",
+      "after": "Were you hurt?"
+    },
+    {
+      "id": "V00834",
+      "location": "word/document.xml#p00834",
+      "start": 4,
+      "end": 24,
+      "before": "没有什么大碍，不过训练场受到了严重破坏。",
+      "after": "Nothing serious, but the training ground was badly damaged."
+    },
+    {
+      "id": "V00838",
+      "location": "word/document.xml#p00838",
+      "start": 4,
+      "end": 25,
+      "before": "格蕾，这次的训练经过，你全部记录下来了吗？",
+      "after": "Grey, did you record everything that happened during this training session?"
+    },
+    {
+      "id": "V00839",
+      "location": "word/document.xml#p00839",
+      "start": 4,
+      "end": 10,
+      "before": "是的，校长。",
+      "after": "Yes, Headmaster."
+    },
+    {
+      "id": "V00840",
+      "location": "word/document.xml#p00840",
+      "start": 4,
+      "end": 32,
+      "before": "先保存好这些记录。以后不要再轻易让她尝试如此强大的魔法。",
+      "after": "Keep those records safe for now. Don't let her try magic that powerful again without careful consideration."
+    },
+    {
+      "id": "V00841",
+      "location": "word/document.xml#p00841",
+      "start": 4,
+      "end": 7,
+      "before": "明白。",
+      "after": "Understood."
+    },
+    {
+      "id": "V00848",
+      "location": "word/document.xml#p00848",
+      "start": 7,
+      "end": 25,
+      "before": "这……真的是一次普通魔法训练造成的？",
+      "after": "Was all this... really caused by an ordinary magic training session?"
+    },
+    {
+      "id": "V00850",
+      "location": "word/document.xml#p00850",
+      "start": 7,
+      "end": 18,
+      "before": "听说格蕾老师也受伤了。",
+      "after": "I heard Ms. Grey was injured, too."
+    },
+    {
+      "id": "V00856",
+      "location": "word/document.xml#p00856",
+      "start": 5,
+      "end": 20,
+      "before": "听说了吗？后面的树林都被毁了！",
+      "after": "Did you hear? The woods out back were destroyed!"
+    },
+    {
+      "id": "V00857",
+      "location": "word/document.xml#p00857",
+      "start": 4,
+      "end": 28,
+      "before": "我还听说格蕾老师都受伤了，就是那个零分女孩干的！",
+      "after": "I also heard Ms. Grey got hurt. That zero-score girl did it!"
+    },
+    {
+      "id": "V00858",
+      "location": "word/document.xml#p00858",
+      "start": 5,
+      "end": 17,
+      "before": "我早说了，她就是个怪胎！",
+      "after": "I told you she was a freak!"
+    },
+    {
+      "id": "V00866",
+      "location": "word/document.xml#p00866",
+      "start": 5,
+      "end": 24,
+      "before": "你们根本不知道发生了什么，就不要乱说！",
+      "after": "You don't even know what happened, so stop making things up!"
+    },
+    {
+      "id": "V00867",
+      "location": "word/document.xml#p00867",
+      "start": 5,
+      "end": 22,
+      "before": "那老师受伤，树林被毁，总是真的吧？",
+      "after": "But the teacher got hurt and the woods were destroyed. That's true, isn't it?"
+    },
+    {
+      "id": "V00873",
+      "location": "word/document.xml#p00873",
+      "start": 5,
+      "end": 13,
+      "before": "莉娅，别理他们。",
+      "after": "Lia, don't listen to them."
+    },
+    {
+      "id": "V00878",
+      "location": "word/document.xml#p00878",
+      "start": 6,
+      "end": 20,
+      "before": "校长，校董会送来了一份通知。",
+      "after": "Headmaster, the board of governors has sent a notice."
+    },
+    {
+      "id": "V00881",
+      "location": "word/document.xml#p00881",
+      "start": 6,
+      "end": 37,
+      "before": "几个家族都提出了抗议，认为这样的能力太危险，要求学院尽快处理。",
+      "after": "Several families have lodged protests. They believe this ability is too dangerous and want the academy to deal with it as soon as possible."
+    },
+    {
+      "id": "V00883",
+      "location": "word/document.xml#p00883",
+      "start": 4,
+      "end": 9,
+      "before": "我知道了。",
+      "after": "I see."
+    },
+    {
+      "id": "V00898",
+      "location": "word/document.xml#p00898",
+      "start": 4,
+      "end": 20,
+      "before": "格蕾，有件事，我想你应该知道了。",
+      "after": "Grey, there's something I think you should know now."
+    },
+    {
+      "id": "V00900",
+      "location": "word/document.xml#p00900",
+      "start": 4,
+      "end": 11,
+      "before": "什么事，校长？",
+      "after": "What is it, Headmaster?"
+    },
+    {
+      "id": "V00904",
+      "location": "word/document.xml#p00904",
+      "start": 4,
+      "end": 8,
+      "before": "这是……",
+      "after": "That's..."
+    },
+    {
+      "id": "V00906",
+      "location": "word/document.xml#p00906",
+      "start": 4,
+      "end": 18,
+      "before": "这不是当年教导过我的导师吗？",
+      "after": "Isn't that the mentor who taught me back then?"
+    },
+    {
+      "id": "V00910",
+      "location": "word/document.xml#p00910",
+      "start": 4,
+      "end": 19,
+      "before": "校长，您怎么突然拿出她的照片？",
+      "after": "Headmaster, why have you brought out her photograph all of a sudden?"
+    },
+    {
+      "id": "V00912",
+      "location": "word/document.xml#p00912",
+      "start": 4,
+      "end": 16,
+      "before": "格蕾，她就是莉娅的母亲。",
+      "after": "Grey, she's Lia's mother."
+    },
+    {
+      "id": "V00914",
+      "location": "word/document.xml#p00914",
+      "start": 4,
+      "end": 8,
+      "before": "什么？！",
+      "after": "What?!"
+    },
+    {
+      "id": "V00916",
+      "location": "word/document.xml#p00916",
+      "start": 4,
+      "end": 16,
+      "before": "莉娅……竟然是她的女儿？",
+      "after": "Lia... is her daughter?"
+    },
+    {
+      "id": "V00917",
+      "location": "word/document.xml#p00917",
+      "start": 4,
+      "end": 7,
+      "before": "是的。",
+      "after": "Yes."
+    },
+    {
+      "id": "V00920",
+      "location": "word/document.xml#p00920",
+      "start": 4,
+      "end": 16,
+      "before": "可她当年突然就不见了……",
+      "after": "But she suddenly disappeared back then..."
+    },
+    {
+      "id": "V00922",
+      "location": "word/document.xml#p00922",
+      "start": 4,
+      "end": 34,
+      "before": "我找过她很多次，可一直找不到她。后来连她去了哪里都没人知道。",
+      "after": "I tried to find her so many times, but I never could. Eventually, no one even knew where she'd gone."
+    },
+    {
+      "id": "V00925",
+      "location": "word/document.xml#p00925",
+      "start": 4,
+      "end": 18,
+      "before": "因为她当年根本没有离开学院。",
+      "after": "Because she never left the academy back then."
+    },
+    {
+      "id": "V00927",
+      "location": "word/document.xml#p00927",
+      "start": 4,
+      "end": 9,
+      "before": "什么意思？",
+      "after": "What do you mean?"
+    },
+    {
+      "id": "V00928",
+      "location": "word/document.xml#p00928",
+      "start": 4,
+      "end": 25,
+      "before": "她在当年的那场重大魔法事故中，已经去世了。",
+      "after": "She died in that major magical accident all those years ago."
+    },
+    {
+      "id": "V00930",
+      "location": "word/document.xml#p00930",
+      "start": 4,
+      "end": 10,
+      "before": "去世了……？",
+      "after": "She died...?"
+    },
+    {
+      "id": "V00932",
+      "location": "word/document.xml#p00932",
+      "start": 4,
+      "end": 30,
+      "before": "可是校长，当年学院不是说她因为违规，被除名离开了吗？",
+      "after": "But Headmaster, didn't the academy say she'd been dismissed for breaking the rules and had left?"
+    },
+    {
+      "id": "V00934",
+      "location": "word/document.xml#p00934",
+      "start": 4,
+      "end": 59,
+      "before": "当年的事故涉及几大魔法家族负责的项目。校董会为了不影响各大家族的名誉把事故责任认定为她违规施法，事后将她除名。",
+      "after": "The accident involved a project overseen by several major magical families. To protect the families' reputations, the board of governors ruled that her unauthorized spellcasting had caused the accident and dismissed her afterward."
+    },
+    {
+      "id": "V00935",
+      "location": "word/document.xml#p00935",
+      "start": 4,
+      "end": 45,
+      "before": "他们封存了事故的详细记录，对外只发布了除名和离校的公告，没有公开她已经去世的消息。",
+      "after": "They sealed the detailed accident records. All they announced publicly was her dismissal and departure. They never revealed that she'd died."
+    },
+    {
+      "id": "V00937",
+      "location": "word/document.xml#p00937",
+      "start": 4,
+      "end": 28,
+      "before": "所以……这些年，我一直在找一个早就已经去世的人？",
+      "after": "So... all these years, I've been looking for someone who was already dead?"
+    },
+    {
+      "id": "V00942",
+      "location": "word/document.xml#p00942",
+      "start": 4,
+      "end": 19,
+      "before": "那您是怎么知道莉娅是她女儿的？",
+      "after": "Then how did you know Lia was her daughter?"
+    },
+    {
+      "id": "V00947",
+      "location": "word/document.xml#p00947",
+      "start": 5,
+      "end": 15,
+      "before": "我的女儿……莉娅……",
+      "after": "My daughter... Lia..."
+    },
+    {
+      "id": "V00948",
+      "location": "word/document.xml#p00948",
+      "start": 6,
+      "end": 22,
+      "before": "你先别说话，我已经叫人来救你了！",
+      "after": "Don't try to talk. I've already sent for help!"
+    },
+    {
+      "id": "V00950",
+      "location": "word/document.xml#p00950",
+      "start": 5,
+      "end": 23,
+      "before": "她拥有……一种失传已久的古代魔法……",
+      "after": "She has... an ancient form of magic... lost long ago..."
+    },
+    {
+      "id": "V00953",
+      "location": "word/document.xml#p00953",
+      "start": 5,
+      "end": 16,
+      "before": "请你……替我照顾她……",
+      "after": "Please... look after her for me..."
+    },
+    {
+      "id": "V00954",
+      "location": "word/document.xml#p00954",
+      "start": 6,
+      "end": 20,
+      "before": "我答应你！我一定会照顾好她！",
+      "after": "I promise! I'll make sure she's well cared for!"
+    },
+    {
+      "id": "V00961",
+      "location": "word/document.xml#p00961",
+      "start": 4,
+      "end": 22,
+      "before": "所以，您一直知道莉娅拥有特殊的魔法？",
+      "after": "So you knew all along that Lia had special magic?"
+    },
+    {
+      "id": "V00962",
+      "location": "word/document.xml#p00962",
+      "start": 4,
+      "end": 30,
+      "before": "是的。但她母亲还没有来得及告诉我，那究竟是什么魔法。",
+      "after": "Yes. But her mother never had the chance to tell me exactly what kind of magic it was."
+    },
+    {
+      "id": "V00965",
+      "location": "word/document.xml#p00965",
+      "start": 4,
+      "end": 29,
+      "before": "当年我还不是校长。我看见她为了保护学生，耗尽魔力。",
+      "after": "I wasn't the headmaster back then. I saw her use up all her magical power to protect the students."
+    },
+    {
+      "id": "V00966",
+      "location": "word/document.xml#p00966",
+      "start": 4,
+      "end": 35,
+      "before": "但我赶到的时候，事故已经发生了。我没有亲眼看到最初的失控过程。",
+      "after": "But by the time I got there, the accident had already happened. I didn't see how the magic first went out of control."
+    },
+    {
+      "id": "V00968",
+      "location": "word/document.xml#p00968",
+      "start": 4,
+      "end": 35,
+      "before": "后来我试着调查，可当年的原始记录被封存，关键证据也一直找不到。",
+      "after": "I tried to investigate afterward, but the original records had been sealed, and I could never find the key evidence."
+    },
+    {
+      "id": "V00969",
+      "location": "word/document.xml#p00969",
+      "start": 4,
+      "end": 35,
+      "before": "即使后来我接任了校长，也无法仅凭自己的证言推翻当年的正式结论。",
+      "after": "Even after I became headmaster, my testimony alone wasn't enough to overturn the official findings."
+    },
+    {
+      "id": "V00971",
+      "location": "word/document.xml#p00971",
+      "start": 4,
+      "end": 17,
+      "before": "原来……她就是莉娅的母亲。",
+      "after": "So... she was Lia's mother."
+    },
+    {
+      "id": "V00980",
+      "location": "word/document.xml#p00980",
+      "start": 5,
+      "end": 19,
+      "before": "莉娅，别担心，我会陪着你的。",
+      "after": "Lia, don't worry. I'll be right there with you."
+    },
+    {
+      "id": "V00982",
+      "location": "word/document.xml#p00982",
+      "start": 4,
+      "end": 20,
+      "before": "可是……他们会不会让我离开学院？",
+      "after": "But... what if they make me leave the academy?"
+    },
+    {
+      "id": "V00985",
+      "location": "word/document.xml#p00985",
+      "start": 4,
+      "end": 31,
+      "before": "莉娅，不用害怕。今天发生的事情，我们会向他们解释清楚。",
+      "after": "Lia, don't be afraid. We'll give them a clear explanation of today's events."
+    },
+    {
+      "id": "V00993",
+      "location": "word/document.xml#p00993",
+      "start": 6,
+      "end": 51,
+      "before": "本次安全审查，主要针对莉娅在魔法训练中造成的严重失控事件，以及她是否还能继续留在学院学习。",
+      "after": "This safety review will focus on the serious incident in which Lia's magic went out of control during training, and whether she can remain at the academy."
+    },
+    {
+      "id": "V00996",
+      "location": "word/document.xml#p00996",
+      "start": 4,
+      "end": 14,
+      "before": "各位，审查正式开始。",
+      "after": "Everyone, the review is now in session."
+    },
+    {
+      "id": "V00999",
+      "location": "word/document.xml#p00999",
+      "start": 7,
+      "end": 44,
+      "before": "校长，这个孩子连最基本的魔力测试都无法通过，现在却能把普通岩弹放大五十倍！",
+      "after": "Headmaster, this child can't even pass the most basic magical power test, yet now she can enlarge an ordinary rock bolt fiftyfold!"
+    },
+    {
+      "id": "V01001",
+      "location": "word/document.xml#p01001",
+      "start": 7,
+      "end": 45,
+      "before": "练习场被严重破坏，连负责指导的教师都受了伤。这样的学生，怎么能继续留在学院？",
+      "after": "The training ground was badly damaged, and even her supervising teacher was injured. How can a student like this be allowed to stay at the academy?"
+    },
+    {
+      "id": "V01003",
+      "location": "word/document.xml#p01003",
+      "start": 5,
+      "end": 25,
+      "before": "如果下次受伤的不是老师，而是其他学生呢？",
+      "after": "What if, next time, it's another student who gets hurt instead of a teacher?"
+    },
+    {
+      "id": "V01008",
+      "location": "word/document.xml#p01008",
+      "start": 4,
+      "end": 27,
+      "before": "格蕾，你是当时的指导教师，解释一下事故的经过。",
+      "after": "Grey, you were supervising her at the time. Explain how the accident happened."
+    },
+    {
+      "id": "V01010",
+      "location": "word/document.xml#p01010",
+      "start": 4,
+      "end": 34,
+      "before": "岩弹是由我释放和控制的。莉娅只是按照我的要求，尝试将它放大。",
+      "after": "I cast and controlled the rock bolt. Lia was only trying to enlarge it as I had asked."
+    },
+    {
+      "id": "V01012",
+      "location": "word/document.xml#p01012",
+      "start": 4,
+      "end": 28,
+      "before": "当时我发现魔法的力量还在增加，却仍然要求她继续。",
+      "after": "When I noticed the spell's power was still increasing, I told her to keep going anyway."
+    },
+    {
+      "id": "V01013",
+      "location": "word/document.xml#p01013",
+      "start": 7,
+      "end": 22,
+      "before": "所以，连你也控制不住她的能力？",
+      "after": "So even you can't control her ability?"
+    },
+    {
+      "id": "V01014",
+      "location": "word/document.xml#p01014",
+      "start": 4,
+      "end": 34,
+      "before": "是我高估了自己的控制能力。这次事故，我作为指导教师也有责任。",
+      "after": "I overestimated my own control. As her supervising teacher, I share responsibility for this accident."
+    },
+    {
+      "id": "V01018",
+      "location": "word/document.xml#p01018",
+      "start": 5,
+      "end": 13,
+      "before": "我当时也在现场！",
+      "after": "I was there, too!"
+    },
+    {
+      "id": "V01020",
+      "location": "word/document.xml#p01020",
+      "start": 5,
+      "end": 34,
+      "before": "莉娅不是故意破坏练习场的。她一直在按照格蕾老师的要求练习。",
+      "after": "Lia didn't damage the training ground on purpose. She was following Ms. Grey's instructions the whole time."
+    },
+    {
+      "id": "V01021",
+      "location": "word/document.xml#p01021",
+      "start": 7,
+      "end": 21,
+      "before": "可她造成的危险是真实存在的。",
+      "after": "But the danger she caused was real."
+    },
+    {
+      "id": "V01024",
+      "location": "word/document.xml#p01024",
+      "start": 4,
+      "end": 36,
+      "before": "所以我们已经暂停了高强度训练，接下来也会重新制定安全的教学方法。",
+      "after": "That's why we've already suspended intensive training, and we'll develop a new, safe teaching method."
+    },
+    {
+      "id": "V01027",
+      "location": "word/document.xml#p01027",
+      "start": 6,
+      "end": 27,
+      "before": "除此之外，莉娅的正式监护担保至今仍未落实。",
+      "after": "In addition, Lia still has no confirmed guarantor for her care and training."
+    },
+    {
+      "id": "V01028",
+      "location": "word/document.xml#p01028",
+      "start": 7,
+      "end": 23,
+      "before": "我们家族不会为她承担这样的风险。",
+      "after": "Our family will not take that risk on her behalf."
+    },
+    {
+      "id": "V01029",
+      "location": "word/document.xml#p01029",
+      "start": 7,
+      "end": 13,
+      "before": "我们也不会。",
+      "after": "Neither will ours."
+    },
+    {
+      "id": "V01030",
+      "location": "word/document.xml#p01030",
+      "start": 5,
+      "end": 20,
+      "before": "阿什福德家族同样不会提供担保。",
+      "after": "The Ashford family will not provide a guarantee, either."
+    },
+    {
+      "id": "V01034",
+      "location": "word/document.xml#p01034",
+      "start": 4,
+      "end": 36,
+      "before": "如果没有符合资格的人愿意担保，按照学院规定，莉娅将无法继续留校。",
+      "after": "If no qualified person is willing to act as guarantor, academy rules will not allow Lia to remain here."
+    },
+    {
+      "id": "V01040",
+      "location": "word/document.xml#p01040",
+      "start": 4,
+      "end": 7,
+      "before": "校长。",
+      "after": "Headmaster."
+    },
+    {
+      "id": "V01043",
+      "location": "word/document.xml#p01043",
+      "start": 4,
+      "end": 21,
+      "before": "如果需要有人为她担保，那就由我来。",
+      "after": "If she needs someone to act as guarantor, I'll do it."
+    },
+    {
+      "id": "V01051",
+      "location": "word/document.xml#p01051",
+      "start": 7,
+      "end": 23,
+      "before": "格蕾老师，你知道自己在说什么吗？",
+      "after": "Ms. Grey, do you realize what you're saying?"
+    },
+    {
+      "id": "V01053",
+      "location": "word/document.xml#p01053",
+      "start": 4,
+      "end": 36,
+      "before": "我知道。我愿意接任莉娅的监护人，承担她今后的教学和安全管理责任。",
+      "after": "I do. I'm willing to become Lia's guardian and take responsibility for her education and safety from now on."
+    },
+    {
+      "id": "V01055",
+      "location": "word/document.xml#p01055",
+      "start": 5,
+      "end": 26,
+      "before": "你自己都因为她的魔法受伤了，还要替她担保？",
+      "after": "You've already been injured by her magic, and you still want to act as her guarantor?"
+    },
+    {
+      "id": "V01057",
+      "location": "word/document.xml#p01057",
+      "start": 4,
+      "end": 32,
+      "before": "正因为我是她的老师，所以我更清楚，她还需要有人认真教导。",
+      "after": "Precisely because I'm her teacher, I know how much she still needs someone to teach her properly."
+    },
+    {
+      "id": "V01059",
+      "location": "word/document.xml#p01059",
+      "start": 7,
+      "end": 29,
+      "before": "可如果以后她的魔法再次失控呢？谁来承担责任？",
+      "after": "But what if her magic goes out of control again? Who will take responsibility?"
+    },
+    {
+      "id": "V01061",
+      "location": "word/document.xml#p01061",
+      "start": 4,
+      "end": 46,
+      "before": "我会亲自负责她今后的训练。在她学会稳定控制能力之前，不会再进行高强度的魔法放大实验。",
+      "after": "I'll personally oversee her training from now on. Until she can reliably control her ability, there will be no more intensive magic amplification experiments."
+    },
+    {
+      "id": "V01063",
+      "location": "word/document.xml#p01063",
+      "start": 4,
+      "end": 54,
+      "before": "如果以后在我的监管下再次发生严重的魔法事故，我愿意辞去教师职务，退出皇家魔法学院，并承担相应的责任。",
+      "after": "If another serious magical accident occurs under my supervision, I'm willing to resign from my teaching position, leave the Royal Magic Academy, and accept the responsibility that falls to me."
+    },
+    {
+      "id": "V01070",
+      "location": "word/document.xml#p01070",
+      "start": 4,
+      "end": 17,
+      "before": "莉娅，可以把担保书给我吗？",
+      "after": "Lia, may I have the guarantee form?"
+    },
+    {
+      "id": "V01072",
+      "location": "word/document.xml#p01072",
+      "start": 4,
+      "end": 19,
+      "before": "老师……您真的愿意为我担保吗？",
+      "after": "Ms. Grey... are you really willing to act as my guarantor?"
+    },
+    {
+      "id": "V01074",
+      "location": "word/document.xml#p01074",
+      "start": 4,
+      "end": 7,
+      "before": "当然。",
+      "after": "Of course."
+    },
+    {
+      "id": "V01081",
+      "location": "word/document.xml#p01081",
+      "start": 4,
+      "end": 48,
+      "before": "按照学院规定，符合资格的正式教师可以接任学生监护人。莉亚可以正式留下来，现在谁还有意见。",
+      "after": "Under academy rules, a qualified member of the teaching staff may become a student's guardian. Lia can now stay here officially. Does anyone still object?"
+    },
+    {
+      "id": "V01083",
+      "location": "word/document.xml#p01083",
+      "start": 7,
+      "end": 26,
+      "before": "既然她愿意承担责任……我没有其他意见。",
+      "after": "Since she's willing to take responsibility... I have no further objections."
+    },
+    {
+      "id": "V01085",
+      "location": "word/document.xml#p01085",
+      "start": 7,
+      "end": 19,
+      "before": "但必须有严格的安全限制。",
+      "after": "But there must be strict safety restrictions."
+    },
+    {
+      "id": "V01086",
+      "location": "word/document.xml#p01086",
+      "start": 4,
+      "end": 20,
+      "before": "这一点会写入正式的安全管理要求。",
+      "after": "They'll be included in the formal safety requirements."
+    },
+    {
+      "id": "V01087",
+      "location": "word/document.xml#p01087",
+      "start": 7,
+      "end": 13,
+      "before": "那我也同意。",
+      "after": "Then I agree as well."
+    },
+    {
+      "id": "V01090",
+      "location": "word/document.xml#p01090",
+      "start": 5,
+      "end": 16,
+      "before": "阿什福德家族……同意。",
+      "after": "The Ashford family... agrees."
+    },
+    {
+      "id": "V01094",
+      "location": "word/document.xml#p01094",
+      "start": 4,
+      "end": 26,
+      "before": "既然各位都已同意，那么本次安全审查正式结束。",
+      "after": "Since everyone has agreed, this safety review is officially concluded."
+    },
+    {
+      "id": "V01096",
+      "location": "word/document.xml#p01096",
+      "start": 4,
+      "end": 18,
+      "before": "莉娅的正式监护担保已经成立。",
+      "after": "Lia's formal guardianship guarantee is now in place."
+    },
+    {
+      "id": "V01098",
+      "location": "word/document.xml#p01098",
+      "start": 4,
+      "end": 24,
+      "before": "莉娅，你可以继续留在皇家魔法学院学习了。",
+      "after": "Lia, you may continue studying at the Royal Magic Academy."
+    },
+    {
+      "id": "V01100",
+      "location": "word/document.xml#p01100",
+      "start": 4,
+      "end": 17,
+      "before": "我……我真的可以留下来了？",
+      "after": "I... I can really stay?"
+    },
+    {
+      "id": "V01105",
+      "location": "word/document.xml#p01105",
+      "start": 5,
+      "end": 16,
+      "before": "莉娅！你可以留下来了！",
+      "after": "Lia! You can stay!"
+    },
+    {
+      "id": "V01107",
+      "location": "word/document.xml#p01107",
+      "start": 4,
+      "end": 14,
+      "before": "嗯！我可以留下来了！",
+      "after": "Yes! I can stay!"
+    }
+  ]
+}

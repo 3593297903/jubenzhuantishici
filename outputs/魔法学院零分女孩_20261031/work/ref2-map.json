@@ -1,0 +1,8122 @@
+{
+  "path": "C:\\Users\\Administrator\\.codex\\skills\\short-drama-script-to-video\\assets\\参考剧本2.docx",
+  "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+  "records": [
+    {
+      "location": "word/document.xml#p00000",
+      "text": "可以。下面直接按照你现在最终确认的《最后一单》20段拍摄剧本，生成完整的 **Seedance 2.0 分镜提示词**。"
+    },
+    {
+      "location": "word/document.xml#p00001",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00002",
+      "text": "我严格按你之前确定的规则处理：**每一段都作为独立生成任务理解；每一段都完整保留【基础设定】【氛围与画质】【分镜内容】；后面的段落不会简化；每个镜头全部写明时间、景别、机位、构图、运镜、主体动作、环境细节、声音、光影效果、画面内容；所有明确对白完整写入镜头；每段≤30秒。**"
+    },
+    {
+      "location": "word/document.xml#p00003",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00004",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00005",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00006",
+      "text": "# 第一段｜我上车了"
+    },
+    {
+      "location": "word/document.xml#p00007",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00008",
+      "text": "**总时长：20秒**"
+    },
+    {
+      "location": "word/document.xml#p00009",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00010",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00011",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00012",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00013",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00014",
+      "text": "苏雨晴，19岁左右中国年轻女性，身形匀称偏瘦，自然黑色中长发，简单低马尾，浅灰米色薄外套、白色内搭、蓝色牛仔裤、白色休闲鞋，拖一个普通20寸浅灰色行李箱。"
+    },
+    {
+      "location": "word/document.xml#p00015",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00016",
+      "text": "周启明，27岁左右中国成年男性，中等身高，中等偏瘦体型，自然黑色短发，普通深灰色短袖上衣、深色长裤，外表普通低调，没有明显凶恶特征。"
+    },
+    {
+      "location": "word/document.xml#p00017",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00018",
+      "text": "林晓雯，20岁左右中国年轻女性，黑色齐肩发，浅蓝灰针织开衫、白色内搭、黑色长裤，普通县城年轻女性生活化造型。"
+    },
+    {
+      "location": "word/document.xml#p00019",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00020",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00021",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00022",
+      "text": "2018年8月24日下午，临江省南川市清河镇普通县城道路旁；随后切云溪县安和镇林晓雯住处。"
+    },
+    {
+      "location": "word/document.xml#p00023",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00024",
+      "text": "**车辆：**"
+    },
+    {
+      "location": "word/document.xml#p00025",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00026",
+      "text": "黑色普通家用三厢轿车，虚构车牌固定为："
+    },
+    {
+      "location": "word/document.xml#p00027",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00028",
+      "text": "**江ANB666**"
+    },
+    {
+      "location": "word/document.xml#p00029",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00030",
+      "text": "所有后续车辆外观、内饰、轮毂、车身比例必须完全一致。"
+    },
+    {
+      "location": "word/document.xml#p00031",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00032",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00033",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00034",
+      "text": "手机、浅灰行李箱、黑色轿车、林晓雯手机、室内茶几。"
+    },
+    {
+      "location": "word/document.xml#p00035",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00036",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00037",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00038",
+      "text": "无背景音乐，无旁白，仅保留车辆发动声、车门声、街道环境声、手机通话同期声、远处电动车声、轻微风声。"
+    },
+    {
+      "location": "word/document.xml#p00039",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00040",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00041",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00042",
+      "text": "16:9横屏，24fps，4K电影级真人写实，Photorealism真人实景拍摄质感，真实2018年中国东南沿海县城乡镇环境，真实中国人物面孔、真实皮肤纹理、发丝、衣料、车辆、柏油路与建筑材质。"
+    },
+    {
+      "location": "word/document.xml#p00043",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00044",
+      "text": "ARRI ALEXA 35，Cooke S4/i电影镜头，Black Pro-Mist 1/8，35mm胶片质感，轻微自然颗粒，真实动态范围。"
+    },
+    {
+      "location": "word/document.xml#p00045",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00046",
+      "text": "整体低饱和冷灰、冷青灰色调，但下午自然光保持真实中性灰白，不刻意恐怖化。"
+    },
+    {
+      "location": "word/document.xml#p00047",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00048",
+      "text": "人物面部采用自然电影式明暗层次，一侧自然主光、一侧轻微落暗，禁止磨皮、塑料皮肤、AI假脸。"
+    },
+    {
+      "location": "word/document.xml#p00049",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00050",
+      "text": "无背景音乐，无旁白，无额外字幕。手机屏幕中的时间和界面属于真实场景内容。"
+    },
+    {
+      "location": "word/document.xml#p00051",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00052",
+      "text": "清楚对白采用标准正反打，保持180度轴线，人物视线方向连续，口型严格匹配完整中文对白。"
+    },
+    {
+      "location": "word/document.xml#p00053",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00054",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00055",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00056",
+      "text": "### 镜头1｜0—4秒"
+    },
+    {
+      "location": "word/document.xml#p00057",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00058",
+      "text": "**时间：**13:27左右"
+    },
+    {
+      "location": "word/document.xml#p00059",
+      "text": "**景别：**中远景转中景"
+    },
+    {
+      "location": "word/document.xml#p00060",
+      "text": "**机位：**道路对面略低于人物胸口高度"
+    },
+    {
+      "location": "word/document.xml#p00061",
+      "text": "**构图：**苏雨晴位于画面左侧，行李箱靠右下角，道路纵深从右后方延伸"
+    },
+    {
+      "location": "word/document.xml#p00062",
+      "text": "**运镜：**缓慢横移跟随"
+    },
+    {
+      "location": "word/document.xml#p00063",
+      "text": "**主体动作：**苏雨晴站在路边低头看手机，一辆黑色轿车由远处驶近并靠边"
+    },
+    {
+      "location": "word/document.xml#p00064",
+      "text": "**环境细节：**普通三五层沿街建筑、电动车、树木、小商铺、县城道路"
+    },
+    {
+      "location": "word/document.xml#p00065",
+      "text": "**声音：**车辆接近声、轮胎压过柏油声、远处电动车声"
+    },
+    {
+      "location": "word/document.xml#p00066",
+      "text": "**光影效果：**阴天下午自然散射光，车身出现柔和天空反射"
+    },
+    {
+      "location": "word/document.xml#p00067",
+      "text": "**画面内容：**车辆停在苏雨晴面前，前牌和车身确认是同一辆黑色轿车，不刻意突出车牌。"
+    },
+    {
+      "location": "word/document.xml#p00068",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00069",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00070",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00071",
+      "text": "### 镜头2｜4—8秒"
+    },
+    {
+      "location": "word/document.xml#p00072",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00073",
+      "text": "**时间：**13:28"
+    },
+    {
+      "location": "word/document.xml#p00074",
+      "text": "**景别：**中近景"
+    },
+    {
+      "location": "word/document.xml#p00075",
+      "text": "**机位：**黑色轿车右后车门外侧"
+    },
+    {
+      "location": "word/document.xml#p00076",
+      "text": "**构图：**苏雨晴前景，周启明通过前排后视镜进入画面深处"
+    },
+    {
+      "location": "word/document.xml#p00077",
+      "text": "**运镜：**轻微前推"
+    },
+    {
+      "location": "word/document.xml#p00078",
+      "text": "**主体动作：**苏雨晴低头核对手机车辆信息，拉开右后车门，把行李放好后坐进去"
+    },
+    {
+      "location": "word/document.xml#p00079",
+      "text": "**环境细节：**黑灰色普通汽车内饰，前排头枕、后视镜清晰"
+    },
+    {
+      "location": "word/document.xml#p00080",
+      "text": "**声音：**车门拉开声、行李箱轮子碰地声、车门关闭声"
+    },
+    {
+      "location": "word/document.xml#p00081",
+      "text": "**光影效果：**车外自然光进入后排，前排略暗"
+    },
+    {
+      "location": "word/document.xml#p00082",
+      "text": "**画面内容：**周启明通过后视镜看她。"
+    },
+    {
+      "location": "word/document.xml#p00083",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00084",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00085",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00086",
+      "text": "周启明：“去云溪县？”"
+    },
+    {
+      "location": "word/document.xml#p00087",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00088",
+      "text": "苏雨晴：“对，安和镇。”"
+    },
+    {
+      "location": "word/document.xml#p00089",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00090",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00091",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00092",
+      "text": "### 镜头3｜8—14秒"
+    },
+    {
+      "location": "word/document.xml#p00093",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00094",
+      "text": "**时间：**13:28"
+    },
+    {
+      "location": "word/document.xml#p00095",
+      "text": "**景别：**车内中景"
+    },
+    {
+      "location": "word/document.xml#p00096",
+      "text": "**机位：**副驾驶肩后朝向后排"
+    },
+    {
+      "location": "word/document.xml#p00097",
+      "text": "**构图：**苏雨晴位于右后座，前景保留周启明模糊肩部"
+    },
+    {
+      "location": "word/document.xml#p00098",
+      "text": "**运镜：**稳定轻微车体自然晃动"
+    },
+    {
+      "location": "word/document.xml#p00099",
+      "text": "**主体动作：**车辆驶离，苏雨晴拿手机拨林晓雯电话"
+    },
+    {
+      "location": "word/document.xml#p00100",
+      "text": "**环境细节：**车窗外县城建筑缓慢向后移动"
+    },
+    {
+      "location": "word/document.xml#p00101",
+      "text": "**声音：**发动机低频声、轮胎声、电话接通提示音"
+    },
+    {
+      "location": "word/document.xml#p00102",
+      "text": "**光影效果：**车窗自然光在苏雨晴面部移动"
+    },
+    {
+      "location": "word/document.xml#p00103",
+      "text": "**画面内容：**电话接通后切标准正反打至林晓雯住处。"
+    },
+    {
+      "location": "word/document.xml#p00104",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00105",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00106",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00107",
+      "text": "林晓雯：“上车了？”"
+    },
+    {
+      "location": "word/document.xml#p00108",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00109",
+      "text": "苏雨晴：“刚上。”"
+    },
+    {
+      "location": "word/document.xml#p00110",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00111",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00112",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00113",
+      "text": "### 镜头4｜14—20秒"
+    },
+    {
+      "location": "word/document.xml#p00114",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00115",
+      "text": "**时间：**13:28"
+    },
+    {
+      "location": "word/document.xml#p00116",
+      "text": "**景别：**林晓雯中近景→手机特写→车辆远景"
+    },
+    {
+      "location": "word/document.xml#p00117",
+      "text": "**机位：**林晓雯住处客厅侧前方"
+    },
+    {
+      "location": "word/document.xml#p00118",
+      "text": "**构图：**林晓雯坐在桌旁，手机在手中"
+    },
+    {
+      "location": "word/document.xml#p00119",
+      "text": "**运镜：**先轻推人物，随后切手机，再切车辆远去固定镜头"
+    },
+    {
+      "location": "word/document.xml#p00120",
+      "text": "**主体动作：**林晓雯查看地图路线后继续通话；苏雨晴应答；最后车辆驶离清河镇城区"
+    },
+    {
+      "location": "word/document.xml#p00121",
+      "text": "**环境细节：**普通县城租住住宅、桌面饮料、纸巾、充电线"
+    },
+    {
+      "location": "word/document.xml#p00122",
+      "text": "**声音：**手机通话声、室内环境底噪、切车辆后恢复道路声"
+    },
+    {
+      "location": "word/document.xml#p00123",
+      "text": "**光影效果：**窗户自然灰白光照入客厅"
+    },
+    {
+      "location": "word/document.xml#p00124",
+      "text": "**画面内容：**手机屏幕自然显示时间13:28，不做后期字幕。"
+    },
+    {
+      "location": "word/document.xml#p00125",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00126",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00127",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00128",
+      "text": "林晓雯：“那三点前后应该能到。快到了给我打电话，我下来接你。”"
+    },
+    {
+      "location": "word/document.xml#p00129",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00130",
+      "text": "苏雨晴：“好。”"
+    },
+    {
+      "location": "word/document.xml#p00131",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00132",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00133",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00134",
+      "text": "# 第二段｜三点，她应该到了"
+    },
+    {
+      "location": "word/document.xml#p00135",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00136",
+      "text": "**总时长：20秒**"
+    },
+    {
+      "location": "word/document.xml#p00137",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00138",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00139",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00140",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00141",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00142",
+      "text": "林晓雯，保持第一段完全一致的发型、服装和人物外观。"
+    },
+    {
+      "location": "word/document.xml#p00143",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00144",
+      "text": "林晓雯朋友，20岁左右普通年轻女性，仅作为陪伴角色出现，服装朴素生活化，不抢主体。"
+    },
+    {
+      "location": "word/document.xml#p00145",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00146",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00147",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00148",
+      "text": "云溪县安和镇居民区外约定见面地点，同一条道路、同一社区入口，全段保持空间连续。"
+    },
+    {
+      "location": "word/document.xml#p00149",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00150",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00151",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00152",
+      "text": "林晓雯手机、路边护栏、社区入口、沿街小店。"
+    },
+    {
+      "location": "word/document.xml#p00153",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00154",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00155",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00156",
+      "text": "无背景音乐，无旁白，仅保留车辆经过声、电动车声、手机拨号声、环境风声、人物同期对白。"
+    },
+    {
+      "location": "word/document.xml#p00157",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00158",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00159",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00160",
+      "text": "16:9横屏，24fps，4K电影级真人写实，Photorealism真人实景拍摄质感，真实2018年中国县城居民区街道。"
+    },
+    {
+      "location": "word/document.xml#p00161",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00162",
+      "text": "ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片质感，轻微自然颗粒，低饱和冷灰、冷青灰色调，真实动态范围。"
+    },
+    {
+      "location": "word/document.xml#p00163",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00164",
+      "text": "下午光线逐渐变软，人物面部采用自然侧光，不平均照亮。"
+    },
+    {
+      "location": "word/document.xml#p00165",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00166",
+      "text": "无背景音乐，无旁白，无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p00167",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00168",
+      "text": "所有对白保持180度轴线与自然口型。"
+    },
+    {
+      "location": "word/document.xml#p00169",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00170",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00171",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00172",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p00173",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00174",
+      "text": "**时间：**14:55"
+    },
+    {
+      "location": "word/document.xml#p00175",
+      "text": "**景别：**中远景"
+    },
+    {
+      "location": "word/document.xml#p00176",
+      "text": "**机位：**社区入口对面"
+    },
+    {
+      "location": "word/document.xml#p00177",
+      "text": "**构图：**林晓雯站在路边偏左，长道路纵深在右侧"
+    },
+    {
+      "location": "word/document.xml#p00178",
+      "text": "**运镜：**固定镜头轻微推近"
+    },
+    {
+      "location": "word/document.xml#p00179",
+      "text": "**主体动作：**林晓雯提前来到约定地点，反复看道路和手机"
+    },
+    {
+      "location": "word/document.xml#p00180",
+      "text": "**环境细节：**居民楼、沿街店铺、少量行人、电动车"
+    },
+    {
+      "location": "word/document.xml#p00181",
+      "text": "**声音：**车辆经过、风声"
+    },
+    {
+      "location": "word/document.xml#p00182",
+      "text": "**光影效果：**柔和下午自然光"
+    },
+    {
+      "location": "word/document.xml#p00183",
+      "text": "**画面内容：**建立她已经开始等人的状态。"
+    },
+    {
+      "location": "word/document.xml#p00184",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00185",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00186",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00187",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p00188",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00189",
+      "text": "**时间：**15:02"
+    },
+    {
+      "location": "word/document.xml#p00190",
+      "text": "**景别：**手机特写→人物近景"
+    },
+    {
+      "location": "word/document.xml#p00191",
+      "text": "**机位：**肩后俯拍手机"
+    },
+    {
+      "location": "word/document.xml#p00192",
+      "text": "**构图：**手机显示15:02，随后切林晓雯面部"
+    },
+    {
+      "location": "word/document.xml#p00193",
+      "text": "**运镜：**静态切换"
+    },
+    {
+      "location": "word/document.xml#p00194",
+      "text": "**主体动作：**林晓雯拨苏雨晴电话，无人接听"
+    },
+    {
+      "location": "word/document.xml#p00195",
+      "text": "**环境细节：**路边车辆继续经过"
+    },
+    {
+      "location": "word/document.xml#p00196",
+      "text": "**声音：**拨号等待音，无人接听"
+    },
+    {
+      "location": "word/document.xml#p00197",
+      "text": "**光影效果：**手机屏幕冷光轻微映脸"
+    },
+    {
+      "location": "word/document.xml#p00198",
+      "text": "**画面内容：**林晓雯只是轻微疑惑，还没有明显恐慌。"
+    },
+    {
+      "location": "word/document.xml#p00199",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00200",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00201",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00202",
+      "text": "朋友：“是不是堵车了？”"
+    },
+    {
+      "location": "word/document.xml#p00203",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00204",
+      "text": "林晓雯：“刚过几分钟，再等等。”"
+    },
+    {
+      "location": "word/document.xml#p00205",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00206",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00207",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00208",
+      "text": "### 镜头3｜10—15秒"
+    },
+    {
+      "location": "word/document.xml#p00209",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00210",
+      "text": "**时间：**15:10左右"
+    },
+    {
+      "location": "word/document.xml#p00211",
+      "text": "**景别：**中景"
+    },
+    {
+      "location": "word/document.xml#p00212",
+      "text": "**机位：**侧面固定"
+    },
+    {
+      "location": "word/document.xml#p00213",
+      "text": "**构图：**林晓雯和朋友靠路边站立，道路形成深纵深"
+    },
+    {
+      "location": "word/document.xml#p00214",
+      "text": "**运镜：**轻微横移"
+    },
+    {
+      "location": "word/document.xml#p00215",
+      "text": "**主体动作：**林晓雯继续等，每来一辆黑色车都会抬头确认"
+    },
+    {
+      "location": "word/document.xml#p00216",
+      "text": "**环境细节：**同一地点，保持空间连续"
+    },
+    {
+      "location": "word/document.xml#p00217",
+      "text": "**声音：**车辆驶过声"
+    },
+    {
+      "location": "word/document.xml#p00218",
+      "text": "**光影效果：**下午光线开始偏冷"
+    },
+    {
+      "location": "word/document.xml#p00219",
+      "text": "**画面内容：**通过重复观察车辆表现等待时间。"
+    },
+    {
+      "location": "word/document.xml#p00220",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00221",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00222",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00223",
+      "text": "### 镜头4｜15—20秒"
+    },
+    {
+      "location": "word/document.xml#p00224",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00225",
+      "text": "**时间：**15:16"
+    },
+    {
+      "location": "word/document.xml#p00226",
+      "text": "**景别：**中近景"
+    },
+    {
+      "location": "word/document.xml#p00227",
+      "text": "**机位：**人物侧前方"
+    },
+    {
+      "location": "word/document.xml#p00228",
+      "text": "**构图：**林晓雯前景，朋友肩部作为浅景深前景"
+    },
+    {
+      "location": "word/document.xml#p00229",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p00230",
+      "text": "**主体动作：**林晓雯再次拨电话，仍没人接，她开始来回走两步"
+    },
+    {
+      "location": "word/document.xml#p00231",
+      "text": "**环境细节：**道路后方车辆减少"
+    },
+    {
+      "location": "word/document.xml#p00232",
+      "text": "**声音：**电话等待音、远处车辆声"
+    },
+    {
+      "location": "word/document.xml#p00233",
+      "text": "**光影效果：**人物一侧自然落暗"
+    },
+    {
+      "location": "word/document.xml#p00234",
+      "text": "**画面内容：**第一次明显表现她开始不安。"
+    },
+    {
+      "location": "word/document.xml#p00235",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00236",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00237",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00238",
+      "text": "林晓雯：“她知道我在等。正常快到了肯定会联系我。”"
+    },
+    {
+      "location": "word/document.xml#p00239",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00240",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00241",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00242",
+      "text": "# 第三段｜已经不是普通迟到"
+    },
+    {
+      "location": "word/document.xml#p00243",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00244",
+      "text": "**总时长：18秒**"
+    },
+    {
+      "location": "word/document.xml#p00245",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00246",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00247",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00248",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00249",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00250",
+      "text": "林晓雯，人物形象、服装与前两段保持完全一致。"
+    },
+    {
+      "location": "word/document.xml#p00251",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00252",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00253",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00254",
+      "text": "云溪县安和镇林晓雯住处，小型普通住宅。"
+    },
+    {
+      "location": "word/document.xml#p00255",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00256",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00257",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00258",
+      "text": "手机、地图APP、茶几、充电线、包。"
+    },
+    {
+      "location": "word/document.xml#p00259",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00260",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00261",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00262",
+      "text": "无背景音乐，无旁白，仅保留室内环境声、手机点击声、电话提示音、人物对白。"
+    },
+    {
+      "location": "word/document.xml#p00263",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00264",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00265",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00266",
+      "text": "16:9，24fps，4K，Photorealism真人实景，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片质感，轻微颗粒。"
+    },
+    {
+      "location": "word/document.xml#p00267",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00268",
+      "text": "整体低饱和冷灰、冷青灰色调，室内自然窗光与普通冷白生活灯混合，真实动态范围。"
+    },
+    {
+      "location": "word/document.xml#p00269",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00270",
+      "text": "无背景音乐，无旁白，无字幕。"
+    },
+    {
+      "location": "word/document.xml#p00271",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00272",
+      "text": "人物真实焦虑但不能表演过度。"
+    },
+    {
+      "location": "word/document.xml#p00273",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00274",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00275",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00276",
+      "text": "### 镜头1｜0—4秒"
+    },
+    {
+      "location": "word/document.xml#p00277",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00278",
+      "text": "**时间：**15:30以后"
+    },
+    {
+      "location": "word/document.xml#p00279",
+      "text": "**景别：**手机近特写"
+    },
+    {
+      "location": "word/document.xml#p00280",
+      "text": "**机位：**林晓雯肩后"
+    },
+    {
+      "location": "word/document.xml#p00281",
+      "text": "**构图：**地图路线占画面主体"
+    },
+    {
+      "location": "word/document.xml#p00282",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p00283",
+      "text": "**主体动作：**林晓雯重新输入清河镇到安和镇路线"
+    },
+    {
+      "location": "word/document.xml#p00284",
+      "text": "**环境细节：**茶几边缘、手指轻微发紧"
+    },
+    {
+      "location": "word/document.xml#p00285",
+      "text": "**声音：**手机点击声"
+    },
+    {
+      "location": "word/document.xml#p00286",
+      "text": "**光影效果：**屏幕冷光"
+    },
+    {
+      "location": "word/document.xml#p00287",
+      "text": "**画面内容：**她重新确认正常通勤时长。"
+    },
+    {
+      "location": "word/document.xml#p00288",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00289",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00290",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00291",
+      "text": "### 镜头2｜4—9秒"
+    },
+    {
+      "location": "word/document.xml#p00292",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00293",
+      "text": "**景别：**人物中近景"
+    },
+    {
+      "location": "word/document.xml#p00294",
+      "text": "**机位：**侧前方"
+    },
+    {
+      "location": "word/document.xml#p00295",
+      "text": "**构图：**林晓雯坐在沙发边缘，身体明显前倾"
+    },
+    {
+      "location": "word/document.xml#p00296",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p00297",
+      "text": "**主体动作：**她看时间，再看路线"
+    },
+    {
+      "location": "word/document.xml#p00298",
+      "text": "**声音：**同期对白"
+    },
+    {
+      "location": "word/document.xml#p00299",
+      "text": "**光影效果：**窗光逐渐偏暗"
+    },
+    {
+      "location": "word/document.xml#p00300",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00301",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00302",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00303",
+      "text": "林晓雯：“一点二十八上的车。正常一个多小时。现在已经两个小时了。”"
+    },
+    {
+      "location": "word/document.xml#p00304",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00305",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00306",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00307",
+      "text": "### 镜头3｜9—14秒"
+    },
+    {
+      "location": "word/document.xml#p00308",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00309",
+      "text": "**景别：**手机特写→面部近景"
+    },
+    {
+      "location": "word/document.xml#p00310",
+      "text": "**机位：**正侧面"
+    },
+    {
+      "location": "word/document.xml#p00311",
+      "text": "**构图：**手机与面部交叉切换"
+    },
+    {
+      "location": "word/document.xml#p00312",
+      "text": "**运镜：**硬切"
+    },
+    {
+      "location": "word/document.xml#p00313",
+      "text": "**主体动作：**再次拨电话，已经无法正常联系，林晓雯马上联系平台"
+    },
+    {
+      "location": "word/document.xml#p00314",
+      "text": "**声音：**电话提示音、客服接通声"
+    },
+    {
+      "location": "word/document.xml#p00315",
+      "text": "**光影效果：**冷白光"
+    },
+    {
+      "location": "word/document.xml#p00316",
+      "text": "**画面内容：**焦虑升级。"
+    },
+    {
+      "location": "word/document.xml#p00317",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00318",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00319",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00320",
+      "text": "林晓雯：“我朋友坐你们顺风车以后一直没到。现在电话也联系不上。”"
+    },
+    {
+      "location": "word/document.xml#p00321",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00322",
+      "text": "客服：“需要进一步核实，请保持电话畅通。”"
+    },
+    {
+      "location": "word/document.xml#p00323",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00324",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00325",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00326",
+      "text": "### 镜头4｜14—18秒"
+    },
+    {
+      "location": "word/document.xml#p00327",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00328",
+      "text": "**景别：**中景"
+    },
+    {
+      "location": "word/document.xml#p00329",
+      "text": "**机位：**客厅侧面"
+    },
+    {
+      "location": "word/document.xml#p00330",
+      "text": "**构图：**林晓雯前景，玄关在后方"
+    },
+    {
+      "location": "word/document.xml#p00331",
+      "text": "**运镜：**快速跟移"
+    },
+    {
+      "location": "word/document.xml#p00332",
+      "text": "**主体动作：**她挂断电话，抓起包，迅速往门口走"
+    },
+    {
+      "location": "word/document.xml#p00333",
+      "text": "**环境细节：**鞋柜、入户门"
+    },
+    {
+      "location": "word/document.xml#p00334",
+      "text": "**声音：**包带摩擦、脚步声"
+    },
+    {
+      "location": "word/document.xml#p00335",
+      "text": "**光影效果：**玄关比客厅稍暗"
+    },
+    {
+      "location": "word/document.xml#p00336",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00337",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00338",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00339",
+      "text": "林晓雯：“不等了，去找相关部门。”"
+    },
+    {
+      "location": "word/document.xml#p00340",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00341",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00342",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00343",
+      "text": "# 第四段｜16点22分"
+    },
+    {
+      "location": "word/document.xml#p00344",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00345",
+      "text": "**总时长：25秒**"
+    },
+    {
+      "location": "word/document.xml#p00346",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00347",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00348",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00349",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00350",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00351",
+      "text": "林晓雯。"
+    },
+    {
+      "location": "word/document.xml#p00352",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00353",
+      "text": "综合事务中心工作人员，两名，30—40岁普通工作人员，穿普通深色工作服或衬衣，不出现任何现实机构标识。"
+    },
+    {
+      "location": "word/document.xml#p00354",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00355",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00356",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00357",
+      "text": "云溪县安和镇综合事务中心，70—90㎡基层公共事务空间。"
+    },
+    {
+      "location": "word/document.xml#p00358",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00359",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00360",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00361",
+      "text": "办公桌、固定电话、电脑、登记本、文件柜、墙上时钟、等候椅。"
+    },
+    {
+      "location": "word/document.xml#p00362",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00363",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00364",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00365",
+      "text": "无背景音乐，无旁白，仅有脚步、纸张、键盘、电话、人物同期对白。"
+    },
+    {
+      "location": "word/document.xml#p00366",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00367",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00368",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00369",
+      "text": "16:9，24fps，4K真人电影质感，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm轻微颗粒。"
+    },
+    {
+      "location": "word/document.xml#p00370",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00371",
+      "text": "低饱和冷灰、冷青灰，室内冷白荧光灯，窗外下午自然光逐渐减弱。"
+    },
+    {
+      "location": "word/document.xml#p00372",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00373",
+      "text": "真实基层办公环境，不高科技，不豪华。"
+    },
+    {
+      "location": "word/document.xml#p00374",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00375",
+      "text": "无背景音乐，无旁白，无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p00376",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00377",
+      "text": "对白标准正反打，180度轴线严格连续。"
+    },
+    {
+      "location": "word/document.xml#p00378",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00379",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00380",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00381",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p00382",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00383",
+      "text": "**时间：**16:22"
+    },
+    {
+      "location": "word/document.xml#p00384",
+      "text": "**景别：**中远景"
+    },
+    {
+      "location": "word/document.xml#p00385",
+      "text": "**机位：**综合事务中心入口内侧"
+    },
+    {
+      "location": "word/document.xml#p00386",
+      "text": "**构图：**林晓雯从玻璃门快速进入"
+    },
+    {
+      "location": "word/document.xml#p00387",
+      "text": "**运镜：**轻微后退跟拍"
+    },
+    {
+      "location": "word/document.xml#p00388",
+      "text": "**主体动作：**林晓雯快步走向值班桌"
+    },
+    {
+      "location": "word/document.xml#p00389",
+      "text": "**环境细节：**办公桌、电脑、等候椅、文件柜"
+    },
+    {
+      "location": "word/document.xml#p00390",
+      "text": "**声音：**急促脚步、门开启声"
+    },
+    {
+      "location": "word/document.xml#p00391",
+      "text": "**光影效果：**门外自然光与室内冷白灯形成色温差"
+    },
+    {
+      "location": "word/document.xml#p00392",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00393",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00394",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00395",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p00396",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00397",
+      "text": "**景别：**标准正反打中近景"
+    },
+    {
+      "location": "word/document.xml#p00398",
+      "text": "**机位：**工作人员肩后"
+    },
+    {
+      "location": "word/document.xml#p00399",
+      "text": "**构图：**林晓雯正面"
+    },
+    {
+      "location": "word/document.xml#p00400",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p00401",
+      "text": "**主体动作：**林晓雯坐下说明情况"
+    },
+    {
+      "location": "word/document.xml#p00402",
+      "text": "**声音：**同期对白"
+    },
+    {
+      "location": "word/document.xml#p00403",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00404",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00405",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00406",
+      "text": "工作人员：“怎么了？”"
+    },
+    {
+      "location": "word/document.xml#p00407",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00408",
+      "text": "林晓雯：“我朋友失联了。”"
+    },
+    {
+      "location": "word/document.xml#p00409",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00410",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00411",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00412",
+      "text": "### 镜头3｜10—16秒"
+    },
+    {
+      "location": "word/document.xml#p00413",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00414",
+      "text": "**景别：**双人中景"
+    },
+    {
+      "location": "word/document.xml#p00415",
+      "text": "**机位：**林晓雯肩后"
+    },
+    {
+      "location": "word/document.xml#p00416",
+      "text": "**构图：**工作人员记录，墙上时钟位于背景"
+    },
+    {
+      "location": "word/document.xml#p00417",
+      "text": "**运镜：**轻微推近"
+    },
+    {
+      "location": "word/document.xml#p00418",
+      "text": "**主体动作：**工作人员边写边问"
+    },
+    {
+      "location": "word/document.xml#p00419",
+      "text": "**声音：**笔尖、纸张、对白"
+    },
+    {
+      "location": "word/document.xml#p00420",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00421",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00422",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00423",
+      "text": "工作人员：“几点上的车？”"
+    },
+    {
+      "location": "word/document.xml#p00424",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00425",
+      "text": "林晓雯：“13点28左右。从南川市清河镇坐顺风车过来。”"
+    },
+    {
+      "location": "word/document.xml#p00426",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00427",
+      "text": "工作人员：“什么时候应该到？”"
+    },
+    {
+      "location": "word/document.xml#p00428",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00429",
+      "text": "林晓雯：“三点左右。”"
+    },
+    {
+      "location": "word/document.xml#p00430",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00431",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00432",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00433",
+      "text": "### 镜头4｜16—21秒"
+    },
+    {
+      "location": "word/document.xml#p00434",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00435",
+      "text": "**景别：**墙钟特写→林晓雯近景"
+    },
+    {
+      "location": "word/document.xml#p00436",
+      "text": "**机位：**正面"
+    },
+    {
+      "location": "word/document.xml#p00437",
+      "text": "**构图：**时钟显示16:22，再切林晓雯"
+    },
+    {
+      "location": "word/document.xml#p00438",
+      "text": "**运镜：**硬切"
+    },
+    {
+      "location": "word/document.xml#p00439",
+      "text": "**主体动作：**林晓雯抬眼看时钟"
+    },
+    {
+      "location": "word/document.xml#p00440",
+      "text": "**声音：**同期对白"
+    },
+    {
+      "location": "word/document.xml#p00441",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00442",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00443",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00444",
+      "text": "林晓雯：“现在已经四点二十多了。早就超过时间了。”"
+    },
+    {
+      "location": "word/document.xml#p00445",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00446",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00447",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00448",
+      "text": "### 镜头5｜21—25秒"
+    },
+    {
+      "location": "word/document.xml#p00449",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00450",
+      "text": "**景别：**中景"
+    },
+    {
+      "location": "word/document.xml#p00451",
+      "text": "**机位：**桌侧"
+    },
+    {
+      "location": "word/document.xml#p00452",
+      "text": "**构图：**工作人员拿电话，林晓雯在对面"
+    },
+    {
+      "location": "word/document.xml#p00453",
+      "text": "**运镜：**轻微横移"
+    },
+    {
+      "location": "word/document.xml#p00454",
+      "text": "**主体动作：**工作人员询问车辆信息、拨苏雨晴电话，确认关机"
+    },
+    {
+      "location": "word/document.xml#p00455",
+      "text": "**声音：**电话提示音"
+    },
+    {
+      "location": "word/document.xml#p00456",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00457",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00458",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00459",
+      "text": "工作人员：“车牌、司机知道吗？”"
+    },
+    {
+      "location": "word/document.xml#p00460",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00461",
+      "text": "林晓雯：“都不知道。”"
+    },
+    {
+      "location": "word/document.xml#p00462",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00463",
+      "text": "工作人员：“先查人，同时联系平台。”"
+    },
+    {
+      "location": "word/document.xml#p00464",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00465",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00466",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00467",
+      "text": "# 第五段｜平台说：她没上车"
+    },
+    {
+      "location": "word/document.xml#p00468",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00469",
+      "text": "**总时长：25秒**"
+    },
+    {
+      "location": "word/document.xml#p00470",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00471",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00472",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00473",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00474",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00475",
+      "text": "林晓雯、综合事务中心办事人员。"
+    },
+    {
+      "location": "word/document.xml#p00476",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00477",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00478",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00479",
+      "text": "安和镇综合事务中心，与第四段完全同一空间、桌位和人物左右关系。"
+    },
+    {
+      "location": "word/document.xml#p00480",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00481",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00482",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00483",
+      "text": "办公电话、登记纸、圆珠笔、电脑、墙钟。"
+    },
+    {
+      "location": "word/document.xml#p00484",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00485",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00486",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00487",
+      "text": "无背景音乐、无旁白；电话声、键盘、纸张、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p00488",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00489",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00490",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00491",
+      "text": "16:9，24fps，4K，Photorealism，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片轻微颗粒。"
+    },
+    {
+      "location": "word/document.xml#p00492",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00493",
+      "text": "低饱和冷灰、冷青灰，室内冷白灯，真实动态范围。"
+    },
+    {
+      "location": "word/document.xml#p00494",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00495",
+      "text": "人物面部自然落暗，不戏剧性打强光。"
+    },
+    {
+      "location": "word/document.xml#p00496",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00497",
+      "text": "无背景音乐、无旁白、无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p00498",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00499",
+      "text": "电话对白清楚，现场人物反应真实克制。"
+    },
+    {
+      "location": "word/document.xml#p00500",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00501",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00502",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00503",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p00504",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00505",
+      "text": "**时间：**16:41"
+    },
+    {
+      "location": "word/document.xml#p00506",
+      "text": "**景别：**中近景"
+    },
+    {
+      "location": "word/document.xml#p00507",
+      "text": "**机位：**工作人员侧前方"
+    },
+    {
+      "location": "word/document.xml#p00508",
+      "text": "**构图：**固定电话前景"
+    },
+    {
+      "location": "word/document.xml#p00509",
+      "text": "**运镜：**轻推"
+    },
+    {
+      "location": "word/document.xml#p00510",
+      "text": "**主体动作：**工作人员联系平台"
+    },
+    {
+      "location": "word/document.xml#p00511",
+      "text": "**声音：**电话线路声"
+    },
+    {
+      "location": "word/document.xml#p00512",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00513",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00514",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00515",
+      "text": "办事人员：“这里是安和镇相关办事单位。一名女乘客乘坐你们顺风车以后失联。我们需要司机和车辆资料。”"
+    },
+    {
+      "location": "word/document.xml#p00516",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00517",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00518",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00519",
+      "text": "### 镜头2｜5—9秒"
+    },
+    {
+      "location": "word/document.xml#p00520",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00521",
+      "text": "**时间：**17:13"
+    },
+    {
+      "location": "word/document.xml#p00522",
+      "text": "**景别：**墙钟特写→电话特写"
+    },
+    {
+      "location": "word/document.xml#p00523",
+      "text": "**机位：**固定"
+    },
+    {
+      "location": "word/document.xml#p00524",
+      "text": "**构图：**时间和响起的电话连续切换"
+    },
+    {
+      "location": "word/document.xml#p00525",
+      "text": "**运镜：**硬切"
+    },
+    {
+      "location": "word/document.xml#p00526",
+      "text": "**主体动作：**平台回电"
+    },
+    {
+      "location": "word/document.xml#p00527",
+      "text": "**声音：**电话铃声"
+    },
+    {
+      "location": "word/document.xml#p00528",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00529",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00530",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00531",
+      "text": "### 镜头3｜9—14秒"
+    },
+    {
+      "location": "word/document.xml#p00532",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00533",
+      "text": "**景别：**工作人员中近景"
+    },
+    {
+      "location": "word/document.xml#p00534",
+      "text": "**机位：**林晓雯肩后"
+    },
+    {
+      "location": "word/document.xml#p00535",
+      "text": "**构图：**电话开免提"
+    },
+    {
+      "location": "word/document.xml#p00536",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p00537",
+      "text": "**主体动作：**两人听平台回复"
+    },
+    {
+      "location": "word/document.xml#p00538",
+      "text": "**声音：**客服通过电话外放"
+    },
+    {
+      "location": "word/document.xml#p00539",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00540",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00541",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00542",
+      "text": "客服：“查询显示，该订单14点10分左右已经取消。没有正常完成乘车。”"
+    },
+    {
+      "location": "word/document.xml#p00543",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00544",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00545",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00546",
+      "text": "### 镜头4｜14—19秒"
+    },
+    {
+      "location": "word/document.xml#p00547",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00548",
+      "text": "**景别：**林晓雯近景"
+    },
+    {
+      "location": "word/document.xml#p00549",
+      "text": "**机位：**工作人员肩后"
+    },
+    {
+      "location": "word/document.xml#p00550",
+      "text": "**构图：**林晓雯突然站起"
+    },
+    {
+      "location": "word/document.xml#p00551",
+      "text": "**运镜：**随人物轻微上摇"
+    },
+    {
+      "location": "word/document.xml#p00552",
+      "text": "**主体动作：**她立即反驳"
+    },
+    {
+      "location": "word/document.xml#p00553",
+      "text": "**声音：**椅子轻响"
+    },
+    {
+      "location": "word/document.xml#p00554",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00555",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00556",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00557",
+      "text": "林晓雯：“不可能。她一点二十八就在车里给我打过电话。”"
+    },
+    {
+      "location": "word/document.xml#p00558",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00559",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00560",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00561",
+      "text": "### 镜头5｜19—25秒"
+    },
+    {
+      "location": "word/document.xml#p00562",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00563",
+      "text": "**景别：**工作人员中近景→纸面特写"
+    },
+    {
+      "location": "word/document.xml#p00564",
+      "text": "**机位：**桌侧"
+    },
+    {
+      "location": "word/document.xml#p00565",
+      "text": "**构图：**工作人员前景，纸张最后占满画面"
+    },
+    {
+      "location": "word/document.xml#p00566",
+      "text": "**运镜：**缓慢俯移"
+    },
+    {
+      "location": "word/document.xml#p00567",
+      "text": "**主体动作：**工作人员继续追问，随后在纸上写下两个时间，中间画问号"
+    },
+    {
+      "location": "word/document.xml#p00568",
+      "text": "**声音：**同期对白、笔尖声"
+    },
+    {
+      "location": "word/document.xml#p00569",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00570",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00571",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00572",
+      "text": "办事人员：“你的意思是她没上车？已经上车以后，订单还能不能中途取消？我要司机电话或者车牌。”"
+    },
+    {
+      "location": "word/document.xml#p00573",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00574",
+      "text": "纸面："
+    },
+    {
+      "location": "word/document.xml#p00575",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00576",
+      "text": "**13:28——实际上车**"
+    },
+    {
+      "location": "word/document.xml#p00577",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00578",
+      "text": "**14:10——订单取消**"
+    },
+    {
+      "location": "word/document.xml#p00579",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00580",
+      "text": "中间一个问号。"
+    },
+    {
+      "location": "word/document.xml#p00581",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00582",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00583",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00584",
+      "text": "# 第六段｜家属也来求助了"
+    },
+    {
+      "location": "word/document.xml#p00585",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00586",
+      "text": "**总时长：15秒**"
+    },
+    {
+      "location": "word/document.xml#p00587",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00588",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00589",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00590",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00591",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00592",
+      "text": "王秀兰，50岁左右中国中年女性，苏雨晴母亲，普通县城家庭妇女，深色低马尾或低发髻，暗棕色薄外套、灰色针织衫、深色长裤。"
+    },
+    {
+      "location": "word/document.xml#p00593",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00594",
+      "text": "清河镇综合事务中心工作人员。"
+    },
+    {
+      "location": "word/document.xml#p00595",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00596",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00597",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00598",
+      "text": "南川市清河镇综合事务中心。"
+    },
+    {
+      "location": "word/document.xml#p00599",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00600",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00601",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00602",
+      "text": "手机、办公桌、登记本、固定电话。"
+    },
+    {
+      "location": "word/document.xml#p00603",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00604",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00605",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00606",
+      "text": "无背景音乐、无旁白；脚步、电话、纸张、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p00607",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00608",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00609",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00610",
+      "text": "16:9、24fps、4K真人电影质感，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片质感。"
+    },
+    {
+      "location": "word/document.xml#p00611",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00612",
+      "text": "低饱和冷灰、冷青灰，傍晚窗外光线渐暗，室内冷白灯。"
+    },
+    {
+      "location": "word/document.xml#p00613",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00614",
+      "text": "真实基层办公环境。"
+    },
+    {
+      "location": "word/document.xml#p00615",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00616",
+      "text": "无背景音乐、无旁白、无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p00617",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00618",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00619",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00620",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p00621",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00622",
+      "text": "**景别：**中远景"
+    },
+    {
+      "location": "word/document.xml#p00623",
+      "text": "**机位：**入口方向"
+    },
+    {
+      "location": "word/document.xml#p00624",
+      "text": "**构图：**王秀兰急匆匆进入"
+    },
+    {
+      "location": "word/document.xml#p00625",
+      "text": "**运镜：**轻跟拍"
+    },
+    {
+      "location": "word/document.xml#p00626",
+      "text": "**主体动作：**王秀兰走向值班桌"
+    },
+    {
+      "location": "word/document.xml#p00627",
+      "text": "**声音：**急促脚步"
+    },
+    {
+      "location": "word/document.xml#p00628",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00629",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00630",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00631",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p00632",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00633",
+      "text": "**景别：**标准正反打中近景"
+    },
+    {
+      "location": "word/document.xml#p00634",
+      "text": "**机位：**工作人员肩后"
+    },
+    {
+      "location": "word/document.xml#p00635",
+      "text": "**构图：**王秀兰正面"
+    },
+    {
+      "location": "word/document.xml#p00636",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p00637",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00638",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00639",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00640",
+      "text": "王秀兰：“我女儿下午去云溪县。现在电话一直关机。”"
+    },
+    {
+      "location": "word/document.xml#p00641",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00642",
+      "text": "工作人员：“怎么去的？”"
+    },
+    {
+      "location": "word/document.xml#p00643",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00644",
+      "text": "王秀兰：“顺风车。”"
+    },
+    {
+      "location": "word/document.xml#p00645",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00646",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00647",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00648",
+      "text": "### 镜头3｜10—15秒"
+    },
+    {
+      "location": "word/document.xml#p00649",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00650",
+      "text": "**景别：**中景"
+    },
+    {
+      "location": "word/document.xml#p00651",
+      "text": "**机位：**桌侧"
+    },
+    {
+      "location": "word/document.xml#p00652",
+      "text": "**构图：**工作人员接电话、电脑前另一个人同步记录"
+    },
+    {
+      "location": "word/document.xml#p00653",
+      "text": "**运镜：**轻微横移"
+    },
+    {
+      "location": "word/document.xml#p00654",
+      "text": "**主体动作：**两地信息开始同步"
+    },
+    {
+      "location": "word/document.xml#p00655",
+      "text": "**声音：**键盘、电话低声交流"
+    },
+    {
+      "location": "word/document.xml#p00656",
+      "text": "**光影效果：**室外傍晚蓝灰，室内冷白"
+    },
+    {
+      "location": "word/document.xml#p00657",
+      "text": "**画面内容：**通过电话和电脑操作表现两边开始同步，不使用旁白解释。"
+    },
+    {
+      "location": "word/document.xml#p00658",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00659",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00660",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00661",
+      "text": "# 第七段｜林晓雯离开"
+    },
+    {
+      "location": "word/document.xml#p00662",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00663",
+      "text": "**总时长：18秒**"
+    },
+    {
+      "location": "word/document.xml#p00664",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00665",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00666",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00667",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00668",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00669",
+      "text": "林晓雯、工作人员、林晓雯朋友。"
+    },
+    {
+      "location": "word/document.xml#p00670",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00671",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00672",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00673",
+      "text": "安和镇综合事务中心内部→门外街边。"
+    },
+    {
+      "location": "word/document.xml#p00674",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00675",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00676",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00677",
+      "text": "手机、包、办公桌。"
+    },
+    {
+      "location": "word/document.xml#p00678",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00679",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00680",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00681",
+      "text": "无背景音乐、无旁白；同期对白、椅子、脚步、街道声。"
+    },
+    {
+      "location": "word/document.xml#p00682",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00683",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00684",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00685",
+      "text": "16:9、24fps、4K，Photorealism真人实景。"
+    },
+    {
+      "location": "word/document.xml#p00686",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00687",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻颗粒，低饱和冷灰、冷青灰。"
+    },
+    {
+      "location": "word/document.xml#p00688",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00689",
+      "text": "傍晚逐渐转暗，室内冷白灯，室外蓝灰自然光。"
+    },
+    {
+      "location": "word/document.xml#p00690",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00691",
+      "text": "无背景音乐、无旁白、无字幕。"
+    },
+    {
+      "location": "word/document.xml#p00692",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00693",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00694",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00695",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p00696",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00697",
+      "text": "**景别：**双人中景"
+    },
+    {
+      "location": "word/document.xml#p00698",
+      "text": "**机位：**工作人员侧后"
+    },
+    {
+      "location": "word/document.xml#p00699",
+      "text": "**构图：**林晓雯坐对面"
+    },
+    {
+      "location": "word/document.xml#p00700",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p00701",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00702",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00703",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00704",
+      "text": "工作人员：“南川那边已经介入。家属也过去反映情况了。我们两边会继续调查。”"
+    },
+    {
+      "location": "word/document.xml#p00705",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00706",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00707",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00708",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p00709",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00710",
+      "text": "**景别：**标准正反打近景"
+    },
+    {
+      "location": "word/document.xml#p00711",
+      "text": "**机位：**林晓雯肩后"
+    },
+    {
+      "location": "word/document.xml#p00712",
+      "text": "**构图：**工作人员正面"
+    },
+    {
+      "location": "word/document.xml#p00713",
+      "text": "**运镜：**轻推"
+    },
+    {
+      "location": "word/document.xml#p00714",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00715",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00716",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00717",
+      "text": "林晓雯：“司机还不知道是谁吗？”"
+    },
+    {
+      "location": "word/document.xml#p00718",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00719",
+      "text": "工作人员：“平台资料还在调。手机保持畅通。不要自己去找陌生司机。”"
+    },
+    {
+      "location": "word/document.xml#p00720",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00721",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00722",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00723",
+      "text": "### 镜头3｜10—14秒"
+    },
+    {
+      "location": "word/document.xml#p00724",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00725",
+      "text": "**景别：**背后中景"
+    },
+    {
+      "location": "word/document.xml#p00726",
+      "text": "**机位：**室内朝门外"
+    },
+    {
+      "location": "word/document.xml#p00727",
+      "text": "**构图：**林晓雯起身离开"
+    },
+    {
+      "location": "word/document.xml#p00728",
+      "text": "**运镜：**缓慢跟随"
+    },
+    {
+      "location": "word/document.xml#p00729",
+      "text": "**主体动作：**她背着包走出去"
+    },
+    {
+      "location": "word/document.xml#p00730",
+      "text": "**声音：**脚步、玻璃门"
+    },
+    {
+      "location": "word/document.xml#p00731",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00732",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00733",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00734",
+      "text": "### 镜头4｜14—18秒"
+    },
+    {
+      "location": "word/document.xml#p00735",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00736",
+      "text": "**景别：**门外双人中近景"
+    },
+    {
+      "location": "word/document.xml#p00737",
+      "text": "**机位：**街边侧面"
+    },
+    {
+      "location": "word/document.xml#p00738",
+      "text": "**构图：**朋友等在门外"
+    },
+    {
+      "location": "word/document.xml#p00739",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p00740",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00741",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00742",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00743",
+      "text": "朋友：“怎么样？”"
+    },
+    {
+      "location": "word/document.xml#p00744",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00745",
+      "text": "林晓雯：“他们在查。可现在连车牌都还没有。”"
+    },
+    {
+      "location": "word/document.xml#p00746",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00747",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00748",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00749",
+      "text": "# 第八段｜18点13分，周启明"
+    },
+    {
+      "location": "word/document.xml#p00750",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00751",
+      "text": "**总时长：18秒**"
+    },
+    {
+      "location": "word/document.xml#p00752",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00753",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00754",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00755",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00756",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00757",
+      "text": "陈国锋，45岁左右中国成年男性，案件调查负责人，短黑发夹少量灰发，深灰夹克、灰色衬衫、深色长裤，沉稳克制。"
+    },
+    {
+      "location": "word/document.xml#p00758",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00759",
+      "text": "林浩，28岁左右中国青年男性，短黑发，深色休闲夹克、黑色长裤，行动利落。"
+    },
+    {
+      "location": "word/document.xml#p00760",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00761",
+      "text": "其他调查人员作为背景。"
+    },
+    {
+      "location": "word/document.xml#p00762",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00763",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00764",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00765",
+      "text": "南川案件调查室。"
+    },
+    {
+      "location": "word/document.xml#p00766",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00767",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00768",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00769",
+      "text": "电脑、打印机、平台车辆资料、白板、地图、电话。"
+    },
+    {
+      "location": "word/document.xml#p00770",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00771",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00772",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00773",
+      "text": "无背景音乐、无旁白；电脑提示音、打印机、键盘、对白。"
+    },
+    {
+      "location": "word/document.xml#p00774",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00775",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00776",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00777",
+      "text": "16:9，24fps，4K，高智商现实悬疑片真人质感。"
+    },
+    {
+      "location": "word/document.xml#p00778",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00779",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片质感，轻微自然颗粒。"
+    },
+    {
+      "location": "word/document.xml#p00780",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00781",
+      "text": "低饱和冷灰、冷青灰，室内冷白荧光灯，窗外傍晚蓝灰光。"
+    },
+    {
+      "location": "word/document.xml#p00782",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00783",
+      "text": "人物面部有自然阴影和轻微负补光。"
+    },
+    {
+      "location": "word/document.xml#p00784",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00785",
+      "text": "无背景音乐、无旁白、无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p00786",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00787",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00788",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00789",
+      "text": "### 镜头1｜0—4秒"
+    },
+    {
+      "location": "word/document.xml#p00790",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00791",
+      "text": "**时间：**18:13"
+    },
+    {
+      "location": "word/document.xml#p00792",
+      "text": "**景别：**电脑屏幕特写"
+    },
+    {
+      "location": "word/document.xml#p00793",
+      "text": "**机位：**略侧俯拍"
+    },
+    {
+      "location": "word/document.xml#p00794",
+      "text": "**构图：**车辆资料占主体"
+    },
+    {
+      "location": "word/document.xml#p00795",
+      "text": "**运镜：**轻微推近"
+    },
+    {
+      "location": "word/document.xml#p00796",
+      "text": "**画面内容：**电脑显示虚构车辆信息："
+    },
+    {
+      "location": "word/document.xml#p00797",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00798",
+      "text": "**江ANB666**"
+    },
+    {
+      "location": "word/document.xml#p00799",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00800",
+      "text": "**驾驶员：周启明**"
+    },
+    {
+      "location": "word/document.xml#p00801",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00802",
+      "text": "**声音：**邮件提示音。"
+    },
+    {
+      "location": "word/document.xml#p00803",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00804",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00805",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00806",
+      "text": "### 镜头2｜4—8秒"
+    },
+    {
+      "location": "word/document.xml#p00807",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00808",
+      "text": "**景别：**工作人员中景"
+    },
+    {
+      "location": "word/document.xml#p00809",
+      "text": "**机位：**电脑侧后"
+    },
+    {
+      "location": "word/document.xml#p00810",
+      "text": "**构图：**工作人员抬头"
+    },
+    {
+      "location": "word/document.xml#p00811",
+      "text": "**运镜：**快速转向陈国锋"
+    },
+    {
+      "location": "word/document.xml#p00812",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00813",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00814",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00815",
+      "text": "工作人员：“有了。”"
+    },
+    {
+      "location": "word/document.xml#p00816",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00817",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00818",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00819",
+      "text": "### 镜头3｜8—13秒"
+    },
+    {
+      "location": "word/document.xml#p00820",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00821",
+      "text": "**景别：**陈国锋中近景"
+    },
+    {
+      "location": "word/document.xml#p00822",
+      "text": "**机位：**林浩肩后"
+    },
+    {
+      "location": "word/document.xml#p00823",
+      "text": "**构图：**陈国锋进入桌边"
+    },
+    {
+      "location": "word/document.xml#p00824",
+      "text": "**运镜：**轻推"
+    },
+    {
+      "location": "word/document.xml#p00825",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00826",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00827",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00828",
+      "text": "陈国锋：“确认这笔订单？”"
+    },
+    {
+      "location": "word/document.xml#p00829",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00830",
+      "text": "工作人员：“确认。”"
+    },
+    {
+      "location": "word/document.xml#p00831",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00832",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00833",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00834",
+      "text": "### 镜头4｜13—18秒"
+    },
+    {
+      "location": "word/document.xml#p00835",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00836",
+      "text": "**景别：**三人中景"
+    },
+    {
+      "location": "word/document.xml#p00837",
+      "text": "**机位：**桌端"
+    },
+    {
+      "location": "word/document.xml#p00838",
+      "text": "**构图：**陈国锋居中，林浩和工作人员两侧"
+    },
+    {
+      "location": "word/document.xml#p00839",
+      "text": "**运镜：**缓慢侧移"
+    },
+    {
+      "location": "word/document.xml#p00840",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00841",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00842",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00843",
+      "text": "陈国锋：“查司机。查车。调13点以后的车辆轨迹。”"
+    },
+    {
+      "location": "word/document.xml#p00844",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00845",
+      "text": "**主体动作：**林浩马上转向电脑开始操作。"
+    },
+    {
+      "location": "word/document.xml#p00846",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00847",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00848",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00849",
+      "text": "# 第九段｜车进了山"
+    },
+    {
+      "location": "word/document.xml#p00850",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00851",
+      "text": "**总时长：22秒**"
+    },
+    {
+      "location": "word/document.xml#p00852",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00853",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00854",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00855",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00856",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00857",
+      "text": "陈国锋、林浩。"
+    },
+    {
+      "location": "word/document.xml#p00858",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00859",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00860",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00861",
+      "text": "南川案件调查室，同第八段保持完全一致。"
+    },
+    {
+      "location": "word/document.xml#p00862",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00863",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00864",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00865",
+      "text": "道路监控、电脑、区域地图、白板、记号笔。"
+    },
+    {
+      "location": "word/document.xml#p00866",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00867",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00868",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00869",
+      "text": "无背景音乐、无旁白；键盘、鼠标、电脑设备、对白。"
+    },
+    {
+      "location": "word/document.xml#p00870",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00871",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00872",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00873",
+      "text": "16:9、24fps、4K，Photorealism真人实景。"
+    },
+    {
+      "location": "word/document.xml#p00874",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00875",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片质感、轻微自然颗粒。"
+    },
+    {
+      "location": "word/document.xml#p00876",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00877",
+      "text": "整体低饱和冷青灰，室内冷白灯，电脑屏幕提供局部冷蓝光。"
+    },
+    {
+      "location": "word/document.xml#p00878",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00879",
+      "text": "无背景音乐，无旁白，无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p00880",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00881",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00882",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00883",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p00884",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00885",
+      "text": "**景别：**电脑屏幕近景"
+    },
+    {
+      "location": "word/document.xml#p00886",
+      "text": "**机位：**林浩肩后"
+    },
+    {
+      "location": "word/document.xml#p00887",
+      "text": "**构图：**道路监控画面"
+    },
+    {
+      "location": "word/document.xml#p00888",
+      "text": "**运镜：**轻推"
+    },
+    {
+      "location": "word/document.xml#p00889",
+      "text": "**主体动作：**林浩快速逐段查看监控后突然按暂停"
+    },
+    {
+      "location": "word/document.xml#p00890",
+      "text": "**声音：**鼠标点击"
+    },
+    {
+      "location": "word/document.xml#p00891",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00892",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00893",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00894",
+      "text": "### 镜头2｜5—9秒"
+    },
+    {
+      "location": "word/document.xml#p00895",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00896",
+      "text": "**景别：**屏幕极近特写"
+    },
+    {
+      "location": "word/document.xml#p00897",
+      "text": "**机位：**正面"
+    },
+    {
+      "location": "word/document.xml#p00898",
+      "text": "**构图：**黑色轿车与车牌区域"
+    },
+    {
+      "location": "word/document.xml#p00899",
+      "text": "**运镜：**数字放大模拟真实监控软件"
+    },
+    {
+      "location": "word/document.xml#p00900",
+      "text": "**画面内容：**"
+    },
+    {
+      "location": "word/document.xml#p00901",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00902",
+      "text": "**江ANB666**"
+    },
+    {
+      "location": "word/document.xml#p00903",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00904",
+      "text": "监控时间："
+    },
+    {
+      "location": "word/document.xml#p00905",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00906",
+      "text": "**13:48**"
+    },
+    {
+      "location": "word/document.xml#p00907",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00908",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00909",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00910",
+      "text": "林浩：“进入青溪镇方向。”"
+    },
+    {
+      "location": "word/document.xml#p00911",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00912",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00913",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00914",
+      "text": "### 镜头3｜9—13秒"
+    },
+    {
+      "location": "word/document.xml#p00915",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00916",
+      "text": "**景别：**屏幕近景"
+    },
+    {
+      "location": "word/document.xml#p00917",
+      "text": "**机位：**同位置"
+    },
+    {
+      "location": "word/document.xml#p00918",
+      "text": "**构图：**另一段15:39监控"
+    },
+    {
+      "location": "word/document.xml#p00919",
+      "text": "**运镜：**硬切"
+    },
+    {
+      "location": "word/document.xml#p00920",
+      "text": "**主体动作：**同一车辆重新驶出"
+    },
+    {
+      "location": "word/document.xml#p00921",
+      "text": "**声音：**鼠标点击"
+    },
+    {
+      "location": "word/document.xml#p00922",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00923",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00924",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00925",
+      "text": "### 镜头4｜13—18秒"
+    },
+    {
+      "location": "word/document.xml#p00926",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00927",
+      "text": "**景别：**白板特写"
+    },
+    {
+      "location": "word/document.xml#p00928",
+      "text": "**机位：**侧后方"
+    },
+    {
+      "location": "word/document.xml#p00929",
+      "text": "**构图：**林浩手写两个时间"
+    },
+    {
+      "location": "word/document.xml#p00930",
+      "text": "**运镜：**跟手移动"
+    },
+    {
+      "location": "word/document.xml#p00931",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00932",
+      "text": "画面："
+    },
+    {
+      "location": "word/document.xml#p00933",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00934",
+      "text": "**13:48进入**"
+    },
+    {
+      "location": "word/document.xml#p00935",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00936",
+      "text": "**15:39离开**"
+    },
+    {
+      "location": "word/document.xml#p00937",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00938",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00939",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00940",
+      "text": "### 镜头5｜18—22秒"
+    },
+    {
+      "location": "word/document.xml#p00941",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00942",
+      "text": "**景别：**双人中近景"
+    },
+    {
+      "location": "word/document.xml#p00943",
+      "text": "**机位：**白板侧面"
+    },
+    {
+      "location": "word/document.xml#p00944",
+      "text": "**构图：**林浩前景，陈国锋后方"
+    },
+    {
+      "location": "word/document.xml#p00945",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p00946",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00947",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p00948",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00949",
+      "text": "林浩：“苏雨晴本来是去安和镇。这辆车为什么进山区？”"
+    },
+    {
+      "location": "word/document.xml#p00950",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00951",
+      "text": "陈国锋：“先别下结论。找到周启明再说。”"
+    },
+    {
+      "location": "word/document.xml#p00952",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00953",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00954",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00955",
+      "text": "# 第十段｜前一天，还有一个女人"
+    },
+    {
+      "location": "word/document.xml#p00956",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00957",
+      "text": "**总时长：18秒**"
+    },
+    {
+      "location": "word/document.xml#p00958",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00959",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p00960",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00961",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p00962",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00963",
+      "text": "陈国锋、林浩。"
+    },
+    {
+      "location": "word/document.xml#p00964",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00965",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p00966",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00967",
+      "text": "南川案件调查室。"
+    },
+    {
+      "location": "word/document.xml#p00968",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00969",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p00970",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00971",
+      "text": "平台订单记录、电脑、打印件、白板。"
+    },
+    {
+      "location": "word/document.xml#p00972",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00973",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p00974",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00975",
+      "text": "无背景音乐、无旁白；鼠标、打印纸、对白。"
+    },
+    {
+      "location": "word/document.xml#p00976",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00977",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p00978",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00979",
+      "text": "16:9、24fps、4K写实电影质感，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm轻颗粒。"
+    },
+    {
+      "location": "word/document.xml#p00980",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00981",
+      "text": "低饱和冷灰、冷青灰，夜幕逐渐形成，调查室保持冷白灯。"
+    },
+    {
+      "location": "word/document.xml#p00982",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00983",
+      "text": "无背景音乐、无旁白、无字幕。"
+    },
+    {
+      "location": "word/document.xml#p00984",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00985",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p00986",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00987",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p00988",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00989",
+      "text": "**景别：**林浩肩后屏幕中近景"
+    },
+    {
+      "location": "word/document.xml#p00990",
+      "text": "**机位：**后侧"
+    },
+    {
+      "location": "word/document.xml#p00991",
+      "text": "**构图：**订单列表占画面"
+    },
+    {
+      "location": "word/document.xml#p00992",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p00993",
+      "text": "**主体动作：**林浩向前翻查前一日订单"
+    },
+    {
+      "location": "word/document.xml#p00994",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00995",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p00996",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00997",
+      "text": "### 镜头2｜5—9秒"
+    },
+    {
+      "location": "word/document.xml#p00998",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p00999",
+      "text": "**景别：**屏幕特写"
+    },
+    {
+      "location": "word/document.xml#p01000",
+      "text": "**机位：**正面"
+    },
+    {
+      "location": "word/document.xml#p01001",
+      "text": "**构图：**8月23日订单，乘客“陈佳慧”"
+    },
+    {
+      "location": "word/document.xml#p01002",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p01003",
+      "text": "**主体动作：**林浩停住鼠标"
+    },
+    {
+      "location": "word/document.xml#p01004",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01005",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01006",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01007",
+      "text": "### 镜头3｜9—14秒"
+    },
+    {
+      "location": "word/document.xml#p01008",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01009",
+      "text": "**景别：**双人中近景"
+    },
+    {
+      "location": "word/document.xml#p01010",
+      "text": "**机位：**电脑桌侧面"
+    },
+    {
+      "location": "word/document.xml#p01011",
+      "text": "**构图：**林浩看向陈国锋"
+    },
+    {
+      "location": "word/document.xml#p01012",
+      "text": "**运镜：**轻推"
+    },
+    {
+      "location": "word/document.xml#p01013",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01014",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01015",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01016",
+      "text": "林浩：“昨天周启明也接过一个女乘客。”"
+    },
+    {
+      "location": "word/document.xml#p01017",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01018",
+      "text": "陈国锋：“订单正常吗？”"
+    },
+    {
+      "location": "word/document.xml#p01019",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01020",
+      "text": "林浩：“也取消过。”"
+    },
+    {
+      "location": "word/document.xml#p01021",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01022",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01023",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01024",
+      "text": "### 镜头4｜14—18秒"
+    },
+    {
+      "location": "word/document.xml#p01025",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01026",
+      "text": "**景别：**陈国锋近景"
+    },
+    {
+      "location": "word/document.xml#p01027",
+      "text": "**机位：**林浩肩后"
+    },
+    {
+      "location": "word/document.xml#p01028",
+      "text": "**构图：**陈国锋面部居中"
+    },
+    {
+      "location": "word/document.xml#p01029",
+      "text": "**运镜：**极轻推近"
+    },
+    {
+      "location": "word/document.xml#p01030",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01031",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01032",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01033",
+      "text": "陈国锋：“把陈佳慧找到。”"
+    },
+    {
+      "location": "word/document.xml#p01034",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01035",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01036",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01037",
+      "text": "# 第十一段｜陈佳慧的经历"
+    },
+    {
+      "location": "word/document.xml#p01038",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01039",
+      "text": "**总时长：28秒**"
+    },
+    {
+      "location": "word/document.xml#p01040",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01041",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01042",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01043",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01044",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01045",
+      "text": "陈佳慧，20多岁中国年轻女性，普通上班族，黑色中长发，简单米灰衬衫或针织上衣、蓝色牛仔裤，神情紧张但理智。"
+    },
+    {
+      "location": "word/document.xml#p01046",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01047",
+      "text": "陈国锋、林浩，外观保持一致。"
+    },
+    {
+      "location": "word/document.xml#p01048",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01049",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01050",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01051",
+      "text": "普通询问室，浅灰墙、矩形桌、三把椅子。"
+    },
+    {
+      "location": "word/document.xml#p01052",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01053",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01054",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01055",
+      "text": "笔录本、水杯、订单打印件、圆珠笔。"
+    },
+    {
+      "location": "word/document.xml#p01056",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01057",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01058",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01059",
+      "text": "无背景音乐、无旁白；空调轻声、纸张、笔尖、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p01060",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01061",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01062",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01063",
+      "text": "16:9、24fps、4K真人电影质感。"
+    },
+    {
+      "location": "word/document.xml#p01064",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01065",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01066",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01067",
+      "text": "低饱和冷灰色调，均匀冷白顶灯，但人物一侧自然落暗。"
+    },
+    {
+      "location": "word/document.xml#p01068",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01069",
+      "text": "标准正反打，严格180度轴线。"
+    },
+    {
+      "location": "word/document.xml#p01070",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01071",
+      "text": "无背景音乐、无旁白、无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p01072",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01073",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01074",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01075",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p01076",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01077",
+      "text": "**景别：**双人过肩中近景"
+    },
+    {
+      "location": "word/document.xml#p01078",
+      "text": "**机位：**陈国锋肩后"
+    },
+    {
+      "location": "word/document.xml#p01079",
+      "text": "**构图：**陈佳慧居中"
+    },
+    {
+      "location": "word/document.xml#p01080",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p01081",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01082",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01083",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01084",
+      "text": "陈国锋：“昨天坐过周启明的车？”"
+    },
+    {
+      "location": "word/document.xml#p01085",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01086",
+      "text": "陈佳慧：“对。他一开始就让我取消订单。”"
+    },
+    {
+      "location": "word/document.xml#p01087",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01088",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01089",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01090",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p01091",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01092",
+      "text": "**景别：**标准反打"
+    },
+    {
+      "location": "word/document.xml#p01093",
+      "text": "**机位：**陈佳慧肩后"
+    },
+    {
+      "location": "word/document.xml#p01094",
+      "text": "**构图：**陈国锋正面"
+    },
+    {
+      "location": "word/document.xml#p01095",
+      "text": "**运镜：**轻推"
+    },
+    {
+      "location": "word/document.xml#p01096",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01097",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01098",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01099",
+      "text": "陈国锋：“为什么？”"
+    },
+    {
+      "location": "word/document.xml#p01100",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01101",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01102",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01103",
+      "text": "### 镜头3｜10—16秒"
+    },
+    {
+      "location": "word/document.xml#p01104",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01105",
+      "text": "**景别：**陈佳慧近景"
+    },
+    {
+      "location": "word/document.xml#p01106",
+      "text": "**机位：**陈国锋肩后"
+    },
+    {
+      "location": "word/document.xml#p01107",
+      "text": "**构图：**面部占画面主体"
+    },
+    {
+      "location": "word/document.xml#p01108",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p01109",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01110",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01111",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01112",
+      "text": "陈佳慧：“说微信付就行。”"
+    },
+    {
+      "location": "word/document.xml#p01113",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01114",
+      "text": "陈国锋画外音：“后来呢？”"
+    },
+    {
+      "location": "word/document.xml#p01115",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01116",
+      "text": "陈佳慧：“越开越偏。”"
+    },
+    {
+      "location": "word/document.xml#p01117",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01118",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01119",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01120",
+      "text": "### 镜头4｜16—22秒"
+    },
+    {
+      "location": "word/document.xml#p01121",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01122",
+      "text": "**景别：**陈佳慧中近景"
+    },
+    {
+      "location": "word/document.xml#p01123",
+      "text": "**机位：**略侧前方"
+    },
+    {
+      "location": "word/document.xml#p01124",
+      "text": "**构图：**双手轻握水杯"
+    },
+    {
+      "location": "word/document.xml#p01125",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p01126",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01127",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01128",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01129",
+      "text": "陈佳慧：“他说前面还要接人。可我一直没看见人。我觉得不对，就一直让他停车。”"
+    },
+    {
+      "location": "word/document.xml#p01130",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01131",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01132",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01133",
+      "text": "### 镜头5｜22—28秒"
+    },
+    {
+      "location": "word/document.xml#p01134",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01135",
+      "text": "**景别：**陈佳慧近景→陈国锋林浩双人反应"
+    },
+    {
+      "location": "word/document.xml#p01136",
+      "text": "**机位：**标准正反打"
+    },
+    {
+      "location": "word/document.xml#p01137",
+      "text": "**构图：**先陈佳慧，再切两名调查人员"
+    },
+    {
+      "location": "word/document.xml#p01138",
+      "text": "**运镜：**硬切"
+    },
+    {
+      "location": "word/document.xml#p01139",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01140",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01141",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01142",
+      "text": "陈国锋：“最后呢？”"
+    },
+    {
+      "location": "word/document.xml#p01143",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01144",
+      "text": "陈佳慧：“我下车了。他还开车跟了我一段。”"
+    },
+    {
+      "location": "word/document.xml#p01145",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01146",
+      "text": "**主体动作：**陈国锋和林浩短暂对视，没有说话。"
+    },
+    {
+      "location": "word/document.xml#p01147",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01148",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01149",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01150",
+      "text": "# 第十二段｜调查组升级布控"
+    },
+    {
+      "location": "word/document.xml#p01151",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01152",
+      "text": "**总时长：15秒**"
+    },
+    {
+      "location": "word/document.xml#p01153",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01154",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01155",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01156",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01157",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01158",
+      "text": "陈国锋、林浩、背景调查人员。"
+    },
+    {
+      "location": "word/document.xml#p01159",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01160",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01161",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01162",
+      "text": "南川案件调查室。"
+    },
+    {
+      "location": "word/document.xml#p01163",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01164",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01165",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01166",
+      "text": "陈佳慧笔录、两天订单、周启明照片、债务资料、电脑、白板。"
+    },
+    {
+      "location": "word/document.xml#p01167",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01168",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01169",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01170",
+      "text": "无背景音乐、无旁白；翻页、键盘、打印机、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p01171",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01172",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01173",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01174",
+      "text": "16:9、24fps、4K，ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片轻微颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01175",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01176",
+      "text": "整体冷青灰、低饱和，夜间调查室冷白灯，桌面局部暖色台灯。"
+    },
+    {
+      "location": "word/document.xml#p01177",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01178",
+      "text": "真实动态范围。"
+    },
+    {
+      "location": "word/document.xml#p01179",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01180",
+      "text": "无背景音乐、无旁白、无字幕。"
+    },
+    {
+      "location": "word/document.xml#p01181",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01182",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01183",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01184",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p01185",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01186",
+      "text": "**景别：**桌面俯拍近景"
+    },
+    {
+      "location": "word/document.xml#p01187",
+      "text": "**机位：**正上方"
+    },
+    {
+      "location": "word/document.xml#p01188",
+      "text": "**构图：**陈佳慧笔录、8月23日订单、8月24日订单、周启明照片"
+    },
+    {
+      "location": "word/document.xml#p01189",
+      "text": "**运镜：**缓慢滑动"
+    },
+    {
+      "location": "word/document.xml#p01190",
+      "text": "**主体动作：**林浩把经济资料放到桌上"
+    },
+    {
+      "location": "word/document.xml#p01191",
+      "text": "**声音：**纸张落桌"
+    },
+    {
+      "location": "word/document.xml#p01192",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01193",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01194",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01195",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p01196",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01197",
+      "text": "**景别：**林浩中近景"
+    },
+    {
+      "location": "word/document.xml#p01198",
+      "text": "**机位：**陈国锋肩后"
+    },
+    {
+      "location": "word/document.xml#p01199",
+      "text": "**构图：**林浩手里拿资料"
+    },
+    {
+      "location": "word/document.xml#p01200",
+      "text": "**运镜：**轻推"
+    },
+    {
+      "location": "word/document.xml#p01201",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01202",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01203",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01204",
+      "text": "林浩：“有赌博记录。还有不少债务。”"
+    },
+    {
+      "location": "word/document.xml#p01205",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01206",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01207",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01208",
+      "text": "### 镜头3｜10—15秒"
+    },
+    {
+      "location": "word/document.xml#p01209",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01210",
+      "text": "**景别：**陈国锋近景"
+    },
+    {
+      "location": "word/document.xml#p01211",
+      "text": "**机位：**林浩肩后"
+    },
+    {
+      "location": "word/document.xml#p01212",
+      "text": "**构图：**周启明照片位于画面下方前景"
+    },
+    {
+      "location": "word/document.xml#p01213",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p01214",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01215",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01216",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01217",
+      "text": "陈国锋：“按重大嫌疑人处理。全力找人。”"
+    },
+    {
+      "location": "word/document.xml#p01218",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01219",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01220",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01221",
+      "text": "# 第十三段｜凌晨四点，周启明落网"
+    },
+    {
+      "location": "word/document.xml#p01222",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01223",
+      "text": "**总时长：20秒**"
+    },
+    {
+      "location": "word/document.xml#p01224",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01225",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01226",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01227",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01228",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01229",
+      "text": "周启明，保持第一段完全一致的面部和体型，夜间衣着仍为深色上衣、深色长裤。"
+    },
+    {
+      "location": "word/document.xml#p01230",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01231",
+      "text": "陈国锋、林浩、数名调查人员。"
+    },
+    {
+      "location": "word/document.xml#p01232",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01233",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01234",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01235",
+      "text": "南川市柳安镇凌晨街区。"
+    },
+    {
+      "location": "word/document.xml#p01236",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01237",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01238",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01239",
+      "text": "普通车辆、路灯、手电、手铐。"
+    },
+    {
+      "location": "word/document.xml#p01240",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01241",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01242",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01243",
+      "text": "无背景音乐、无旁白；夜间风声、远处车辆声、脚步声、衣料摩擦、金属扣合声、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p01244",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01245",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01246",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01247",
+      "text": "16:9横屏，24fps，4K电影级真人写实。"
+    },
+    {
+      "location": "word/document.xml#p01248",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01249",
+      "text": "ARRI ALEXA 35，Cooke S4/i，Black Pro-Mist 1/8，35mm胶片质感，轻微自然颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01250",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01251",
+      "text": "凌晨低饱和冷蓝灰色调，路灯偏暗黄色，形成真实冷暖混合。"
+    },
+    {
+      "location": "word/document.xml#p01252",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01253",
+      "text": "不做动作大片式夸张追捕。"
+    },
+    {
+      "location": "word/document.xml#p01254",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01255",
+      "text": "无背景音乐、无旁白、无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p01256",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01257",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01258",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01259",
+      "text": "### 镜头1｜0—4秒"
+    },
+    {
+      "location": "word/document.xml#p01260",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01261",
+      "text": "**时间：**凌晨4点左右"
+    },
+    {
+      "location": "word/document.xml#p01262",
+      "text": "**景别：**长焦中远景"
+    },
+    {
+      "location": "word/document.xml#p01263",
+      "text": "**机位：**街道另一端隐藏观察位置"
+    },
+    {
+      "location": "word/document.xml#p01264",
+      "text": "**构图：**周启明独自从街角出现"
+    },
+    {
+      "location": "word/document.xml#p01265",
+      "text": "**运镜：**轻微手持跟踪"
+    },
+    {
+      "location": "word/document.xml#p01266",
+      "text": "**环境细节：**关闭的卷帘门、电动车、路灯"
+    },
+    {
+      "location": "word/document.xml#p01267",
+      "text": "**声音：**夜风、脚步"
+    },
+    {
+      "location": "word/document.xml#p01268",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01269",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01270",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01271",
+      "text": "### 镜头2｜4—8秒"
+    },
+    {
+      "location": "word/document.xml#p01272",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01273",
+      "text": "**景别：**林浩近景→手机照片特写"
+    },
+    {
+      "location": "word/document.xml#p01274",
+      "text": "**机位：**车内或街角"
+    },
+    {
+      "location": "word/document.xml#p01275",
+      "text": "**构图：**林浩比对照片再看真人"
+    },
+    {
+      "location": "word/document.xml#p01276",
+      "text": "**运镜：**快速切换"
+    },
+    {
+      "location": "word/document.xml#p01277",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01278",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01279",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01280",
+      "text": "林浩：“是他。”"
+    },
+    {
+      "location": "word/document.xml#p01281",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01282",
+      "text": "陈国锋：“上。”"
+    },
+    {
+      "location": "word/document.xml#p01283",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01284",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01285",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01286",
+      "text": "### 镜头3｜8—14秒"
+    },
+    {
+      "location": "word/document.xml#p01287",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01288",
+      "text": "**景别：**中景"
+    },
+    {
+      "location": "word/document.xml#p01289",
+      "text": "**机位：**侧后方跟拍"
+    },
+    {
+      "location": "word/document.xml#p01290",
+      "text": "**构图：**数名调查人员从两侧接近"
+    },
+    {
+      "location": "word/document.xml#p01291",
+      "text": "**运镜：**快速但稳定跟随"
+    },
+    {
+      "location": "word/document.xml#p01292",
+      "text": "**主体动作：**周启明听见名字回头，刚想移动，两侧人员直接控制双臂"
+    },
+    {
+      "location": "word/document.xml#p01293",
+      "text": "**声音：**脚步、衣料摩擦"
+    },
+    {
+      "location": "word/document.xml#p01294",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01295",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01296",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01297",
+      "text": "调查人员：“周启明！”"
+    },
+    {
+      "location": "word/document.xml#p01298",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01299",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01300",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01301",
+      "text": "### 镜头4｜14—20秒"
+    },
+    {
+      "location": "word/document.xml#p01302",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01303",
+      "text": "**景别：**周启明中近景→陈国锋近景"
+    },
+    {
+      "location": "word/document.xml#p01304",
+      "text": "**机位：**侧面"
+    },
+    {
+      "location": "word/document.xml#p01305",
+      "text": "**构图：**周启明双手被反扣，陈国锋进入画面"
+    },
+    {
+      "location": "word/document.xml#p01306",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p01307",
+      "text": "**声音：**手铐金属扣合"
+    },
+    {
+      "location": "word/document.xml#p01308",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01309",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01310",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01311",
+      "text": "陈国锋：“苏雨晴在哪？”"
+    },
+    {
+      "location": "word/document.xml#p01312",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01313",
+      "text": "周启明沉默。"
+    },
+    {
+      "location": "word/document.xml#p01314",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01315",
+      "text": "陈国锋：“带走。”"
+    },
+    {
+      "location": "word/document.xml#p01316",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01317",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01318",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01319",
+      "text": "# 第十四段｜人在哪"
+    },
+    {
+      "location": "word/document.xml#p01320",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01321",
+      "text": "**总时长：25秒**"
+    },
+    {
+      "location": "word/document.xml#p01322",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01323",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01324",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01325",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01326",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01327",
+      "text": "周启明、陈国锋、林浩。"
+    },
+    {
+      "location": "word/document.xml#p01328",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01329",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01330",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01331",
+      "text": "正式询问室，浅灰冷墙、矩形桌，固定180°轴线。"
+    },
+    {
+      "location": "word/document.xml#p01332",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01333",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01334",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01335",
+      "text": "苏雨晴照片、江ANB666车辆照片、13:48监控截图、15:39监控截图、陈佳慧笔录。"
+    },
+    {
+      "location": "word/document.xml#p01336",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01337",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01338",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01339",
+      "text": "无背景音乐、无旁白；空调低频、纸张声、人物同期对白。"
+    },
+    {
+      "location": "word/document.xml#p01340",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01341",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01342",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01343",
+      "text": "16:9、24fps、4K电影级真人写实，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻微颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01344",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01345",
+      "text": "整体冷灰、冷青灰，冷白顶灯，人物面部一侧自然落暗。"
+    },
+    {
+      "location": "word/document.xml#p01346",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01347",
+      "text": "所有对白使用标准正反打，严格180度轴线。"
+    },
+    {
+      "location": "word/document.xml#p01348",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01349",
+      "text": "周启明右侧，陈国锋左侧，林浩与陈国锋同侧，位置全段不变化。"
+    },
+    {
+      "location": "word/document.xml#p01350",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01351",
+      "text": "无背景音乐、无旁白、无字幕。"
+    },
+    {
+      "location": "word/document.xml#p01352",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01353",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01354",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01355",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p01356",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01357",
+      "text": "**景别：**周启明中近景"
+    },
+    {
+      "location": "word/document.xml#p01358",
+      "text": "**机位：**陈国锋肩后"
+    },
+    {
+      "location": "word/document.xml#p01359",
+      "text": "**构图：**周启明居中，桌面照片模糊前景"
+    },
+    {
+      "location": "word/document.xml#p01360",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p01361",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01362",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01363",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01364",
+      "text": "陈国锋：“认识她吗？”"
+    },
+    {
+      "location": "word/document.xml#p01365",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01366",
+      "text": "周启明：“坐过我的车。”"
+    },
+    {
+      "location": "word/document.xml#p01367",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01368",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01369",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01370",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p01371",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01372",
+      "text": "**景别：**陈国锋中近景"
+    },
+    {
+      "location": "word/document.xml#p01373",
+      "text": "**机位：**周启明肩后"
+    },
+    {
+      "location": "word/document.xml#p01374",
+      "text": "**构图：**陈国锋面前只有少量材料"
+    },
+    {
+      "location": "word/document.xml#p01375",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p01376",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01377",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01378",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01379",
+      "text": "陈国锋：“送到了吗？”"
+    },
+    {
+      "location": "word/document.xml#p01380",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01381",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01382",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01383",
+      "text": "### 镜头3｜10—14秒"
+    },
+    {
+      "location": "word/document.xml#p01384",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01385",
+      "text": "**景别：**周启明近景"
+    },
+    {
+      "location": "word/document.xml#p01386",
+      "text": "**机位：**陈国锋肩后"
+    },
+    {
+      "location": "word/document.xml#p01387",
+      "text": "**构图：**脸部居中"
+    },
+    {
+      "location": "word/document.xml#p01388",
+      "text": "**运镜：**极慢推近"
+    },
+    {
+      "location": "word/document.xml#p01389",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01390",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01391",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01392",
+      "text": "周启明：“没有。”"
+    },
+    {
+      "location": "word/document.xml#p01393",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01394",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01395",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01396",
+      "text": "### 镜头4｜14—20秒"
+    },
+    {
+      "location": "word/document.xml#p01397",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01398",
+      "text": "**景别：**桌面特写→陈国锋近景"
+    },
+    {
+      "location": "word/document.xml#p01399",
+      "text": "**机位：**侧俯拍"
+    },
+    {
+      "location": "word/document.xml#p01400",
+      "text": "**构图：**13:48和15:39截图依次落桌"
+    },
+    {
+      "location": "word/document.xml#p01401",
+      "text": "**运镜：**跟随手部动作"
+    },
+    {
+      "location": "word/document.xml#p01402",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01403",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01404",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01405",
+      "text": "陈国锋：“13点48，你的车进青溪镇山区。15点39才出来。”"
+    },
+    {
+      "location": "word/document.xml#p01406",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01407",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01408",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01409",
+      "text": "### 镜头5｜20—25秒"
+    },
+    {
+      "location": "word/document.xml#p01410",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01411",
+      "text": "**景别：**周启明近景"
+    },
+    {
+      "location": "word/document.xml#p01412",
+      "text": "**机位：**陈国锋肩后"
+    },
+    {
+      "location": "word/document.xml#p01413",
+      "text": "**构图：**陈佳慧笔录和苏雨晴照片被推入前景"
+    },
+    {
+      "location": "word/document.xml#p01414",
+      "text": "**运镜：**缓慢前推"
+    },
+    {
+      "location": "word/document.xml#p01415",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01416",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01417",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01418",
+      "text": "陈国锋：“昨天那个女乘客，我们也找到了。”"
+    },
+    {
+      "location": "word/document.xml#p01419",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01420",
+      "text": "周启明抬眼。"
+    },
+    {
+      "location": "word/document.xml#p01421",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01422",
+      "text": "陈国锋：“人在哪？”"
+    },
+    {
+      "location": "word/document.xml#p01423",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01424",
+      "text": "周启明长时间沉默，最后嘴唇轻微动了一下，准备开口，镜头切断。"
+    },
+    {
+      "location": "word/document.xml#p01425",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01426",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01427",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01428",
+      "text": "# 第十五段｜山坡下"
+    },
+    {
+      "location": "word/document.xml#p01429",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01430",
+      "text": "**总时长：22秒**"
+    },
+    {
+      "location": "word/document.xml#p01431",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01432",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01433",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01434",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01435",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01436",
+      "text": "陈国锋、林浩、调查人员、救援人员。"
+    },
+    {
+      "location": "word/document.xml#p01437",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01438",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01439",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01440",
+      "text": "青溪镇青石坳村附近山区，凌晨天未亮，山路一侧陡坡。"
+    },
+    {
+      "location": "word/document.xml#p01441",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01442",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01443",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01444",
+      "text": "手电、搜索灯、安全绳、车辆。"
+    },
+    {
+      "location": "word/document.xml#p01445",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01446",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01447",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01448",
+      "text": "无背景音乐、无旁白；风声、树林摩擦、脚步、绳索摩擦、远处呼喊。"
+    },
+    {
+      "location": "word/document.xml#p01449",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01450",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01451",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01452",
+      "text": "16:9、24fps、4K，Photorealism真人实景。"
+    },
+    {
+      "location": "word/document.xml#p01453",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01454",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm自然颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01455",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01456",
+      "text": "凌晨低饱和冷蓝灰，主要依靠车灯、手电与自然天光。"
+    },
+    {
+      "location": "word/document.xml#p01457",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01458",
+      "text": "真实山区湿气，树叶、泥土、护栏材质清楚。"
+    },
+    {
+      "location": "word/document.xml#p01459",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01460",
+      "text": "不展示遗体，不做猎奇特写。"
+    },
+    {
+      "location": "word/document.xml#p01461",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01462",
+      "text": "无背景音乐、无旁白、无字幕。"
+    },
+    {
+      "location": "word/document.xml#p01463",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01464",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01465",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01466",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p01467",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01468",
+      "text": "**景别：**山路大全景"
+    },
+    {
+      "location": "word/document.xml#p01469",
+      "text": "**机位：**道路斜后方"
+    },
+    {
+      "location": "word/document.xml#p01470",
+      "text": "**构图：**车辆停靠，调查人员沿护栏散开"
+    },
+    {
+      "location": "word/document.xml#p01471",
+      "text": "**运镜：**缓慢向前推进"
+    },
+    {
+      "location": "word/document.xml#p01472",
+      "text": "**环境细节：**护栏外陡坡、杂树林"
+    },
+    {
+      "location": "word/document.xml#p01473",
+      "text": "**声音：**车辆怠速、风声"
+    },
+    {
+      "location": "word/document.xml#p01474",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01475",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01476",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01477",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p01478",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01479",
+      "text": "**景别：**中景"
+    },
+    {
+      "location": "word/document.xml#p01480",
+      "text": "**机位：**护栏侧面"
+    },
+    {
+      "location": "word/document.xml#p01481",
+      "text": "**构图：**救援人员固定安全绳"
+    },
+    {
+      "location": "word/document.xml#p01482",
+      "text": "**运镜：**轻跟"
+    },
+    {
+      "location": "word/document.xml#p01483",
+      "text": "**主体动作：**两人沿坡下降"
+    },
+    {
+      "location": "word/document.xml#p01484",
+      "text": "**声音：**绳索摩擦、碎石滚落"
+    },
+    {
+      "location": "word/document.xml#p01485",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01486",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01487",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01488",
+      "text": "### 镜头3｜10—16秒"
+    },
+    {
+      "location": "word/document.xml#p01489",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01490",
+      "text": "**景别：**坡下第一视角式中远景"
+    },
+    {
+      "location": "word/document.xml#p01491",
+      "text": "**机位：**跟随搜索人员"
+    },
+    {
+      "location": "word/document.xml#p01492",
+      "text": "**构图：**手电光在树木与灌木之间扫动"
+    },
+    {
+      "location": "word/document.xml#p01493",
+      "text": "**运镜：**稳定手持"
+    },
+    {
+      "location": "word/document.xml#p01494",
+      "text": "**声音：**呼吸、树枝踩断声"
+    },
+    {
+      "location": "word/document.xml#p01495",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01496",
+      "text": "突然坡下传来："
+    },
+    {
+      "location": "word/document.xml#p01497",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01498",
+      "text": "“陈队！”"
+    },
+    {
+      "location": "word/document.xml#p01499",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01500",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01501",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01502",
+      "text": "### 镜头4｜16—22秒"
+    },
+    {
+      "location": "word/document.xml#p01503",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01504",
+      "text": "**景别：**陈国锋中近景"
+    },
+    {
+      "location": "word/document.xml#p01505",
+      "text": "**机位：**护栏侧前方"
+    },
+    {
+      "location": "word/document.xml#p01506",
+      "text": "**构图：**陈国锋站在护栏旁，后方林浩停下"
+    },
+    {
+      "location": "word/document.xml#p01507",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p01508",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01509",
+      "text": "坡下再次传来："
+    },
+    {
+      "location": "word/document.xml#p01510",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01511",
+      "text": "“找到了。”"
+    },
+    {
+      "location": "word/document.xml#p01512",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01513",
+      "text": "**主体动作：**陈国锋没有回答，只盯向坡下。"
+    },
+    {
+      "location": "word/document.xml#p01514",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01515",
+      "text": "**声音：**风声重新占据画面。"
+    },
+    {
+      "location": "word/document.xml#p01516",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01517",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01518",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01519",
+      "text": "# 第十六段｜车也找到了"
+    },
+    {
+      "location": "word/document.xml#p01520",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01521",
+      "text": "**总时长：15秒**"
+    },
+    {
+      "location": "word/document.xml#p01522",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01523",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01524",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01525",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01526",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01527",
+      "text": "林浩、技术人员。"
+    },
+    {
+      "location": "word/document.xml#p01528",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01529",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01530",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01531",
+      "text": "云溪县南桥村外围偏僻道路或空地，上午9点。"
+    },
+    {
+      "location": "word/document.xml#p01532",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01533",
+      "text": "**车辆：**"
+    },
+    {
+      "location": "word/document.xml#p01534",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01535",
+      "text": "黑色三厢轿车，外观与第一段完全一致，车牌固定："
+    },
+    {
+      "location": "word/document.xml#p01536",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01537",
+      "text": "**江ANB666**"
+    },
+    {
+      "location": "word/document.xml#p01538",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01539",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01540",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01541",
+      "text": "摄影设备、证物编号牌、手套、车辆。"
+    },
+    {
+      "location": "word/document.xml#p01542",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01543",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01544",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01545",
+      "text": "无背景音乐、无旁白；相机快门、脚步、车辆环境声、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p01546",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01547",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01548",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01549",
+      "text": "16:9、24fps、4K，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm轻颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01550",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01551",
+      "text": "清晨阴天冷灰光，低饱和冷青灰，真实乡村环境。"
+    },
+    {
+      "location": "word/document.xml#p01552",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01553",
+      "text": "无背景音乐、无旁白、无字幕。"
+    },
+    {
+      "location": "word/document.xml#p01554",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01555",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01556",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01557",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p01558",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01559",
+      "text": "**景别：**大全景"
+    },
+    {
+      "location": "word/document.xml#p01560",
+      "text": "**机位：**村道入口"
+    },
+    {
+      "location": "word/document.xml#p01561",
+      "text": "**构图：**黑色轿车停在偏僻路边，周围杂草与旧墙"
+    },
+    {
+      "location": "word/document.xml#p01562",
+      "text": "**运镜：**缓慢前推"
+    },
+    {
+      "location": "word/document.xml#p01563",
+      "text": "**声音：**鸟声、风声"
+    },
+    {
+      "location": "word/document.xml#p01564",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01565",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01566",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01567",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p01568",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01569",
+      "text": "**景别：**车辆局部连续近景"
+    },
+    {
+      "location": "word/document.xml#p01570",
+      "text": "**机位：**低位环绕"
+    },
+    {
+      "location": "word/document.xml#p01571",
+      "text": "**构图：**车牌、车门、轮胎、后排"
+    },
+    {
+      "location": "word/document.xml#p01572",
+      "text": "**运镜：**慢速侧移"
+    },
+    {
+      "location": "word/document.xml#p01573",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01574",
+      "text": "车牌清楚："
+    },
+    {
+      "location": "word/document.xml#p01575",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01576",
+      "text": "**江ANB666**"
+    },
+    {
+      "location": "word/document.xml#p01577",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01578",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01579",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01580",
+      "text": "### 镜头3｜10—15秒"
+    },
+    {
+      "location": "word/document.xml#p01581",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01582",
+      "text": "**景别：**林浩与技术人员中景"
+    },
+    {
+      "location": "word/document.xml#p01583",
+      "text": "**机位：**车辆右后侧"
+    },
+    {
+      "location": "word/document.xml#p01584",
+      "text": "**构图：**林浩前景，技术人员戴手套准备勘查"
+    },
+    {
+      "location": "word/document.xml#p01585",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p01586",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01587",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01588",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01589",
+      "text": "林浩：“就是这辆。”"
+    },
+    {
+      "location": "word/document.xml#p01590",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01591",
+      "text": "技术人员：“先完整固定。”"
+    },
+    {
+      "location": "word/document.xml#p01592",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01593",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01594",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01595",
+      "text": "# 第十七段｜完整案件被拼出来"
+    },
+    {
+      "location": "word/document.xml#p01596",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01597",
+      "text": "**总时长：28秒**"
+    },
+    {
+      "location": "word/document.xml#p01598",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01599",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01600",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01601",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01602",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01603",
+      "text": "陈国锋、林浩及少量调查人员。"
+    },
+    {
+      "location": "word/document.xml#p01604",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01605",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01606",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01607",
+      "text": "案件最终还原会议室。"
+    },
+    {
+      "location": "word/document.xml#p01608",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01609",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01610",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01611",
+      "text": "大型白板、8月23日与24日时间线、订单、周启明照片、苏雨晴照片、陈佳慧资料、江ANB666车辆照片、道路地图、转账资料。"
+    },
+    {
+      "location": "word/document.xml#p01612",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01613",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01614",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01615",
+      "text": "无背景音乐、无旁白；纸张、记号笔、桌椅、环境低噪。"
+    },
+    {
+      "location": "word/document.xml#p01616",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01617",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01618",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01619",
+      "text": "16:9、24fps、4K现实刑侦电影质感。"
+    },
+    {
+      "location": "word/document.xml#p01620",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01621",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm自然颗粒，低饱和冷灰、冷青灰。"
+    },
+    {
+      "location": "word/document.xml#p01622",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01623",
+      "text": "室内均匀冷白灯，白板略亮，人物一侧轻微负补光。"
+    },
+    {
+      "location": "word/document.xml#p01624",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01625",
+      "text": "无背景音乐、无旁白、无额外字幕；时间线文字属于场景白板内容。"
+    },
+    {
+      "location": "word/document.xml#p01626",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01627",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01628",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01629",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p01630",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01631",
+      "text": "**景别：**白板中近景"
+    },
+    {
+      "location": "word/document.xml#p01632",
+      "text": "**机位：**正面"
+    },
+    {
+      "location": "word/document.xml#p01633",
+      "text": "**构图：**左侧8月23日，右侧8月24日"
+    },
+    {
+      "location": "word/document.xml#p01634",
+      "text": "**运镜：**缓慢横移"
+    },
+    {
+      "location": "word/document.xml#p01635",
+      "text": "**画面内容：**"
+    },
+    {
+      "location": "word/document.xml#p01636",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01637",
+      "text": "8月23日："
+    },
+    {
+      "location": "word/document.xml#p01638",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01639",
+      "text": "陈佳慧"
+    },
+    {
+      "location": "word/document.xml#p01640",
+      "text": "取消订单"
+    },
+    {
+      "location": "word/document.xml#p01641",
+      "text": "偏僻路线"
+    },
+    {
+      "location": "word/document.xml#p01642",
+      "text": "提前下车"
+    },
+    {
+      "location": "word/document.xml#p01643",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01644",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01645",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01646",
+      "text": "### 镜头2｜5—11秒"
+    },
+    {
+      "location": "word/document.xml#p01647",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01648",
+      "text": "**景别：**陈国锋中景"
+    },
+    {
+      "location": "word/document.xml#p01649",
+      "text": "**机位：**会议桌另一端"
+    },
+    {
+      "location": "word/document.xml#p01650",
+      "text": "**构图：**陈国锋站在白板前"
+    },
+    {
+      "location": "word/document.xml#p01651",
+      "text": "**运镜：**缓慢前推"
+    },
+    {
+      "location": "word/document.xml#p01652",
+      "text": "**主体动作：**指向8月23日材料"
+    },
+    {
+      "location": "word/document.xml#p01653",
+      "text": "**画面内容：**周启明因赌博和债务产生抢劫女乘客钱财的念头，并提前准备尖刀、头套、胶带；陈佳慧察觉异常提前下车，第一次未得逞。"
+    },
+    {
+      "location": "word/document.xml#p01654",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01655",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01656",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01657",
+      "text": "### 镜头3｜11—17秒"
+    },
+    {
+      "location": "word/document.xml#p01658",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01659",
+      "text": "**景别：**桌面俯拍"
+    },
+    {
+      "location": "word/document.xml#p01660",
+      "text": "**机位：**正上方"
+    },
+    {
+      "location": "word/document.xml#p01661",
+      "text": "**构图：**订单、工具记录、陈佳慧笔录依次排列"
+    },
+    {
+      "location": "word/document.xml#p01662",
+      "text": "**运镜：**平缓滑动"
+    },
+    {
+      "location": "word/document.xml#p01663",
+      "text": "**声音：**文件翻动"
+    },
+    {
+      "location": "word/document.xml#p01664",
+      "text": "**画面内容：**不靠人物口述堆信息，而通过证据排列完成视觉拼图。"
+    },
+    {
+      "location": "word/document.xml#p01665",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01666",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01667",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01668",
+      "text": "### 镜头4｜17—23秒"
+    },
+    {
+      "location": "word/document.xml#p01669",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01670",
+      "text": "**景别：**白板近景"
+    },
+    {
+      "location": "word/document.xml#p01671",
+      "text": "**机位：**侧前方"
+    },
+    {
+      "location": "word/document.xml#p01672",
+      "text": "**构图：**8月24日时间线"
+    },
+    {
+      "location": "word/document.xml#p01673",
+      "text": "**运镜：**沿时间线缓慢移动"
+    },
+    {
+      "location": "word/document.xml#p01674",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01675",
+      "text": "画面："
+    },
+    {
+      "location": "word/document.xml#p01676",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01677",
+      "text": "上午接单"
+    },
+    {
+      "location": "word/document.xml#p01678",
+      "text": "苏雨晴拒绝取消"
+    },
+    {
+      "location": "word/document.xml#p01679",
+      "text": "13:28上车"
+    },
+    {
+      "location": "word/document.xml#p01680",
+      "text": "14:15进入岭上村附近山区"
+    },
+    {
+      "location": "word/document.xml#p01681",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01682",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01683",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01684",
+      "text": "### 镜头5｜23—28秒"
+    },
+    {
+      "location": "word/document.xml#p01685",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01686",
+      "text": "**景别：**陈国锋近景→黑色车辆行驶外景"
+    },
+    {
+      "location": "word/document.xml#p01687",
+      "text": "**机位：**白板侧后"
+    },
+    {
+      "location": "word/document.xml#p01688",
+      "text": "**构图：**陈国锋看向14:15节点，随即切案件还原"
+    },
+    {
+      "location": "word/document.xml#p01689",
+      "text": "**运镜：**利用白板黑线遮挡转场"
+    },
+    {
+      "location": "word/document.xml#p01690",
+      "text": "**光影效果：**室内冷白切至山路阴冷绿色"
+    },
+    {
+      "location": "word/document.xml#p01691",
+      "text": "**画面内容：**黑色轿车江ANB666进入偏僻山路。"
+    },
+    {
+      "location": "word/document.xml#p01692",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01693",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01694",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01695",
+      "text": "# 第十八段｜9000元"
+    },
+    {
+      "location": "word/document.xml#p01696",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01697",
+      "text": "**总时长：25秒**"
+    },
+    {
+      "location": "word/document.xml#p01698",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01699",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01700",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01701",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01702",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01703",
+      "text": "苏雨晴、周启明。"
+    },
+    {
+      "location": "word/document.xml#p01704",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01705",
+      "text": "两人外观与第一段完全一致，不得变脸、换衣、改变发型。"
+    },
+    {
+      "location": "word/document.xml#p01706",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01707",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01708",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01709",
+      "text": "青溪镇岭上村附近偏僻山路，下午14:15左右；江ANB666车内。"
+    },
+    {
+      "location": "word/document.xml#p01710",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01711",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01712",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01713",
+      "text": "尖刀、胶带、手机、支付页面、黑色轿车。"
+    },
+    {
+      "location": "word/document.xml#p01714",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01715",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01716",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01717",
+      "text": "无背景音乐、无旁白；汽车怠速、车门机械声、衣物摩擦、呼吸、手机操作声、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p01718",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01719",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01720",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01721",
+      "text": "16:9、24fps、4K电影级真人写实。"
+    },
+    {
+      "location": "word/document.xml#p01722",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01723",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm轻颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01724",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01725",
+      "text": "山区整体低饱和冷绿色、灰绿色，车内自然光被树木遮挡形成明暗移动。"
+    },
+    {
+      "location": "word/document.xml#p01726",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01727",
+      "text": "犯罪过程动作必须清楚易懂，但不展示开放伤口、不展示喷血、不做猎奇特写。"
+    },
+    {
+      "location": "word/document.xml#p01728",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01729",
+      "text": "无背景音乐、无旁白、无额外字幕。"
+    },
+    {
+      "location": "word/document.xml#p01730",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01731",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01732",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01733",
+      "text": "### 镜头1｜0—5秒"
+    },
+    {
+      "location": "word/document.xml#p01734",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01735",
+      "text": "**景别：**车内苏雨晴中近景"
+    },
+    {
+      "location": "word/document.xml#p01736",
+      "text": "**机位：**副驾驶后侧"
+    },
+    {
+      "location": "word/document.xml#p01737",
+      "text": "**构图：**苏雨晴坐在后排，窗外是明显偏僻山路"
+    },
+    {
+      "location": "word/document.xml#p01738",
+      "text": "**运镜：**轻微车体自然晃动"
+    },
+    {
+      "location": "word/document.xml#p01739",
+      "text": "**主体动作：**她不断看窗外，意识到路线异常"
+    },
+    {
+      "location": "word/document.xml#p01740",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01741",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01742",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01743",
+      "text": "苏雨晴：“麻烦停车。”"
+    },
+    {
+      "location": "word/document.xml#p01744",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01745",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01746",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01747",
+      "text": "### 镜头2｜5—10秒"
+    },
+    {
+      "location": "word/document.xml#p01748",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01749",
+      "text": "**景别：**车辆外部中远景→车内中景"
+    },
+    {
+      "location": "word/document.xml#p01750",
+      "text": "**机位：**山路侧面"
+    },
+    {
+      "location": "word/document.xml#p01751",
+      "text": "**构图：**黑色车辆靠边停下"
+    },
+    {
+      "location": "word/document.xml#p01752",
+      "text": "**运镜：**外景固定后快速切车内"
+    },
+    {
+      "location": "word/document.xml#p01753",
+      "text": "**主体动作：**周启明停车，突然从前排转身，拿出事先准备的尖刀"
+    },
+    {
+      "location": "word/document.xml#p01754",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01755",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01756",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01757",
+      "text": "周启明：“手机拿出来。”"
+    },
+    {
+      "location": "word/document.xml#p01758",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01759",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01760",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01761",
+      "text": "### 镜头3｜10—16秒"
+    },
+    {
+      "location": "word/document.xml#p01762",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01763",
+      "text": "**景别：**车内中景"
+    },
+    {
+      "location": "word/document.xml#p01764",
+      "text": "**机位：**右后车门侧面"
+    },
+    {
+      "location": "word/document.xml#p01765",
+      "text": "**构图：**两人完整上半身和手部动作都能看清"
+    },
+    {
+      "location": "word/document.xml#p01766",
+      "text": "**运镜：**轻微手持增强紧张感"
+    },
+    {
+      "location": "word/document.xml#p01767",
+      "text": "**主体动作：**苏雨晴本能后退并反抗，周启明强行控制其手臂，随后用胶带限制她的行动"
+    },
+    {
+      "location": "word/document.xml#p01768",
+      "text": "**声音：**急促呼吸、胶带拉扯声、座椅摩擦"
+    },
+    {
+      "location": "word/document.xml#p01769",
+      "text": "**光影效果：**树林阴影不断扫过车内"
+    },
+    {
+      "location": "word/document.xml#p01770",
+      "text": "**画面内容：**明确表现控制过程，不用剪影替代，不拍创口。"
+    },
+    {
+      "location": "word/document.xml#p01771",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01772",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01773",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01774",
+      "text": "### 镜头4｜16—25秒"
+    },
+    {
+      "location": "word/document.xml#p01775",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01776",
+      "text": "**景别：**手机特写→苏雨晴近景→周启明中近景"
+    },
+    {
+      "location": "word/document.xml#p01777",
+      "text": "**机位：**后排侧面"
+    },
+    {
+      "location": "word/document.xml#p01778",
+      "text": "**构图：**手机支付界面清楚"
+    },
+    {
+      "location": "word/document.xml#p01779",
+      "text": "**运镜：**慢推"
+    },
+    {
+      "location": "word/document.xml#p01780",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01781",
+      "text": "转账金额："
+    },
+    {
+      "location": "word/document.xml#p01782",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01783",
+      "text": "**9000元**"
+    },
+    {
+      "location": "word/document.xml#p01784",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01785",
+      "text": "页面显示："
+    },
+    {
+      "location": "word/document.xml#p01786",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01787",
+      "text": "**转账成功**"
+    },
+    {
+      "location": "word/document.xml#p01788",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01789",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01790",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01791",
+      "text": "苏雨晴：“钱你已经拿到了。放我走。”"
+    },
+    {
+      "location": "word/document.xml#p01792",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01793",
+      "text": "周启明没有回答。"
+    },
+    {
+      "location": "word/document.xml#p01794",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01795",
+      "text": "**主体动作：**他把手机放下，转身重新发动车辆。"
+    },
+    {
+      "location": "word/document.xml#p01796",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01797",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01798",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01799",
+      "text": "# 第十九段｜他没有放人"
+    },
+    {
+      "location": "word/document.xml#p01800",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01801",
+      "text": "**总时长：28秒**"
+    },
+    {
+      "location": "word/document.xml#p01802",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01803",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01804",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01805",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01806",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01807",
+      "text": "苏雨晴、周启明。"
+    },
+    {
+      "location": "word/document.xml#p01808",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01809",
+      "text": "人物外观、服饰、车内位置严格延续第十八段。"
+    },
+    {
+      "location": "word/document.xml#p01810",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01811",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01812",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01813",
+      "text": "江ANB666车内→青石坳村附近更偏僻山区道路。"
+    },
+    {
+      "location": "word/document.xml#p01814",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01815",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01816",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01817",
+      "text": "黑色轿车、胶带、尖刀。"
+    },
+    {
+      "location": "word/document.xml#p01818",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01819",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01820",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01821",
+      "text": "无背景音乐、无旁白；发动机、轮胎、风声、树林声、人物呼吸、同期对白。"
+    },
+    {
+      "location": "word/document.xml#p01822",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01823",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01824",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01825",
+      "text": "16:9、24fps、4K电影级真人写实，ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm自然颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01826",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01827",
+      "text": "整体低饱和冷绿色、冷青灰，下午接近傍晚，树林逐渐遮挡自然光。"
+    },
+    {
+      "location": "word/document.xml#p01828",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01829",
+      "text": "涉及性侵害的部分不直接展示、不情色化、不出现身体敏感部位。"
+    },
+    {
+      "location": "word/document.xml#p01830",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01831",
+      "text": "后续杀害过程必须让观众理解具体发生了什么，但保持非血腥：不展示喷血、不展示开放伤口、不做伤口特写。"
+    },
+    {
+      "location": "word/document.xml#p01832",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01833",
+      "text": "无背景音乐、无旁白、无字幕。"
+    },
+    {
+      "location": "word/document.xml#p01834",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01835",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01836",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01837",
+      "text": "### 镜头1｜0—6秒"
+    },
+    {
+      "location": "word/document.xml#p01838",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01839",
+      "text": "**景别：**车辆外部跟车中远景→车内后排中景"
+    },
+    {
+      "location": "word/document.xml#p01840",
+      "text": "**机位：**山路侧后方"
+    },
+    {
+      "location": "word/document.xml#p01841",
+      "text": "**构图：**江ANB666继续驶向更深山区"
+    },
+    {
+      "location": "word/document.xml#p01842",
+      "text": "**运镜：**跟车后切车内"
+    },
+    {
+      "location": "word/document.xml#p01843",
+      "text": "**主体动作：**苏雨晴仍受控制，望向窗外"
+    },
+    {
+      "location": "word/document.xml#p01844",
+      "text": "**声音：**发动机、轮胎压路"
+    },
+    {
+      "location": "word/document.xml#p01845",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01846",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01847",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01848",
+      "text": "苏雨晴：“钱你都拿走了。你还要去哪？”"
+    },
+    {
+      "location": "word/document.xml#p01849",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01850",
+      "text": "周启明不回答。"
+    },
+    {
+      "location": "word/document.xml#p01851",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01852",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01853",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01854",
+      "text": "### 镜头2｜6—13秒"
+    },
+    {
+      "location": "word/document.xml#p01855",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01856",
+      "text": "**景别：**车辆外部固定远景"
+    },
+    {
+      "location": "word/document.xml#p01857",
+      "text": "**机位：**树林另一侧远距离"
+    },
+    {
+      "location": "word/document.xml#p01858",
+      "text": "**构图：**黑色轿车停在空旷偏僻山路边"
+    },
+    {
+      "location": "word/document.xml#p01859",
+      "text": "**运镜：**固定，不进入车内"
+    },
+    {
+      "location": "word/document.xml#p01860",
+      "text": "**主体动作：**车辆保持停靠"
+    },
+    {
+      "location": "word/document.xml#p01861",
+      "text": "**环境细节：**树林、护栏、风吹树叶"
+    },
+    {
+      "location": "word/document.xml#p01862",
+      "text": "**声音：**仅环境风声与远处鸟叫"
+    },
+    {
+      "location": "word/document.xml#p01863",
+      "text": "**画面内容：**这段时间代表周启明实施性侵害，不展示过程，不出现情色化内容。"
+    },
+    {
+      "location": "word/document.xml#p01864",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01865",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01866",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01867",
+      "text": "### 镜头3｜13—20秒"
+    },
+    {
+      "location": "word/document.xml#p01868",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01869",
+      "text": "**景别：**车内中近景"
+    },
+    {
+      "location": "word/document.xml#p01870",
+      "text": "**机位：**后排侧前方"
+    },
+    {
+      "location": "word/document.xml#p01871",
+      "text": "**构图：**苏雨晴靠在后排一侧，明显虚弱；周启明进入另一侧"
+    },
+    {
+      "location": "word/document.xml#p01872",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p01873",
+      "text": "**主体动作：**苏雨晴抬头看他，声音很轻"
+    },
+    {
+      "location": "word/document.xml#p01874",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01875",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01876",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01877",
+      "text": "苏雨晴：“我不会说出去。让我走。”"
+    },
+    {
+      "location": "word/document.xml#p01878",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01879",
+      "text": "周启明没有回答。"
+    },
+    {
+      "location": "word/document.xml#p01880",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01881",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01882",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01883",
+      "text": "### 镜头4｜20—28秒"
+    },
+    {
+      "location": "word/document.xml#p01884",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01885",
+      "text": "**景别：**中景，不用极近景"
+    },
+    {
+      "location": "word/document.xml#p01886",
+      "text": "**机位：**后排侧面，保持两人上半身完整可见"
+    },
+    {
+      "location": "word/document.xml#p01887",
+      "text": "**构图：**周启明和苏雨晴均处画面内"
+    },
+    {
+      "location": "word/document.xml#p01888",
+      "text": "**运镜：**轻微手持，最后缓慢停住"
+    },
+    {
+      "location": "word/document.xml#p01889",
+      "text": "**主体动作：**周启明突然上前控制苏雨晴颈部，苏雨晴挣扎；随后周启明另一只手拿起尖刀，对其颈部位置实施攻击动作。镜头保持肩颈以上和上半身范围，动作清楚，但刀锋与身体接触处被人物肩部自然遮住，不展示创口、喷血或血液。苏雨晴挣扎逐渐停止。"
+    },
+    {
+      "location": "word/document.xml#p01890",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01891",
+      "text": "随后切外景：周启明打开后车门，将已经失去反应的苏雨晴从车内拖出，沿护栏方向移动。只拍中远景，明确看到他把人移向陡坡；到达护栏附近后将身体推向坡下，镜头停在周启明身上，不跟随身体下坠。"
+    },
+    {
+      "location": "word/document.xml#p01892",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01893",
+      "text": "**声音：**急促呼吸、衣物摩擦、车门声、风声，最后只剩树林风声。"
+    },
+    {
+      "location": "word/document.xml#p01894",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01895",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01896",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01897",
+      "text": "# 第二十段｜判决与结尾"
+    },
+    {
+      "location": "word/document.xml#p01898",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01899",
+      "text": "**总时长：30秒**"
+    },
+    {
+      "location": "word/document.xml#p01900",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01901",
+      "text": "## 1. 基础设定"
+    },
+    {
+      "location": "word/document.xml#p01902",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01903",
+      "text": "**人物：**"
+    },
+    {
+      "location": "word/document.xml#p01904",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01905",
+      "text": "周启明、法官、少量法庭工作人员；随后回到苏雨晴、林晓雯。"
+    },
+    {
+      "location": "word/document.xml#p01906",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01907",
+      "text": "**场景：**"
+    },
+    {
+      "location": "word/document.xml#p01908",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01909",
+      "text": "临江省刑事法庭→第一段清河镇上车点。"
+    },
+    {
+      "location": "word/document.xml#p01910",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01911",
+      "text": "**道具：**"
+    },
+    {
+      "location": "word/document.xml#p01912",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01913",
+      "text": "判决文件、法官桌、案件卷宗、江ANB666黑色轿车、手机、行李箱。"
+    },
+    {
+      "location": "word/document.xml#p01914",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01915",
+      "text": "**声音：**"
+    },
+    {
+      "location": "word/document.xml#p01916",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01917",
+      "text": "无背景音乐，无旁白；法庭环境低噪、纸张声、法官同期宣判；回到第一段后恢复街道车辆声与手机通话声。"
+    },
+    {
+      "location": "word/document.xml#p01918",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01919",
+      "text": "## 2. 氛围与画质"
+    },
+    {
+      "location": "word/document.xml#p01920",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01921",
+      "text": "16:9、24fps、4K真人电影质感。"
+    },
+    {
+      "location": "word/document.xml#p01922",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01923",
+      "text": "ARRI ALEXA 35、Cooke S4/i、Black Pro-Mist 1/8、35mm胶片轻微颗粒。"
+    },
+    {
+      "location": "word/document.xml#p01924",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01925",
+      "text": "法庭使用中性冷灰色调、克制均匀顶灯；回到第一段时恢复下午自然灰白色调。"
+    },
+    {
+      "location": "word/document.xml#p01926",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01927",
+      "text": "真实中国刑事审判空间，不使用美式陪审团结构，不出现具体真实机构名称。"
+    },
+    {
+      "location": "word/document.xml#p01928",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01929",
+      "text": "无背景音乐、无旁白。"
+    },
+    {
+      "location": "word/document.xml#p01930",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01931",
+      "text": "仅允许剧本规定的结案日期和司法结果作为极简剧情卡片出现，不增加其他字幕。"
+    },
+    {
+      "location": "word/document.xml#p01932",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01933",
+      "text": "## 3. 分镜内容"
+    },
+    {
+      "location": "word/document.xml#p01934",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01935",
+      "text": "### 镜头1｜0—6秒"
+    },
+    {
+      "location": "word/document.xml#p01936",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01937",
+      "text": "**景别：**法庭大全景→法官中景"
+    },
+    {
+      "location": "word/document.xml#p01938",
+      "text": "**机位：**被告席后侧"
+    },
+    {
+      "location": "word/document.xml#p01939",
+      "text": "**构图：**法官位于画面中心，周启明在前景一侧"
+    },
+    {
+      "location": "word/document.xml#p01940",
+      "text": "**运镜：**缓慢前推"
+    },
+    {
+      "location": "word/document.xml#p01941",
+      "text": "**声音：**室内低噪、纸张翻动"
+    },
+    {
+      "location": "word/document.xml#p01942",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01943",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01944",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01945",
+      "text": "法官：“被告人周启明犯抢劫罪。犯强奸罪。犯故意杀人罪。”"
+    },
+    {
+      "location": "word/document.xml#p01946",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01947",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01948",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01949",
+      "text": "### 镜头2｜6—11秒"
+    },
+    {
+      "location": "word/document.xml#p01950",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01951",
+      "text": "**景别：**法官近景→周启明中近景"
+    },
+    {
+      "location": "word/document.xml#p01952",
+      "text": "**机位：**正面标准轴线"
+    },
+    {
+      "location": "word/document.xml#p01953",
+      "text": "**构图：**法官宣判后切周启明"
+    },
+    {
+      "location": "word/document.xml#p01954",
+      "text": "**运镜：**固定"
+    },
+    {
+      "location": "word/document.xml#p01955",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01956",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01957",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01958",
+      "text": "法官：“决定执行死刑。”"
+    },
+    {
+      "location": "word/document.xml#p01959",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01960",
+      "text": "周启明没有夸张反应，只是低头。"
+    },
+    {
+      "location": "word/document.xml#p01961",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01962",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01963",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01964",
+      "text": "### 镜头3｜11—16秒"
+    },
+    {
+      "location": "word/document.xml#p01965",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01966",
+      "text": "**景别：**判决文件近景"
+    },
+    {
+      "location": "word/document.xml#p01967",
+      "text": "**机位：**桌面低俯角"
+    },
+    {
+      "location": "word/document.xml#p01968",
+      "text": "**构图：**文件合拢占画面主体"
+    },
+    {
+      "location": "word/document.xml#p01969",
+      "text": "**运镜：**缓慢下压"
+    },
+    {
+      "location": "word/document.xml#p01970",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01971",
+      "text": "画面渐黑。"
+    },
+    {
+      "location": "word/document.xml#p01972",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01973",
+      "text": "仅出现剧本规定的极简结案文字："
+    },
+    {
+      "location": "word/document.xml#p01974",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01975",
+      "text": "**临江省高级人民法院二审维持原判**"
+    },
+    {
+      "location": "word/document.xml#p01976",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01977",
+      "text": "**最高人民法院依法核准死刑**"
+    },
+    {
+      "location": "word/document.xml#p01978",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01979",
+      "text": "随后："
+    },
+    {
+      "location": "word/document.xml#p01980",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01981",
+      "text": "**2019年8月30日**"
+    },
+    {
+      "location": "word/document.xml#p01982",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01983",
+      "text": "**周启明被依法执行死刑**"
+    },
+    {
+      "location": "word/document.xml#p01984",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01985",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p01986",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01987",
+      "text": "### 镜头4｜16—23秒"
+    },
+    {
+      "location": "word/document.xml#p01988",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01989",
+      "text": "**时间：**重新回到2018年8月24日13:28"
+    },
+    {
+      "location": "word/document.xml#p01990",
+      "text": "**景别：**中景"
+    },
+    {
+      "location": "word/document.xml#p01991",
+      "text": "**机位：**清河镇上车点右后侧"
+    },
+    {
+      "location": "word/document.xml#p01992",
+      "text": "**构图：**苏雨晴拉开江ANB666右后车门"
+    },
+    {
+      "location": "word/document.xml#p01993",
+      "text": "**运镜：**缓慢推近"
+    },
+    {
+      "location": "word/document.xml#p01994",
+      "text": "**主体动作：**苏雨晴坐进车里，拿手机"
+    },
+    {
+      "location": "word/document.xml#p01995",
+      "text": "**环境细节：**与第一段完全一致的街道、车辆位置、服装、天气和光线"
+    },
+    {
+      "location": "word/document.xml#p01996",
+      "text": "**声音：**车门、街道环境、电话接通"
+    },
+    {
+      "location": "word/document.xml#p01997",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p01998",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p01999",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02000",
+      "text": "林晓雯：“上车了？”"
+    },
+    {
+      "location": "word/document.xml#p02001",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02002",
+      "text": "苏雨晴：“刚上。”"
+    },
+    {
+      "location": "word/document.xml#p02003",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02004",
+      "text": "---"
+    },
+    {
+      "location": "word/document.xml#p02005",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02006",
+      "text": "### 镜头5｜23—30秒"
+    },
+    {
+      "location": "word/document.xml#p02007",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02008",
+      "text": "**景别：**车外中远景逐渐变大全景"
+    },
+    {
+      "location": "word/document.xml#p02009",
+      "text": "**机位：**道路后方固定"
+    },
+    {
+      "location": "word/document.xml#p02010",
+      "text": "**构图：**黑色轿车从前景驶向道路尽头"
+    },
+    {
+      "location": "word/document.xml#p02011",
+      "text": "**运镜：**不跟车，固定让车辆越来越小"
+    },
+    {
+      "location": "word/document.xml#p02012",
+      "text": "**主体动作：**车辆缓慢驶远"
+    },
+    {
+      "location": "word/document.xml#p02013",
+      "text": "**声音：**手机通话继续短暂传出，随后车辆声渐远"
+    },
+    {
+      "location": "word/document.xml#p02014",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02015",
+      "text": "**对白：**"
+    },
+    {
+      "location": "word/document.xml#p02016",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02017",
+      "text": "林晓雯：“三点前后应该能到。快到了给我电话。”"
+    },
+    {
+      "location": "word/document.xml#p02018",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02019",
+      "text": "苏雨晴：“好。”"
+    },
+    {
+      "location": "word/document.xml#p02020",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02021",
+      "text": "车辆越来越远。"
+    },
+    {
+      "location": "word/document.xml#p02022",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02023",
+      "text": "画面自然渐暗。"
+    },
+    {
+      "location": "word/document.xml#p02024",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02025",
+      "text": "最终黑屏。"
+    },
+    {
+      "location": "word/document.xml#p02026",
+      "text": ""
+    },
+    {
+      "location": "word/document.xml#p02027",
+      "text": "**《最后一单》完。**"
+    },
+    {
+      "location": "word/document.xml#p02028",
+      "text": ""
+    }
+  ]
+}

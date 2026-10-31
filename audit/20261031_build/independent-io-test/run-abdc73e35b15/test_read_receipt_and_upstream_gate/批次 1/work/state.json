@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-31T05:04:47.403766+00:00",
+  "revision": 3,
+  "input": {
+    "source": "E:\\shju\\audit\\20261031_build\\independent-io-test\\run-abdc73e35b15\\test_read_receipt_and_upstream_gate\\原稿 (中文).txt",
+    "copy": "input\\原稿 (中文).txt",
+    "sha256": "a35eb63ec43591037fa93a44d4db34df1e2888b0cebee8b1f1eb2e41c249c774"
+  },
+  "resources": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ],
+  "stage": 1,
+  "reads": {
+    "1": [
+      {
+        "source_sha256": "a35eb63ec43591037fa93a44d4db34df1e2888b0cebee8b1f1eb2e41c249c774",
+        "start": 1,
+        "end": 2,
+        "total": 3,
+        "chunk_sha256": "ab644f1995453b53c7c530d6dd3eeb70c3f97222b17dfcf76c2b3fed7392c925",
+        "note": "第一组交流与动作已读",
+        "acknowledged_at": "2026-10-31T05:04:49.166521+00:00"
+      },
+      {
+        "source_sha256": "a35eb63ec43591037fa93a44d4db34df1e2888b0cebee8b1f1eb2e41c249c774",
+        "start": 3,
+        "end": 3,
+        "total": 3,
+        "chunk_sha256": "60541a3bcecae53a2bf3ebdc70cb1f9454683eaee23248d54b7e6fc7fa869aca",
+        "note": "已有英文答句已读",
+        "acknowledged_at": "2026-10-31T05:04:50.573365+00:00"
+      }
+    ]
+  },
+  "progress": {},
+  "stages": {},
+  "issues": [],
+  "updated_at": "2026-10-31T05:04:50.573365+00:00",
+  "checkpoint_changes": []
+}

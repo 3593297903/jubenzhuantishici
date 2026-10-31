@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "skill": "short-drama-script-to-video",
+  "version": "2026.10.31-portable.1",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 304,
+      "sha256": "5a6882e5b1839e46f4dd05f268fddc8b780f70779ede5d478eefefbca9a431a0"
+    },
+    {
+      "path": "assets/参考剧本1.docx",
+      "bytes": 154922,
+      "sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8"
+    },
+    {
+      "path": "assets/参考剧本2.docx",
+      "bytes": 51598,
+      "sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503"
+    },
+    {
+      "path": "assets/参考剧本3.docx",
+      "bytes": 165897,
+      "sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8"
+    },
+    {
+      "path": "assets/参考提示词1.docx",
+      "bytes": 310754,
+      "sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a"
+    },
+    {
+      "path": "references/material-index.md",
+      "bytes": 2403,
+      "sha256": "b08caeb6ae0ae4de9f203c2e6f822163d483f421dbc6081541260c31e933199a"
+    },
+    {
+      "path": "references/resources.json",
+      "bytes": 2613,
+      "sha256": "1d1cd4c5dd464a432954c4825078796555b92cdb66d894c62a89629f31a4ab75"
+    },
+    {
+      "path": "references/workflow-contract.md",
+      "bytes": 8848,
+      "sha256": "0700a3810a3665d579d3e0aa743a4bdcbb3ed6784e2755b8d24e7216f03278c8"
+    },
+    {
+      "path": "references/中文转英文提示词.txt",
+      "bytes": 5912,
+      "sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603"
+    },
+    {
+      "path": "references/改剧本提示词.txt",
+      "bytes": 18543,
+      "sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "path": "references/改提示词提示词.txt",
+      "bytes": 14611,
+      "sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    },
+    {
+      "path": "scripts/workflow_io.py",
+      "bytes": 28441,
+      "sha256": "ff754c442e1dbeb790f622631e26fd038825f8b99d8b2cccc627590d8310d494"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 6649,
+      "sha256": "02226b044b6d5476953cce5f26e00c4b044bf24100f0e35c48b3caffa1a5c9d6"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "completed_ranges": [
+    "E01/S01—S07 全部转换正文"
+  ],
+  "reviewed_ranges": [
+    "第二阶段全文1—271记录",
+    "第三阶段全文1—456行与21镜头阶段"
+  ],
+  "next_start": "无；本小样第三阶段全稿已完成。",
+  "content_files": [
+    "work/stage3-body.txt",
+    "work/timeline-stage3.json",
+    "work/stage3-trace.json"
+  ],
+  "issues": []
+}

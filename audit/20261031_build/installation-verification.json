@@ -1,0 +1,10 @@
+{
+  "global": "C:\\Users\\Administrator\\.codex\\skills\\short-drama-script-to-video",
+  "file_count": 13,
+  "all_package_hashes_equal": true,
+  "global_resource_read_test": "passed from audit cwd using installed script",
+  "global_quick_validate": "Skill is valid!",
+  "source_and_old_skills_unchanged_after_install": true,
+  "app_catalog_discovery": "Not dynamically observable in current chat; no app database/config modified",
+  "app_ui_invocation_verified": false
+}

@@ -1,0 +1,1841 @@
+{
+  "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+  "replacements": [
+    {
+      "id": "V00006",
+      "location": "word/document.xml#p00006",
+      "start": 9,
+      "end": 22,
+      "before": "就是她，入学魔力测试是零。",
+      "after": "That's her. She got a zero on the entrance magic test."
+    },
+    {
+      "id": "V00007",
+      "location": "word/document.xml#p00007",
+      "start": 5,
+      "end": 18,
+      "before": "听说她能让别人的魔法失效。",
+      "after": "I heard she can make other people's magic stop working."
+    },
+    {
+      "id": "V00008",
+      "location": "word/document.xml#p00008",
+      "start": 5,
+      "end": 17,
+      "before": "连魔法都不会，这算什么？",
+      "after": "She can't even use magic. What good is that?"
+    },
+    {
+      "id": "V00014",
+      "location": "word/document.xml#p00014",
+      "start": 4,
+      "end": 42,
+      "before": "莉娅，文化课和魔法理论成绩都是满分，总分已经达到录取条件。下面进行魔力测试。",
+      "after": "Lia, you scored full marks in your academic subjects and magic theory. Your total meets our admission requirements. Now we'll test your magic."
+    },
+    {
+      "id": "V00018",
+      "location": "word/document.xml#p00018",
+      "start": 4,
+      "end": 27,
+      "before": "向检测口释放一点你自己的魔法。任何一种都可以。",
+      "after": "Release a little of your own magic into the testing port. Any kind will do."
+    },
+    {
+      "id": "V00024",
+      "location": "word/document.xml#p00024",
+      "start": 4,
+      "end": 12,
+      "before": "我能再试一次吗？",
+      "after": "Can I try again?"
+    },
+    {
+      "id": "V00025",
+      "location": "word/document.xml#p00025",
+      "start": 4,
+      "end": 11,
+      "before": "可以，慢慢来。",
+      "after": "Of course. Take your time."
+    },
+    {
+      "id": "V00031",
+      "location": "word/document.xml#p00031",
+      "start": 4,
+      "end": 14,
+      "before": "没有检测到外放魔力。",
+      "after": "No magical energy output detected."
+    },
+    {
+      "id": "V00033",
+      "location": "word/document.xml#p00033",
+      "start": 4,
+      "end": 10,
+      "before": "真的是零……",
+      "after": "It really is zero..."
+    },
+    {
+      "id": "V00041",
+      "location": "word/document.xml#p00041",
+      "start": 6,
+      "end": 64,
+      "before": "虽然你的总分以达到录取条件，但是你的魔法测试分数为0，学院允许你先试读。正式入学前，但后续需要落实符合资格的担保人。",
+      "after": "Although your total score meets the admission requirements, you scored zero on the magic test. The academy will let you attend on a trial basis. But before you can formally enroll, you'll need a qualified guarantor."
+    },
+    {
+      "id": "V00043",
+      "location": "word/document.xml#p00043",
+      "start": 8,
+      "end": 11,
+      "before": "好的。",
+      "after": "Okay."
+    },
+    {
+      "id": "V00044",
+      "location": "word/document.xml#p00044",
+      "start": 6,
+      "end": 46,
+      "before": "可以向愿意担保的家族或教师申请。符合资格、愿意承担照护和训练责任的个人，也可以。",
+      "after": "You can apply to a family or teacher willing to act as your guarantor. A qualified individual willing to take responsibility for your care and training can also do it."
+    },
+    {
+      "id": "V00049",
+      "location": "word/document.xml#p00049",
+      "start": 7,
+      "end": 14,
+      "before": "魔力测试是零？",
+      "after": "Zero on the magic test?"
+    },
+    {
+      "id": "V00050",
+      "location": "word/document.xml#p00050",
+      "start": 4,
+      "end": 19,
+      "before": "我的文化课和理论成绩都合格了。",
+      "after": "I passed my academic subjects and theory."
+    },
+    {
+      "id": "V00052",
+      "location": "word/document.xml#p00052",
+      "start": 7,
+      "end": 21,
+      "before": "我们也要考虑学生的施法能力。",
+      "after": "We also have to consider a student's ability to cast spells."
+    },
+    {
+      "id": "V00057",
+      "location": "word/document.xml#p00057",
+      "start": 7,
+      "end": 24,
+      "before": "你就是会让别人魔法失效的那个孩子？",
+      "after": "You're the child who can make other people's magic stop working?"
+    },
+    {
+      "id": "V00059",
+      "location": "word/document.xml#p00059",
+      "start": 4,
+      "end": 19,
+      "before": "有时候会……但我没有想伤害谁。",
+      "after": "Sometimes... But I never meant to hurt anyone."
+    },
+    {
+      "id": "V00060",
+      "location": "word/document.xml#p00060",
+      "start": 7,
+      "end": 32,
+      "before": "我们家族也有孩子在这里。这样的风险，我们承担不起。",
+      "after": "Our family has children here too. We can't take that risk."
+    },
+    {
+      "id": "V00065",
+      "location": "word/document.xml#p00065",
+      "start": 7,
+      "end": 30,
+      "before": "你的情况，我们已经听说了。抱歉，请另找别人吧。",
+      "after": "We've already heard about your situation. I'm sorry. Please find someone else."
+    },
+    {
+      "id": "V00071",
+      "location": "word/document.xml#p00071",
+      "start": 6,
+      "end": 22,
+      "before": "距离截止还有一个月。先把表收好。",
+      "after": "There's still a month until the deadline. Put the form away for now."
+    },
+    {
+      "id": "V00084",
+      "location": "word/document.xml#p00084",
+      "start": 6,
+      "end": 34,
+      "before": "她的担保申请都被退回了。有几个家族还要求学院先停她的课。",
+      "after": "All her guarantor applications have been returned. A few families have even asked the academy to suspend her classes."
+    },
+    {
+      "id": "V00086",
+      "location": "word/document.xml#p00086",
+      "start": 4,
+      "end": 13,
+      "before": "她违反过哪条校规？",
+      "after": "Which school rule has she broken?"
+    },
+    {
+      "id": "V00087",
+      "location": "word/document.xml#p00087",
+      "start": 6,
+      "end": 37,
+      "before": "没有。他们担心她影响其他学生导致其他学生从此再也无法使用魔法。",
+      "after": "None. They're worried she'll affect the other students and leave them unable to use magic ever again."
+    },
+    {
+      "id": "V00089",
+      "location": "word/document.xml#p00089",
+      "start": 4,
+      "end": 24,
+      "before": "她的试读期还没结束。该上的课，先照常上。",
+      "after": "Her trial period isn't over. Let her attend her classes as usual for now."
+    },
+    {
+      "id": "V00091",
+      "location": "word/document.xml#p00091",
+      "start": 6,
+      "end": 16,
+      "before": "那些家族再问起来呢？",
+      "after": "What if those families ask again?"
+    },
+    {
+      "id": "V00092",
+      "location": "word/document.xml#p00092",
+      "start": 4,
+      "end": 16,
+      "before": "就说这是校规，没法更改。",
+      "after": "Tell them these are the school rules. They can't be changed."
+    },
+    {
+      "id": "V00094",
+      "location": "word/document.xml#p00094",
+      "start": 4,
+      "end": 38,
+      "before": "还有，如果有人私下拿魔法攻击或试探她，立即制止。有异常，及时告诉我。",
+      "after": "Also, if anyone privately attacks her with magic or uses it to test her, stop them immediately. If anything unusual happens, tell me right away."
+    },
+    {
+      "id": "V00095",
+      "location": "word/document.xml#p00095",
+      "start": 6,
+      "end": 13,
+      "before": "好的我会照办。",
+      "after": "All right. I'll see to it."
+    },
+    {
+      "id": "V00107",
+      "location": "word/document.xml#p00107",
+      "start": 5,
+      "end": 13,
+      "before": "她还真来上课了。",
+      "after": "She actually showed up for class."
+    },
+    {
+      "id": "V00108",
+      "location": "word/document.xml#p00108",
+      "start": 5,
+      "end": 18,
+      "before": "不是说连担保人都找不到吗？",
+      "after": "Didn't they say she couldn't even find a guarantor?"
+    },
+    {
+      "id": "V00109",
+      "location": "word/document.xml#p00109",
+      "start": 5,
+      "end": 18,
+      "before": "还在试读呢，看她能待多久。",
+      "after": "She's only here on a trial basis. Let's see how long she lasts."
+    },
+    {
+      "id": "V00125",
+      "location": "word/document.xml#p00125",
+      "start": 4,
+      "end": 7,
+      "before": "安静。",
+      "after": "Quiet."
+    },
+    {
+      "id": "V00132",
+      "location": "word/document.xml#p00132",
+      "start": 4,
+      "end": 22,
+      "before": "接下来，我们将进行双人魔法协作考核。",
+      "after": "Next, we'll be doing a partner magic assessment."
+    },
+    {
+      "id": "V00134",
+      "location": "word/document.xml#p00134",
+      "start": 4,
+      "end": 28,
+      "before": "考核主要包括魔法释放和控制，以及两人之间的配合。",
+      "after": "The assessment will mainly cover releasing and controlling magic, and how well you work together."
+    },
+    {
+      "id": "V00136",
+      "location": "word/document.xml#p00136",
+      "start": 4,
+      "end": 21,
+      "before": "现在，你们可以开始选择自己的搭档。",
+      "after": "You may start choosing your partners now."
+    },
+    {
+      "id": "V00140",
+      "location": "word/document.xml#p00140",
+      "start": 5,
+      "end": 13,
+      "before": "我们两个一组吧！",
+      "after": "Let's be partners!"
+    },
+    {
+      "id": "V00141",
+      "location": "word/document.xml#p00141",
+      "start": 5,
+      "end": 8,
+      "before": "好啊！",
+      "after": "Sure!"
+    },
+    {
+      "id": "V00147",
+      "location": "word/document.xml#p00147",
+      "start": 4,
+      "end": 20,
+      "before": "那个……请问，你愿意和我一组吗？",
+      "after": "Um... Would you be my partner?"
+    },
+    {
+      "id": "V00149",
+      "location": "word/document.xml#p00149",
+      "start": 5,
+      "end": 16,
+      "before": "抱歉，我已经有搭档了。",
+      "after": "Sorry, I already have a partner."
+    },
+    {
+      "id": "V00151",
+      "location": "word/document.xml#p00151",
+      "start": 4,
+      "end": 8,
+      "before": "好的……",
+      "after": "Okay..."
+    },
+    {
+      "id": "V00154",
+      "location": "word/document.xml#p00154",
+      "start": 5,
+      "end": 16,
+      "before": "你不会是想跟我组队吧？",
+      "after": "You're not thinking of teaming up with me, are you?"
+    },
+    {
+      "id": "V00156",
+      "location": "word/document.xml#p00156",
+      "start": 5,
+      "end": 34,
+      "before": "你连最简单的魔法都放不出来，到时候难道要我一个人完成考核？",
+      "after": "You can't even cast the simplest spell. Am I supposed to do the whole assessment by myself?"
+    },
+    {
+      "id": "V00158",
+      "location": "word/document.xml#p00158",
+      "start": 4,
+      "end": 22,
+      "before": "就是，谁愿意跟一个零分的学生组队啊？",
+      "after": "Exactly. Who'd want to team up with a student who scored zero?"
+    },
+    {
+      "id": "V00165",
+      "location": "word/document.xml#p00165",
+      "start": 4,
+      "end": 14,
+      "before": "还有谁没有找到搭档？",
+      "after": "Who still needs a partner?"
+    },
+    {
+      "id": "V00172",
+      "location": "word/document.xml#p00172",
+      "start": 4,
+      "end": 24,
+      "before": "今天先进行基础练习，正式分组稍后再确定。",
+      "after": "We'll do some basic practice today. We'll finalize the pairs later."
+    },
+    {
+      "id": "V00174",
+      "location": "word/document.xml#p00174",
+      "start": 4,
+      "end": 15,
+      "before": "所有人准备前往练习场。",
+      "after": "Everyone, get ready to go to the practice field."
+    },
+    {
+      "id": "V00185",
+      "location": "word/document.xml#p00185",
+      "start": 4,
+      "end": 22,
+      "before": "今天先进行基础魔法的释放和控制练习。",
+      "after": "Today we'll practice releasing and controlling basic magic."
+    },
+    {
+      "id": "V00187",
+      "location": "word/document.xml#p00187",
+      "start": 4,
+      "end": 21,
+      "before": "注意施法方向，不要让魔法偏离目标。",
+      "after": "Watch where you're casting. Don't let your magic stray off target."
+    },
+    {
+      "id": "V00194",
+      "location": "word/document.xml#p00194",
+      "start": 4,
+      "end": 19,
+      "before": "维克托，让我们看看你的火球术！",
+      "after": "Viktor, show us your Fireball spell!"
+    },
+    {
+      "id": "V00196",
+      "location": "word/document.xml#p00196",
+      "start": 5,
+      "end": 12,
+      "before": "这有什么难的。",
+      "after": "That's easy."
+    },
+    {
+      "id": "V00201",
+      "location": "word/document.xml#p00201",
+      "start": 5,
+      "end": 9,
+      "before": "什么？！",
+      "after": "What?!"
+    },
+    {
+      "id": "V00205",
+      "location": "word/document.xml#p00205",
+      "start": 5,
+      "end": 7,
+      "before": "啊！",
+      "after": "Ah!"
+    },
+    {
+      "id": "V00210",
+      "location": "word/document.xml#p00210",
+      "start": 4,
+      "end": 7,
+      "before": "小心！",
+      "after": "Watch out!"
+    },
+    {
+      "id": "V00223",
+      "location": "word/document.xml#p00223",
+      "start": 4,
+      "end": 15,
+      "before": "克莱尔，你有没有受伤？",
+      "after": "Claire, are you hurt?"
+    },
+    {
+      "id": "V00225",
+      "location": "word/document.xml#p00225",
+      "start": 5,
+      "end": 11,
+      "before": "没有，老师。",
+      "after": "No, Ms. Grey."
+    },
+    {
+      "id": "V00227",
+      "location": "word/document.xml#p00227",
+      "start": 4,
+      "end": 15,
+      "before": "莉娅，刚才是你做的吗？",
+      "after": "Lia, was that you just now?"
+    },
+    {
+      "id": "V00229",
+      "location": "word/document.xml#p00229",
+      "start": 4,
+      "end": 21,
+      "before": "我……我只是想让那个火球停下来……",
+      "after": "I... I just wanted that fireball to stop..."
+    },
+    {
+      "id": "V00239",
+      "location": "word/document.xml#p00239",
+      "start": 5,
+      "end": 25,
+      "before": "刚才我的火球突然就没了，肯定是她搞的鬼！",
+      "after": "My fireball just vanished! She must've messed with it!"
+    },
+    {
+      "id": "V00240",
+      "location": "word/document.xml#p00240",
+      "start": 4,
+      "end": 24,
+      "before": "我就说她很奇怪，竟然能让别人的魔法消失。",
+      "after": "I told you there was something weird about her. She can actually make other people's magic disappear."
+    },
+    {
+      "id": "V00241",
+      "location": "word/document.xml#p00241",
+      "start": 5,
+      "end": 25,
+      "before": "谁知道她还会不会让我们的魔力也一起消失！",
+      "after": "Who knows if she'll make our magical power disappear too!"
+    },
+    {
+      "id": "V00248",
+      "location": "word/document.xml#p00248",
+      "start": 5,
+      "end": 8,
+      "before": "莉娅！",
+      "after": "Lia!"
+    },
+    {
+      "id": "V00251",
+      "location": "word/document.xml#p00251",
+      "start": 4,
+      "end": 18,
+      "before": "克莱尔……你找我有什么事吗？",
+      "after": "Claire... Did you need something?"
+    },
+    {
+      "id": "V00253",
+      "location": "word/document.xml#p00253",
+      "start": 5,
+      "end": 15,
+      "before": "刚才，谢谢你救了我。",
+      "after": "Thank you for saving me back there."
+    },
+    {
+      "id": "V00257",
+      "location": "word/document.xml#p00257",
+      "start": 5,
+      "end": 22,
+      "before": "其实，刚才我看见了一些奇怪的东西。",
+      "after": "Actually, I saw something strange back there."
+    },
+    {
+      "id": "V00259",
+      "location": "word/document.xml#p00259",
+      "start": 4,
+      "end": 10,
+      "before": "奇怪的东西？",
+      "after": "Something strange?"
+    },
+    {
+      "id": "V00260",
+      "location": "word/document.xml#p00260",
+      "start": 5,
+      "end": 37,
+      "before": "我们家族有一种遗传的能力，叫作观察之眼，可以看见魔法的魔力波动。",
+      "after": "My family has an inherited ability called the Eye of Observation. It lets us see fluctuations in magical energy."
+    },
+    {
+      "id": "V00262",
+      "location": "word/document.xml#p00262",
+      "start": 5,
+      "end": 31,
+      "before": "那个火球靠近我的时候，我看见它的魔力突然向里面收缩。",
+      "after": "When that fireball came toward me, I saw its magical energy suddenly shrink inward."
+    },
+    {
+      "id": "V00264",
+      "location": "word/document.xml#p00264",
+      "start": 4,
+      "end": 7,
+      "before": "收缩？",
+      "after": "Shrink?"
+    },
+    {
+      "id": "V00266",
+      "location": "word/document.xml#p00266",
+      "start": 5,
+      "end": 33,
+      "before": "嗯。我觉得那个火球并没有真正消失，而是被你变得很小很小。",
+      "after": "Yes. I don't think that fireball really disappeared. I think you made it really, really small."
+    },
+    {
+      "id": "V00270",
+      "location": "word/document.xml#p00270",
+      "start": 4,
+      "end": 26,
+      "before": "可是……我一直以为，我只会让别人的魔法消失。",
+      "after": "But... I always thought all I could do was make other people's magic disappear."
+    },
+    {
+      "id": "V00271",
+      "location": "word/document.xml#p00271",
+      "start": 5,
+      "end": 22,
+      "before": "所以我想，也许我们可以一起弄清楚。",
+      "after": "That's why I thought maybe we could figure it out together."
+    },
+    {
+      "id": "V00273",
+      "location": "word/document.xml#p00273",
+      "start": 4,
+      "end": 10,
+      "before": "真的可以吗？",
+      "after": "Could we really?"
+    },
+    {
+      "id": "V00275",
+      "location": "word/document.xml#p00275",
+      "start": 5,
+      "end": 36,
+      "before": "当然。不过我们还要找格蕾老师帮忙，才能知道我看见的到底对不对。",
+      "after": "Of course. But we'll need Ms. Grey's help to check whether what I saw is right."
+    },
+    {
+      "id": "V00279",
+      "location": "word/document.xml#p00279",
+      "start": 5,
+      "end": 28,
+      "before": "对了，莉娅，你愿意和我一起参加双人协作考核吗？",
+      "after": "Oh, Lia, would you take the partner magic assessment with me?"
+    },
+    {
+      "id": "V00281",
+      "location": "word/document.xml#p00281",
+      "start": 4,
+      "end": 15,
+      "before": "你……你愿意和我组队？",
+      "after": "You... You want to team up with me?"
+    },
+    {
+      "id": "V00283",
+      "location": "word/document.xml#p00283",
+      "start": 5,
+      "end": 15,
+      "before": "嗯！我想和你试一试。",
+      "after": "Yes! I'd like to try it with you."
+    },
+    {
+      "id": "V00286",
+      "location": "word/document.xml#p00286",
+      "start": 4,
+      "end": 11,
+      "before": "愿意！我愿意！",
+      "after": "Yes! I'd love to!"
+    },
+    {
+      "id": "V00294",
+      "location": "word/document.xml#p00294",
+      "start": 4,
+      "end": 27,
+      "before": "老爷，有件关于克莱尔小姐的事情，需要向您禀报。",
+      "after": "Sir, there's something about Miss Claire I need to report."
+    },
+    {
+      "id": "V00296",
+      "location": "word/document.xml#p00296",
+      "start": 5,
+      "end": 9,
+      "before": "什么事？",
+      "after": "What is it?"
+    },
+    {
+      "id": "V00297",
+      "location": "word/document.xml#p00297",
+      "start": 4,
+      "end": 37,
+      "before": "克莱尔小姐今天在学院里，主动选择了一名魔力测试为零的女孩作为搭档。",
+      "after": "Today at the academy, Miss Claire chose a girl who scored zero on the magic test as her partner."
+    },
+    {
+      "id": "V00299",
+      "location": "word/document.xml#p00299",
+      "start": 5,
+      "end": 8,
+      "before": "什么？",
+      "after": "What?"
+    },
+    {
+      "id": "V00300",
+      "location": "word/document.xml#p00300",
+      "start": 4,
+      "end": 24,
+      "before": "那个女孩叫莉娅，目前还只是学院的试读生。",
+      "after": "The girl's name is Lia. She's still only attending the academy on a trial basis."
+    },
+    {
+      "id": "V00308",
+      "location": "word/document.xml#p00308",
+      "start": 5,
+      "end": 28,
+      "before": "克莱尔……你竟然选了一个没有魔力的女孩做搭档？",
+      "after": "Claire... You actually chose a girl with no magical power as your partner?"
+    },
+    {
+      "id": "V00314",
+      "location": "word/document.xml#p00314",
+      "start": 5,
+      "end": 46,
+      "before": "那团火没有完全消失。我看见它变得很小，直至普通人肉眼看不见，魔力量也一起弱下去了。",
+      "after": "The fire didn't disappear completely. I saw it get so small you couldn't see it with the naked eye, and its magical energy weakened too."
+    },
+    {
+      "id": "V00320",
+      "location": "word/document.xml#p00320",
+      "start": 33,
+      "end": 45,
+      "before": "确实我有感受到微微的热量",
+      "after": "Yes, I can feel a little warmth."
+    },
+    {
+      "id": "V00333",
+      "location": "word/document.xml#p00333",
+      "start": 5,
+      "end": 13,
+      "before": "你看，我还能用。",
+      "after": "See? I can still use magic."
+    },
+    {
+      "id": "V00347",
+      "location": "word/document.xml#p00347",
+      "start": 5,
+      "end": 13,
+      "before": "你看，我还能用。",
+      "after": "See? I can still use magic."
+    },
+    {
+      "id": "V00357",
+      "location": "word/document.xml#p00357",
+      "start": 5,
+      "end": 13,
+      "before": "怎么会这么大？！",
+      "after": "How did it get so big?!"
+    },
+    {
+      "id": "V00361",
+      "location": "word/document.xml#p00361",
+      "start": 5,
+      "end": 8,
+      "before": "莉娅！",
+      "after": "Lia!"
+    },
+    {
+      "id": "V00363",
+      "location": "word/document.xml#p00363",
+      "start": 4,
+      "end": 12,
+      "before": "我……我刚才……",
+      "after": "I... I just..."
+    },
+    {
+      "id": "V00366",
+      "location": "word/document.xml#p00366",
+      "start": 4,
+      "end": 13,
+      "before": "怎么办……怎么办！",
+      "after": "What do I do... What do I do?!"
+    }
+  ],
+  "voices": [
+    {
+      "id": "V00006",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00006:9-22"
+      ],
+      "speaker": "学生甲",
+      "kind": "同期对白",
+      "text": "That's her. She got a zero on the entrance magic test.",
+      "episode": 1,
+      "source_index": 6
+    },
+    {
+      "id": "V00007",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00007:5-18"
+      ],
+      "speaker": "学生乙",
+      "kind": "同期对白",
+      "text": "I heard she can make other people's magic stop working.",
+      "episode": 1,
+      "source_index": 7
+    },
+    {
+      "id": "V00008",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00008:5-17"
+      ],
+      "speaker": "学生甲",
+      "kind": "同期对白",
+      "text": "She can't even use magic. What good is that?",
+      "episode": 1,
+      "source_index": 8
+    },
+    {
+      "id": "V00014",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00014:4-42"
+      ],
+      "speaker": "考官",
+      "kind": "同期对白",
+      "text": "Lia, you scored full marks in your academic subjects and magic theory. Your total meets our admission requirements. Now we'll test your magic.",
+      "episode": 1,
+      "source_index": 14
+    },
+    {
+      "id": "V00018",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00018:4-27"
+      ],
+      "speaker": "考官",
+      "kind": "同期对白",
+      "text": "Release a little of your own magic into the testing port. Any kind will do.",
+      "episode": 1,
+      "source_index": 18
+    },
+    {
+      "id": "V00024",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00024:4-12"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Can I try again?",
+      "episode": 1,
+      "source_index": 24
+    },
+    {
+      "id": "V00025",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00025:4-11"
+      ],
+      "speaker": "考官",
+      "kind": "同期对白",
+      "text": "Of course. Take your time.",
+      "episode": 1,
+      "source_index": 25
+    },
+    {
+      "id": "V00031",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00031:4-14"
+      ],
+      "speaker": "考官",
+      "kind": "同期对白",
+      "text": "No magical energy output detected.",
+      "episode": 1,
+      "source_index": 31
+    },
+    {
+      "id": "V00033",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00033:4-10"
+      ],
+      "speaker": "学生",
+      "kind": "同期对白",
+      "text": "It really is zero...",
+      "episode": 1,
+      "source_index": 33
+    },
+    {
+      "id": "V00041",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00041:6-64"
+      ],
+      "speaker": "教务老师",
+      "kind": "同期对白",
+      "text": "Although your total score meets the admission requirements, you scored zero on the magic test. The academy will let you attend on a trial basis. But before you can formally enroll, you'll need a qualified guarantor.",
+      "episode": 2,
+      "source_index": 41
+    },
+    {
+      "id": "V00043",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00043:8-11"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Okay.",
+      "episode": 2,
+      "source_index": 43
+    },
+    {
+      "id": "V00044",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00044:6-46"
+      ],
+      "speaker": "教务老师",
+      "kind": "同期对白",
+      "text": "You can apply to a family or teacher willing to act as your guarantor. A qualified individual willing to take responsibility for your care and training can also do it.",
+      "episode": 2,
+      "source_index": 44
+    },
+    {
+      "id": "V00049",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00049:7-14"
+      ],
+      "speaker": "家族代表甲",
+      "kind": "同期对白",
+      "text": "Zero on the magic test?",
+      "episode": 2,
+      "source_index": 49
+    },
+    {
+      "id": "V00050",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00050:4-19"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I passed my academic subjects and theory.",
+      "episode": 2,
+      "source_index": 50
+    },
+    {
+      "id": "V00052",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00052:7-21"
+      ],
+      "speaker": "家族代表甲",
+      "kind": "同期对白",
+      "text": "We also have to consider a student's ability to cast spells.",
+      "episode": 2,
+      "source_index": 52
+    },
+    {
+      "id": "V00057",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00057:7-24"
+      ],
+      "speaker": "家族代表乙",
+      "kind": "同期对白",
+      "text": "You're the child who can make other people's magic stop working?",
+      "episode": 2,
+      "source_index": 57
+    },
+    {
+      "id": "V00059",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00059:4-19"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Sometimes... But I never meant to hurt anyone.",
+      "episode": 2,
+      "source_index": 59
+    },
+    {
+      "id": "V00060",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00060:7-32"
+      ],
+      "speaker": "家族代表乙",
+      "kind": "同期对白",
+      "text": "Our family has children here too. We can't take that risk.",
+      "episode": 2,
+      "source_index": 60
+    },
+    {
+      "id": "V00065",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00065:7-30"
+      ],
+      "speaker": "家族代表丙",
+      "kind": "同期对白",
+      "text": "We've already heard about your situation. I'm sorry. Please find someone else.",
+      "episode": 2,
+      "source_index": 65
+    },
+    {
+      "id": "V00071",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00071:6-22"
+      ],
+      "speaker": "教务老师",
+      "kind": "同期对白",
+      "text": "There's still a month until the deadline. Put the form away for now.",
+      "episode": 2,
+      "source_index": 71
+    },
+    {
+      "id": "V00084",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00084:6-34"
+      ],
+      "speaker": "教务主任",
+      "kind": "同期对白",
+      "text": "All her guarantor applications have been returned. A few families have even asked the academy to suspend her classes.",
+      "episode": 3,
+      "source_index": 84
+    },
+    {
+      "id": "V00086",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00086:4-13"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Which school rule has she broken?",
+      "episode": 3,
+      "source_index": 86
+    },
+    {
+      "id": "V00087",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00087:6-37"
+      ],
+      "speaker": "教务主任",
+      "kind": "同期对白",
+      "text": "None. They're worried she'll affect the other students and leave them unable to use magic ever again.",
+      "episode": 3,
+      "source_index": 87
+    },
+    {
+      "id": "V00089",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00089:4-24"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Her trial period isn't over. Let her attend her classes as usual for now.",
+      "episode": 3,
+      "source_index": 89
+    },
+    {
+      "id": "V00091",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00091:6-16"
+      ],
+      "speaker": "教务主任",
+      "kind": "同期对白",
+      "text": "What if those families ask again?",
+      "episode": 3,
+      "source_index": 91
+    },
+    {
+      "id": "V00092",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00092:4-16"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Tell them these are the school rules. They can't be changed.",
+      "episode": 3,
+      "source_index": 92
+    },
+    {
+      "id": "V00094",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00094:4-38"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Also, if anyone privately attacks her with magic or uses it to test her, stop them immediately. If anything unusual happens, tell me right away.",
+      "episode": 3,
+      "source_index": 94
+    },
+    {
+      "id": "V00095",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00095:6-13"
+      ],
+      "speaker": "教务主任",
+      "kind": "同期对白",
+      "text": "All right. I'll see to it.",
+      "episode": 3,
+      "source_index": 95
+    },
+    {
+      "id": "V00107",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00107:5-13"
+      ],
+      "speaker": "学生甲",
+      "kind": "同期对白",
+      "text": "She actually showed up for class.",
+      "episode": 4,
+      "source_index": 107
+    },
+    {
+      "id": "V00108",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00108:5-18"
+      ],
+      "speaker": "学生乙",
+      "kind": "同期对白",
+      "text": "Didn't they say she couldn't even find a guarantor?",
+      "episode": 4,
+      "source_index": 108
+    },
+    {
+      "id": "V00109",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00109:5-18"
+      ],
+      "speaker": "学生丙",
+      "kind": "同期对白",
+      "text": "She's only here on a trial basis. Let's see how long she lasts.",
+      "episode": 4,
+      "source_index": 109
+    },
+    {
+      "id": "V00125",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00125:4-7"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Quiet.",
+      "episode": 4,
+      "source_index": 125
+    },
+    {
+      "id": "V00132",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00132:4-22"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Next, we'll be doing a partner magic assessment.",
+      "episode": 5,
+      "source_index": 132
+    },
+    {
+      "id": "V00134",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00134:4-28"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "The assessment will mainly cover releasing and controlling magic, and how well you work together.",
+      "episode": 5,
+      "source_index": 134
+    },
+    {
+      "id": "V00136",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00136:4-21"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "You may start choosing your partners now.",
+      "episode": 5,
+      "source_index": 136
+    },
+    {
+      "id": "V00140",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00140:5-13"
+      ],
+      "speaker": "学生甲",
+      "kind": "同期对白",
+      "text": "Let's be partners!",
+      "episode": 5,
+      "source_index": 140
+    },
+    {
+      "id": "V00141",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00141:5-8"
+      ],
+      "speaker": "学生乙",
+      "kind": "同期对白",
+      "text": "Sure!",
+      "episode": 5,
+      "source_index": 141
+    },
+    {
+      "id": "V00147",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00147:4-20"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Um... Would you be my partner?",
+      "episode": 5,
+      "source_index": 147
+    },
+    {
+      "id": "V00149",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00149:5-16"
+      ],
+      "speaker": "女学生",
+      "kind": "同期对白",
+      "text": "Sorry, I already have a partner.",
+      "episode": 5,
+      "source_index": 149
+    },
+    {
+      "id": "V00151",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00151:4-8"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Okay...",
+      "episode": 5,
+      "source_index": 151
+    },
+    {
+      "id": "V00154",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00154:5-16"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "You're not thinking of teaming up with me, are you?",
+      "episode": 5,
+      "source_index": 154
+    },
+    {
+      "id": "V00156",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00156:5-34"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "You can't even cast the simplest spell. Am I supposed to do the whole assessment by myself?",
+      "episode": 5,
+      "source_index": 156
+    },
+    {
+      "id": "V00158",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00158:4-22"
+      ],
+      "speaker": "薇拉",
+      "kind": "同期对白",
+      "text": "Exactly. Who'd want to team up with a student who scored zero?",
+      "episode": 5,
+      "source_index": 158
+    },
+    {
+      "id": "V00165",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00165:4-14"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Who still needs a partner?",
+      "episode": 5,
+      "source_index": 165
+    },
+    {
+      "id": "V00172",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00172:4-24"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "We'll do some basic practice today. We'll finalize the pairs later.",
+      "episode": 5,
+      "source_index": 172
+    },
+    {
+      "id": "V00174",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00174:4-15"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Everyone, get ready to go to the practice field.",
+      "episode": 5,
+      "source_index": 174
+    },
+    {
+      "id": "V00185",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00185:4-22"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Today we'll practice releasing and controlling basic magic.",
+      "episode": 6,
+      "source_index": 185
+    },
+    {
+      "id": "V00187",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00187:4-21"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Watch where you're casting. Don't let your magic stray off target.",
+      "episode": 6,
+      "source_index": 187
+    },
+    {
+      "id": "V00194",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00194:4-19"
+      ],
+      "speaker": "薇拉",
+      "kind": "同期对白",
+      "text": "Viktor, show us your Fireball spell!",
+      "episode": 6,
+      "source_index": 194
+    },
+    {
+      "id": "V00196",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00196:5-12"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "That's easy.",
+      "episode": 6,
+      "source_index": 196
+    },
+    {
+      "id": "V00201",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00201:5-9"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "What?!",
+      "episode": 6,
+      "source_index": 201
+    },
+    {
+      "id": "V00205",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00205:5-7"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Ah!",
+      "episode": 6,
+      "source_index": 205
+    },
+    {
+      "id": "V00210",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00210:4-7"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Watch out!",
+      "episode": 6,
+      "source_index": 210
+    },
+    {
+      "id": "V00223",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00223:4-15"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Claire, are you hurt?",
+      "episode": 6,
+      "source_index": 223
+    },
+    {
+      "id": "V00225",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00225:5-11"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "No, Ms. Grey.",
+      "episode": 6,
+      "source_index": 225
+    },
+    {
+      "id": "V00227",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00227:4-15"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Lia, was that you just now?",
+      "episode": 6,
+      "source_index": 227
+    },
+    {
+      "id": "V00229",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00229:4-21"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I... I just wanted that fireball to stop...",
+      "episode": 6,
+      "source_index": 229
+    },
+    {
+      "id": "V00239",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00239:5-25"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "My fireball just vanished! She must've messed with it!",
+      "episode": 7,
+      "source_index": 239
+    },
+    {
+      "id": "V00240",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00240:4-24"
+      ],
+      "speaker": "薇拉",
+      "kind": "同期对白",
+      "text": "I told you there was something weird about her. She can actually make other people's magic disappear.",
+      "episode": 7,
+      "source_index": 240
+    },
+    {
+      "id": "V00241",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00241:5-25"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "Who knows if she'll make our magical power disappear too!",
+      "episode": 7,
+      "source_index": 241
+    },
+    {
+      "id": "V00248",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00248:5-8"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Lia!",
+      "episode": 7,
+      "source_index": 248
+    },
+    {
+      "id": "V00251",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00251:4-18"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Claire... Did you need something?",
+      "episode": 7,
+      "source_index": 251
+    },
+    {
+      "id": "V00253",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00253:5-15"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Thank you for saving me back there.",
+      "episode": 7,
+      "source_index": 253
+    },
+    {
+      "id": "V00257",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00257:5-22"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Actually, I saw something strange back there.",
+      "episode": 7,
+      "source_index": 257
+    },
+    {
+      "id": "V00259",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00259:4-10"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Something strange?",
+      "episode": 7,
+      "source_index": 259
+    },
+    {
+      "id": "V00260",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00260:5-37"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "My family has an inherited ability called the Eye of Observation. It lets us see fluctuations in magical energy.",
+      "episode": 7,
+      "source_index": 260
+    },
+    {
+      "id": "V00262",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00262:5-31"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "When that fireball came toward me, I saw its magical energy suddenly shrink inward.",
+      "episode": 7,
+      "source_index": 262
+    },
+    {
+      "id": "V00264",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00264:4-7"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Shrink?",
+      "episode": 7,
+      "source_index": 264
+    },
+    {
+      "id": "V00266",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00266:5-33"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Yes. I don't think that fireball really disappeared. I think you made it really, really small.",
+      "episode": 7,
+      "source_index": 266
+    },
+    {
+      "id": "V00270",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00270:4-26"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "But... I always thought all I could do was make other people's magic disappear.",
+      "episode": 7,
+      "source_index": 270
+    },
+    {
+      "id": "V00271",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00271:5-22"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "That's why I thought maybe we could figure it out together.",
+      "episode": 7,
+      "source_index": 271
+    },
+    {
+      "id": "V00273",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00273:4-10"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Could we really?",
+      "episode": 7,
+      "source_index": 273
+    },
+    {
+      "id": "V00275",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00275:5-36"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Of course. But we'll need Ms. Grey's help to check whether what I saw is right.",
+      "episode": 7,
+      "source_index": 275
+    },
+    {
+      "id": "V00279",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00279:5-28"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Oh, Lia, would you take the partner magic assessment with me?",
+      "episode": 7,
+      "source_index": 279
+    },
+    {
+      "id": "V00281",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00281:4-15"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "You... You want to team up with me?",
+      "episode": 7,
+      "source_index": 281
+    },
+    {
+      "id": "V00283",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00283:5-15"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Yes! I'd like to try it with you.",
+      "episode": 7,
+      "source_index": 283
+    },
+    {
+      "id": "V00286",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00286:4-11"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Yes! I'd love to!",
+      "episode": 7,
+      "source_index": 286
+    },
+    {
+      "id": "V00294",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00294:4-27"
+      ],
+      "speaker": "侍从",
+      "kind": "同期对白",
+      "text": "Sir, there's something about Miss Claire I need to report.",
+      "episode": 7,
+      "source_index": 294
+    },
+    {
+      "id": "V00296",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00296:5-9"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "What is it?",
+      "episode": 7,
+      "source_index": 296
+    },
+    {
+      "id": "V00297",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00297:4-37"
+      ],
+      "speaker": "侍从",
+      "kind": "同期对白",
+      "text": "Today at the academy, Miss Claire chose a girl who scored zero on the magic test as her partner.",
+      "episode": 7,
+      "source_index": 297
+    },
+    {
+      "id": "V00299",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00299:5-8"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "What?",
+      "episode": 7,
+      "source_index": 299
+    },
+    {
+      "id": "V00300",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00300:4-24"
+      ],
+      "speaker": "侍从",
+      "kind": "同期对白",
+      "text": "The girl's name is Lia. She's still only attending the academy on a trial basis.",
+      "episode": 7,
+      "source_index": 300
+    },
+    {
+      "id": "V00308",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00308:5-28"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "Claire... You actually chose a girl with no magical power as your partner?",
+      "episode": 7,
+      "source_index": 308
+    },
+    {
+      "id": "V00314",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00314:5-46"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "The fire didn't disappear completely. I saw it get so small you couldn't see it with the naked eye, and its magical energy weakened too.",
+      "episode": 8,
+      "source_index": 314
+    },
+    {
+      "id": "V00320",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00320:33-45"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Yes, I can feel a little warmth.",
+      "episode": 8,
+      "source_index": 320
+    },
+    {
+      "id": "V00333",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00333:5-13"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "See? I can still use magic.",
+      "episode": 9,
+      "source_index": 333
+    },
+    {
+      "id": "V00347",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00347:5-13"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "See? I can still use magic.",
+      "episode": 10,
+      "source_index": 347
+    },
+    {
+      "id": "V00357",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00357:5-13"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "How did it get so big?!",
+      "episode": 10,
+      "source_index": 357
+    },
+    {
+      "id": "V00361",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00361:5-8"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Lia!",
+      "episode": 10,
+      "source_index": 361
+    },
+    {
+      "id": "V00363",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00363:4-12"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I... I just...",
+      "episode": 10,
+      "source_index": 363
+    },
+    {
+      "id": "V00366",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00366:4-13"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "What do I do... What do I do?!",
+      "episode": 10,
+      "source_index": 366
+    }
+  ],
+  "review": {
+    "range": "p00000–p00369",
+    "complete_context_read": "p00000–p01109",
+    "semantic_review": true,
+    "scope_review": true,
+    "notes": [
+      "p00320为未加引号的实际话音，仅替换话音字符，不改格蕾说及换行。",
+      "p00347为剧情明确的短暂闪回再发声，保留独立ID。",
+      "p00088、p00131引用的是可见文字，不是话音，未译。",
+      "p00053低声道谢仅叙述发声动作，无逐字话音，不补写。",
+      "p00041原文语病结合上下文译为试读且正式入学前需合资格担保人。"
+    ],
+    "issues": []
+  }
+}

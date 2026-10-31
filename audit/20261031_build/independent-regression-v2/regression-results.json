@@ -1,0 +1,37 @@
+{
+  "synthetic_fixture": true,
+  "script_sha256": "69904880ec411ed6a4e0db398f25b3fa779b1101ca7decbdda25eff611707a79",
+  "source_unchanged": true,
+  "results": [
+    {
+      "test": "同段M1 M2 M1拒绝",
+      "passed": true,
+      "rejection": "Shot id repeated within one segment"
+    },
+    {
+      "test": "相邻跨段同镜接续允许",
+      "passed": true,
+      "checks": {
+        "episodes": 1,
+        "segments": 2,
+        "shots": 1,
+        "shot_phases": 2,
+        "episode_seconds": [
+          8
+        ],
+        "voice_text_order_speaker_kind_equal": true
+      }
+    },
+    {
+      "test": "合法原DOCX选区写回提交允许且证据绑定",
+      "passed": true,
+      "source_sha256": "2bb4dccda54356be4614656dc35acfeccd34caeaa32d1a83b874014d194af0b0",
+      "output_sha256": "9c1aa43804b63308ef2679dce6cc35b375db04ef3e61b92d4a53090f9d04de7d"
+    },
+    {
+      "test": "相同全文但重建Word提交拒绝",
+      "passed": true,
+      "rejection": "Stage1 output differs from selected-range patch"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "expected": "reject because numeric playback order is v2 then v1",
+  "actual": "accepted",
+  "result": {
+    "episodes": 1,
+    "segments": 1,
+    "shots": 1,
+    "shot_phases": 1,
+    "episode_seconds": [
+      10
+    ],
+    "voice_text_order_speaker_kind_equal": true
+  },
+  "timeline": {
+    "episodes": [
+      {
+        "id": "e1",
+        "segments": [
+          {
+            "id": "g1",
+            "duration": 10,
+            "episode_start": 0,
+            "shots": [
+              {
+                "framing": "known",
+                "position": "known",
+                "composition": "known",
+                "movement": "known",
+                "action": "known",
+                "expression": "known",
+                "environment": "known",
+                "sound": "known",
+                "light": "known",
+                "visible": "known",
+                "id": "s1",
+                "start": 0,
+                "end": 10,
+                "voice_refs": [
+                  "v1",
+                  "v2"
+                ]
+              }
+            ],
+            "voices": [
+              {
+                "id": "v1",
+                "speaker": "A",
+                "kind": "对白",
+                "text": "First.",
+                "start": 6,
+                "end": 8
+              },
+              {
+                "id": "v2",
+                "speaker": "B",
+                "kind": "对白",
+                "text": "Second.",
+                "start": 1,
+                "end": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "voices": [
+    {
+      "id": "v1",
+      "speaker": "A",
+      "kind": "对白",
+      "text": "First."
+    },
+    {
+      "id": "v2",
+      "speaker": "B",
+      "kind": "对白",
+      "text": "Second."
+    }
+  ]
+}

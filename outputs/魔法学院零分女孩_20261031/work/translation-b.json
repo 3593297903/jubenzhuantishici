@@ -1,0 +1,1857 @@
+{
+  "source_sha256": "0769a3c6a5d2b36768cc32013ce75889f64a54ccb30bc4dee2e46fc642e767cc",
+  "completed_range": "p00370–p00739",
+  "replacements": [
+    {
+      "id": "V00370",
+      "location": "word/document.xml#p00370",
+      "start": 5,
+      "end": 16,
+      "before": "老师！我快控制不住了！",
+      "after": "Ms. Grey! I can't hold it much longer!"
+    },
+    {
+      "id": "V00379",
+      "location": "word/document.xml#p00379",
+      "start": 4,
+      "end": 10,
+      "before": "别慌，稳住！",
+      "after": "Don't panic. Hold steady!"
+    },
+    {
+      "id": "V00381",
+      "location": "word/document.xml#p00381",
+      "start": 4,
+      "end": 18,
+      "before": "克莱尔，先稳住方向，听我的。",
+      "after": "Claire, keep it pointed the same way for now. Listen to me."
+    },
+    {
+      "id": "V00387",
+      "location": "word/document.xml#p00387",
+      "start": 4,
+      "end": 23,
+      "before": "那边没有人。朝空地中央，把火球发出去！",
+      "after": "There's no one over there. Fire it into the middle of that clearing!"
+    },
+    {
+      "id": "V00392",
+      "location": "word/document.xml#p00392",
+      "start": 5,
+      "end": 9,
+      "before": "啊——！",
+      "after": "Aah!"
+    },
+    {
+      "id": "V00402",
+      "location": "word/document.xml#p00402",
+      "start": 4,
+      "end": 7,
+      "before": "低头！",
+      "after": "Get down!"
+    },
+    {
+      "id": "V00412",
+      "location": "word/document.xml#p00412",
+      "start": 5,
+      "end": 20,
+      "before": "我刚才……只放了一颗普通火球。",
+      "after": "All I cast... was an ordinary fireball."
+    },
+    {
+      "id": "V00414",
+      "location": "word/document.xml#p00414",
+      "start": 4,
+      "end": 18,
+      "before": "莉亚，刚才是你把它放大了吗？",
+      "after": "Lia, did you make it bigger just now?"
+    },
+    {
+      "id": "V00422",
+      "location": "word/document.xml#p00422",
+      "start": 5,
+      "end": 13,
+      "before": "你怎么了，莉娅？",
+      "after": "What's wrong, Lia?"
+    },
+    {
+      "id": "V00425",
+      "location": "word/document.xml#p00425",
+      "start": 4,
+      "end": 20,
+      "before": "我不知道……我也不知道怎么回事。",
+      "after": "I don't know... I don't know what happened."
+    },
+    {
+      "id": "V00429",
+      "location": "word/document.xml#p00429",
+      "start": 4,
+      "end": 18,
+      "before": "我刚才明明是想让它变小的……",
+      "after": "I was trying to make it smaller..."
+    },
+    {
+      "id": "V00431",
+      "location": "word/document.xml#p00431",
+      "start": 4,
+      "end": 17,
+      "before": "我没有想到它会变成那样……",
+      "after": "I didn't know it would turn into that..."
+    },
+    {
+      "id": "V00438",
+      "location": "word/document.xml#p00438",
+      "start": 5,
+      "end": 13,
+      "before": "有没有哪里受伤？",
+      "after": "Are you hurt anywhere?"
+    },
+    {
+      "id": "V00440",
+      "location": "word/document.xml#p00440",
+      "start": 4,
+      "end": 16,
+      "before": "刚才差一点就伤到你了……",
+      "after": "I almost hurt you..."
+    },
+    {
+      "id": "V00442",
+      "location": "word/document.xml#p00442",
+      "start": 5,
+      "end": 17,
+      "before": "我没有怪你。我是担心你。",
+      "after": "I'm not blaming you. I'm worried about you."
+    },
+    {
+      "id": "V00446",
+      "location": "word/document.xml#p00446",
+      "start": 4,
+      "end": 20,
+      "before": "现在不用急着解释，先调整好心态。",
+      "after": "You don't have to explain right now. Let's get you feeling calm first."
+    },
+    {
+      "id": "V00448",
+      "location": "word/document.xml#p00448",
+      "start": 4,
+      "end": 13,
+      "before": "看着我，慢慢呼吸。",
+      "after": "Look at me. Breathe slowly."
+    },
+    {
+      "id": "V00455",
+      "location": "word/document.xml#p00455",
+      "start": 5,
+      "end": 12,
+      "before": "你还好吗莉亚。",
+      "after": "Are you okay, Lia?"
+    },
+    {
+      "id": "V00459",
+      "location": "word/document.xml#p00459",
+      "start": 4,
+      "end": 15,
+      "before": "你只说自己记得的就好。",
+      "after": "Just tell me what you remember."
+    },
+    {
+      "id": "V00462",
+      "location": "word/document.xml#p00462",
+      "start": 7,
+      "end": 18,
+      "before": "我刚才……好像走神了。",
+      "after": "I think... I got distracted."
+    },
+    {
+      "id": "V00471",
+      "location": "word/document.xml#p00471",
+      "start": 4,
+      "end": 16,
+      "before": "走神的时候，你在想什么？",
+      "after": "What were you thinking about when you got distracted?"
+    },
+    {
+      "id": "V00473",
+      "location": "word/document.xml#p00473",
+      "start": 4,
+      "end": 39,
+      "before": "我在想……她还能用魔法。我并没有让她的魔力消失。也许我真的能帮到克莱尔",
+      "after": "I was thinking... she can still use magic. I didn't make her magical power disappear. Maybe I really can help Claire."
+    },
+    {
+      "id": "V00476",
+      "location": "word/document.xml#p00476",
+      "start": 4,
+      "end": 12,
+      "before": "我就看了她一眼。",
+      "after": "I just looked at her for a second."
+    },
+    {
+      "id": "V00478",
+      "location": "word/document.xml#p00478",
+      "start": 4,
+      "end": 23,
+      "before": "后来她喊我，我才发现火球已经那么大了。",
+      "after": "Then she called out to me, and that was when I noticed how big the fireball had gotten."
+    },
+    {
+      "id": "V00480",
+      "location": "word/document.xml#p00480",
+      "start": 4,
+      "end": 19,
+      "before": "可是，我没再想着让火球变小了。",
+      "after": "But I wasn't thinking about making the fireball smaller anymore."
+    },
+    {
+      "id": "V00484",
+      "location": "word/document.xml#p00484",
+      "start": 5,
+      "end": 21,
+      "before": "我没有加大魔力，一直和刚才一样。",
+      "after": "I wasn't using any more magical power. I kept it the same as before."
+    },
+    {
+      "id": "V00486",
+      "location": "word/document.xml#p00486",
+      "start": 5,
+      "end": 21,
+      "before": "可它突然变强了，我才快控制不住。",
+      "after": "But it suddenly got stronger. That's why I almost lost control of it."
+    },
+    {
+      "id": "V00490",
+      "location": "word/document.xml#p00490",
+      "start": 4,
+      "end": 30,
+      "before": "看来，你可能不止能够让魔法变小，你还能够让魔法变大。",
+      "after": "It looks like you may be able to do more than make magic smaller. You can make it bigger, too."
+    },
+    {
+      "id": "V00492",
+      "location": "word/document.xml#p00492",
+      "start": 4,
+      "end": 34,
+      "before": "刚才你分心时，能力还在影响火球。控制可能就在那一刻出了差错。",
+      "after": "Your ability was still affecting the fireball when you got distracted. That may have been when your control slipped."
+    },
+    {
+      "id": "V00494",
+      "location": "word/document.xml#p00494",
+      "start": 4,
+      "end": 22,
+      "before": "可我真的不知道，自己怎么让它变大的。",
+      "after": "But I really don't know how I made it bigger."
+    },
+    {
+      "id": "V00497",
+      "location": "word/document.xml#p00497",
+      "start": 4,
+      "end": 22,
+      "before": "那就先记下来，后面我们再慢慢找原因。",
+      "after": "Then let's write that down for now. We can take our time figuring out why later."
+    },
+    {
+      "id": "V00501",
+      "location": "word/document.xml#p00501",
+      "start": 4,
+      "end": 19,
+      "before": "今天先休息，明天我们再找办法。",
+      "after": "Rest for today. We'll look for a way tomorrow."
+    },
+    {
+      "id": "V00505",
+      "location": "word/document.xml#p00505",
+      "start": 5,
+      "end": 13,
+      "before": "明天我们再一起。",
+      "after": "We'll do it together again tomorrow."
+    },
+    {
+      "id": "V00510",
+      "location": "word/document.xml#p00510",
+      "start": 4,
+      "end": 6,
+      "before": "嗯。",
+      "after": "Okay."
+    },
+    {
+      "id": "V00518",
+      "location": "word/document.xml#p00518",
+      "start": 31,
+      "end": 56,
+      "before": "克莱尔，听说你选择了那个魔力测试为零的女孩做搭档？",
+      "after": "Claire, I hear you chose that girl who scored zero on the magic test as your partner?"
+    },
+    {
+      "id": "V00519",
+      "location": "word/document.xml#p00519",
+      "start": 5,
+      "end": 11,
+      "before": "是的，父亲。",
+      "after": "Yes, Father."
+    },
+    {
+      "id": "V00521",
+      "location": "word/document.xml#p00521",
+      "start": 19,
+      "end": 62,
+      "before": "你可是阿什福德家族的人，还继承了家族的观察之眼，为什么要跟一个连魔法都不会的女孩组队？",
+      "after": "You're an Ashford, and you've inherited our family's Eye of Observation. Why would you team up with a girl who can't even use magic?"
+    },
+    {
+      "id": "V00523",
+      "location": "word/document.xml#p00523",
+      "start": 5,
+      "end": 21,
+      "before": "可是父亲，莉娅并不是你想的那样。",
+      "after": "But Father, Lia isn't what you think she is."
+    },
+    {
+      "id": "V00524",
+      "location": "word/document.xml#p00524",
+      "start": 5,
+      "end": 46,
+      "before": "不管她是什么样的人，一个魔力测试为零的学生，作为家族的继承者之一，你让外人怎么看？",
+      "after": "Whatever she's like, she's a student who scored zero on the magic test. You're one of this family's heirs. What will people think?"
+    },
+    {
+      "id": "V00526",
+      "location": "word/document.xml#p00526",
+      "start": 5,
+      "end": 17,
+      "before": "她救过我，而且我相信她。",
+      "after": "She saved me, and I believe in her."
+    },
+    {
+      "id": "V00528",
+      "location": "word/document.xml#p00528",
+      "start": 5,
+      "end": 20,
+      "before": "够了！我命令你明天换一个搭档。",
+      "after": "Enough! I order you to choose a different partner tomorrow."
+    },
+    {
+      "id": "V00529",
+      "location": "word/document.xml#p00529",
+      "start": 5,
+      "end": 16,
+      "before": "可是我已经答应莉娅了。",
+      "after": "But I already promised Lia."
+    },
+    {
+      "id": "V00532",
+      "location": "word/document.xml#p00532",
+      "start": 9,
+      "end": 27,
+      "before": "克莱尔！你要为了那个零分女孩违抗我？",
+      "after": "Claire! You'd defy me for that zero-score girl?"
+    },
+    {
+      "id": "V00534",
+      "location": "word/document.xml#p00534",
+      "start": 5,
+      "end": 25,
+      "before": "父亲，我已经决定了！我就是要和莉娅组队！",
+      "after": "Father, I've made up my mind! I'm teaming up with Lia!"
+    },
+    {
+      "id": "V00535",
+      "location": "word/document.xml#p00535",
+      "start": 5,
+      "end": 21,
+      "before": "那以后出事就不要再想着让我摆平！",
+      "after": "Then don't expect me to fix things for you if something goes wrong!"
+    },
+    {
+      "id": "V00537",
+      "location": "word/document.xml#p00537",
+      "start": 5,
+      "end": 10,
+      "before": "我不会的！",
+      "after": "I won't!"
+    },
+    {
+      "id": "V00543",
+      "location": "word/document.xml#p00543",
+      "start": 4,
+      "end": 24,
+      "before": "校长，关于莉娅的能力，我们有了新的发现。",
+      "after": "Headmaster, we've made a new discovery about Lia's ability."
+    },
+    {
+      "id": "V00545",
+      "location": "word/document.xml#p00545",
+      "start": 4,
+      "end": 9,
+      "before": "什么发现？",
+      "after": "What have you discovered?"
+    },
+    {
+      "id": "V00546",
+      "location": "word/document.xml#p00546",
+      "start": 4,
+      "end": 32,
+      "before": "莉娅并不是让别人的魔法失效或者消失，而是能够让魔法变小。",
+      "after": "Lia doesn't make other people's magic fail or disappear. She can make it smaller."
+    },
+    {
+      "id": "V00548",
+      "location": "word/document.xml#p00548",
+      "start": 4,
+      "end": 7,
+      "before": "变小？",
+      "after": "Smaller?"
+    },
+    {
+      "id": "V00549",
+      "location": "word/document.xml#p00549",
+      "start": 4,
+      "end": 57,
+      "before": "是的。她能将魔法缩小到普通人肉眼无法察觉的程度，所以大家包括她自己才会以为魔法消失了，但实际上魔法还存在。",
+      "after": "Yes. She can shrink magic until ordinary people can't see it with the naked eye. That's why everyone, including Lia herself, thought it had disappeared. But it's actually still there."
+    },
+    {
+      "id": "V00553",
+      "location": "word/document.xml#p00553",
+      "start": 4,
+      "end": 21,
+      "before": "不过，今天我们还发现了另外一件事。",
+      "after": "But we discovered something else today, too."
+    },
+    {
+      "id": "V00555",
+      "location": "word/document.xml#p00555",
+      "start": 4,
+      "end": 8,
+      "before": "什么事？",
+      "after": "What is it?"
+    },
+    {
+      "id": "V00556",
+      "location": "word/document.xml#p00556",
+      "start": 4,
+      "end": 28,
+      "before": "莉娅似乎不只能让魔法变小……她还能够让魔法变大。",
+      "after": "It seems Lia can do more than make magic smaller... She can make it bigger, too."
+    },
+    {
+      "id": "V00558",
+      "location": "word/document.xml#p00558",
+      "start": 4,
+      "end": 17,
+      "before": "什么？！她还能让魔法变大？",
+      "after": "What?! She can make magic bigger, too?"
+    },
+    {
+      "id": "V00559",
+      "location": "word/document.xml#p00559",
+      "start": 4,
+      "end": 36,
+      "before": "是的。今天她在训练中，意外将克莱尔释放的一颗普通火球放大了十倍。",
+      "after": "Yes. During training today, she accidentally made an ordinary fireball Claire had cast ten times its original size."
+    },
+    {
+      "id": "V00560",
+      "location": "word/document.xml#p00560",
+      "start": 4,
+      "end": 8,
+      "before": "十倍？！",
+      "after": "Ten times?!"
+    },
+    {
+      "id": "V00561",
+      "location": "word/document.xml#p00561",
+      "start": 4,
+      "end": 38,
+      "before": "最后我们只能将火球发射到空地上，威力也达到了十倍，但幸好没有人受伤。",
+      "after": "In the end, we had no choice but to fire it into a clearing. It had ten times the power, too. Fortunately, no one was hurt."
+    },
+    {
+      "id": "V00566",
+      "location": "word/document.xml#p00566",
+      "start": 4,
+      "end": 18,
+      "before": "格蕾，这件事先不要对外透露。",
+      "after": "Grey, don't tell anyone else about this for now."
+    },
+    {
+      "id": "V00567",
+      "location": "word/document.xml#p00567",
+      "start": 4,
+      "end": 7,
+      "before": "校长？",
+      "after": "Headmaster?"
+    },
+    {
+      "id": "V00568",
+      "location": "word/document.xml#p00568",
+      "start": 4,
+      "end": 33,
+      "before": "莉娅的能力还没有完全弄清楚，现在传出去，只会引来更多麻烦。",
+      "after": "We still don't fully understand Lia's ability. If word gets out now, it'll only cause more trouble."
+    },
+    {
+      "id": "V00570",
+      "location": "word/document.xml#p00570",
+      "start": 4,
+      "end": 34,
+      "before": "你继续观察她，看看她究竟能做到什么程度。不过一定要注意安全。",
+      "after": "Keep observing her. See just how far her ability can go. But make sure you stay safe."
+    },
+    {
+      "id": "V00571",
+      "location": "word/document.xml#p00571",
+      "start": 4,
+      "end": 10,
+      "before": "明白，校长。",
+      "after": "Understood, Headmaster."
+    },
+    {
+      "id": "V00583",
+      "location": "word/document.xml#p00583",
+      "start": 5,
+      "end": 14,
+      "before": "她怎么还坐在这里？",
+      "after": "Why is she still sitting here?"
+    },
+    {
+      "id": "V00584",
+      "location": "word/document.xml#p00584",
+      "start": 4,
+      "end": 22,
+      "before": "谁知道呢。反正她连个担保人都找不到。",
+      "after": "Who knows? She can't even find a sponsor, anyway."
+    },
+    {
+      "id": "V00589",
+      "location": "word/document.xml#p00589",
+      "start": 5,
+      "end": 27,
+      "before": "克莱尔，你不会真的还要和那个零分女孩组队吧？",
+      "after": "Claire, you're not really still going to team up with that zero-score girl, are you?"
+    },
+    {
+      "id": "V00591",
+      "location": "word/document.xml#p00591",
+      "start": 4,
+      "end": 30,
+      "before": "你可是阿什福德家族的人，跟她组队，不怕给家族丢脸吗？",
+      "after": "You're an Ashford. Aren't you afraid you'll embarrass your family by teaming up with her?"
+    },
+    {
+      "id": "V00596",
+      "location": "word/document.xml#p00596",
+      "start": 5,
+      "end": 12,
+      "before": "早上好，莉娅。",
+      "after": "Good morning, Lia."
+    },
+    {
+      "id": "V00598",
+      "location": "word/document.xml#p00598",
+      "start": 4,
+      "end": 12,
+      "before": "早上好，克莱尔。",
+      "after": "Good morning, Claire."
+    },
+    {
+      "id": "V00605",
+      "location": "word/document.xml#p00605",
+      "start": 4,
+      "end": 13,
+      "before": "克莱尔，你怎么了？",
+      "after": "Claire, what's wrong?"
+    },
+    {
+      "id": "V00607",
+      "location": "word/document.xml#p00607",
+      "start": 5,
+      "end": 11,
+      "before": "嗯？怎么了？",
+      "after": "Huh? What's wrong?"
+    },
+    {
+      "id": "V00608",
+      "location": "word/document.xml#p00608",
+      "start": 4,
+      "end": 23,
+      "before": "你看起来好像有心事，是发生什么事了吗？",
+      "after": "You look like something's on your mind. Did something happen?"
+    },
+    {
+      "id": "V00611",
+      "location": "word/document.xml#p00611",
+      "start": 5,
+      "end": 13,
+      "before": "没什么，别担心。",
+      "after": "It's nothing. Don't worry."
+    },
+    {
+      "id": "V00614",
+      "location": "word/document.xml#p00614",
+      "start": 4,
+      "end": 18,
+      "before": "那……我们今天还一起练习吗？",
+      "after": "Then... are we still practicing together today?"
+    },
+    {
+      "id": "V00616",
+      "location": "word/document.xml#p00616",
+      "start": 5,
+      "end": 9,
+      "before": "当然了。",
+      "after": "Of course."
+    },
+    {
+      "id": "V00617",
+      "location": "word/document.xml#p00617",
+      "start": 4,
+      "end": 8,
+      "before": "真的吗？",
+      "after": "Really?"
+    },
+    {
+      "id": "V00619",
+      "location": "word/document.xml#p00619",
+      "start": 5,
+      "end": 22,
+      "before": "我们不是已经说好，要一起组队了吗？",
+      "after": "Didn't we already agree to be partners?"
+    },
+    {
+      "id": "V00621",
+      "location": "word/document.xml#p00621",
+      "start": 4,
+      "end": 6,
+      "before": "嗯！",
+      "after": "Yeah!"
+    },
+    {
+      "id": "V00629",
+      "location": "word/document.xml#p00629",
+      "start": 4,
+      "end": 24,
+      "before": "上次的火球太危险了。今天我们换一种魔法。",
+      "after": "That fireball was too dangerous last time. Today we'll use a different spell."
+    },
+    {
+      "id": "V00631",
+      "location": "word/document.xml#p00631",
+      "start": 4,
+      "end": 25,
+      "before": "这次由我来释放和控制魔法，克莱尔负责观察。",
+      "after": "This time, I'll cast and control the magic. Claire will observe."
+    },
+    {
+      "id": "V00635",
+      "location": "word/document.xml#p00635",
+      "start": 4,
+      "end": 49,
+      "before": "这是最基础的岩弹术。莉娅，你先试着回想，上次是怎么让火球变大的，这次我们的目的是让它变大。",
+      "after": "This is the most basic Rock Bolt spell. Lia, try to remember how you made the fireball bigger last time. This time, our goal is to make it bigger."
+    },
+    {
+      "id": "V00637",
+      "location": "word/document.xml#p00637",
+      "start": 4,
+      "end": 10,
+      "before": "好的，老师。",
+      "after": "Okay, Ms. Grey."
+    },
+    {
+      "id": "V00645",
+      "location": "word/document.xml#p00645",
+      "start": 5,
+      "end": 11,
+      "before": "它又变小了。",
+      "after": "It got smaller again."
+    },
+    {
+      "id": "V00647",
+      "location": "word/document.xml#p00647",
+      "start": 4,
+      "end": 12,
+      "before": "怎么又变小了……",
+      "after": "Why did it get smaller again..."
+    },
+    {
+      "id": "V00650",
+      "location": "word/document.xml#p00650",
+      "start": 4,
+      "end": 13,
+      "before": "没关系，再试一次。",
+      "after": "It's all right. Try again."
+    },
+    {
+      "id": "V00655",
+      "location": "word/document.xml#p00655",
+      "start": 4,
+      "end": 20,
+      "before": "老师，我明明已经很努力回想了……",
+      "after": "Ms. Grey, I'm trying so hard to remember..."
+    },
+    {
+      "id": "V00656",
+      "location": "word/document.xml#p00656",
+      "start": 4,
+      "end": 33,
+      "before": "别着急。你之前也是在无意中做到的，我们还需要慢慢找出原因。",
+      "after": "Don't rush. You did it without meaning to before. We still need to take our time figuring out why it happened."
+    },
+    {
+      "id": "V00662",
+      "location": "word/document.xml#p00662",
+      "start": 4,
+      "end": 14,
+      "before": "老师，我想再试一次。",
+      "after": "Ms. Grey, I'd like to try again."
+    },
+    {
+      "id": "V00664",
+      "location": "word/document.xml#p00664",
+      "start": 4,
+      "end": 6,
+      "before": "好。",
+      "after": "All right."
+    },
+    {
+      "id": "V00669",
+      "location": "word/document.xml#p00669",
+      "start": 0,
+      "end": 46,
+      "before": "既然之前是因为想帮助克莱尔练习魔法，那这次就试着帮助格蕾老师练习魔法，让老师的岩弹变得更强。",
+      "after": "Since it happened before because I wanted to help Claire practice her magic, this time I'll try helping Ms. Grey practice hers and make her rock bolt stronger."
+    },
+    {
+      "id": "V00674",
+      "location": "word/document.xml#p00674",
+      "start": 9,
+      "end": 20,
+      "before": "老师！这次真的变大了！",
+      "after": "Ms. Grey! It's really getting bigger this time!"
+    },
+    {
+      "id": "V00683",
+      "location": "word/document.xml#p00683",
+      "start": 5,
+      "end": 9,
+      "before": "十倍了！",
+      "after": "Ten times!"
+    },
+    {
+      "id": "V00685",
+      "location": "word/document.xml#p00685",
+      "start": 4,
+      "end": 13,
+      "before": "竟然真的成功了……",
+      "after": "It really worked..."
+    },
+    {
+      "id": "V00689",
+      "location": "word/document.xml#p00689",
+      "start": 5,
+      "end": 10,
+      "before": "二十倍了！",
+      "after": "Twenty times!"
+    },
+    {
+      "id": "V00693",
+      "location": "word/document.xml#p00693",
+      "start": 5,
+      "end": 14,
+      "before": "老师，您的手在抖！",
+      "after": "Ms. Grey, your hand is shaking!"
+    },
+    {
+      "id": "V00695",
+      "location": "word/document.xml#p00695",
+      "start": 4,
+      "end": 11,
+      "before": "我还能坚持住。",
+      "after": "I can still hold it."
+    },
+    {
+      "id": "V00697",
+      "location": "word/document.xml#p00697",
+      "start": 4,
+      "end": 14,
+      "before": "莉娅，不要停，继续！",
+      "after": "Lia, don't stop. Keep going!"
+    },
+    {
+      "id": "V00704",
+      "location": "word/document.xml#p00704",
+      "start": 5,
+      "end": 15,
+      "before": "三十倍……四十倍……",
+      "after": "Thirty times... forty times..."
+    },
+    {
+      "id": "V00706",
+      "location": "word/document.xml#p00706",
+      "start": 9,
+      "end": 14,
+      "before": "五十倍了！",
+      "after": "Fifty times!"
+    },
+    {
+      "id": "V00711",
+      "location": "word/document.xml#p00711",
+      "start": 4,
+      "end": 16,
+      "before": "不行……我快控制不住了！",
+      "after": "No... I can't hold it much longer!"
+    },
+    {
+      "id": "V00713",
+      "location": "word/document.xml#p00713",
+      "start": 4,
+      "end": 7,
+      "before": "老师！",
+      "after": "Ms. Grey!"
+    },
+    {
+      "id": "V00716",
+      "location": "word/document.xml#p00716",
+      "start": 4,
+      "end": 18,
+      "before": "你们退后！我要把它发射出去！",
+      "after": "Get back! I'm going to fire it!"
+    }
+  ],
+  "voices": [
+    {
+      "id": "V00370",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00370:5-16"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Ms. Grey! I can't hold it much longer!"
+    },
+    {
+      "id": "V00379",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00379:4-10"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Don't panic. Hold steady!"
+    },
+    {
+      "id": "V00381",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00381:4-18"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Claire, keep it pointed the same way for now. Listen to me."
+    },
+    {
+      "id": "V00387",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00387:4-23"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "There's no one over there. Fire it into the middle of that clearing!"
+    },
+    {
+      "id": "V00392",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00392:5-9"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Aah!"
+    },
+    {
+      "id": "V00402",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00402:4-7"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Get down!"
+    },
+    {
+      "id": "V00412",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00412:5-20"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "All I cast... was an ordinary fireball."
+    },
+    {
+      "id": "V00414",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00414:4-18"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Lia, did you make it bigger just now?"
+    },
+    {
+      "id": "V00422",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00422:5-13"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "What's wrong, Lia?"
+    },
+    {
+      "id": "V00425",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00425:4-20"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I don't know... I don't know what happened."
+    },
+    {
+      "id": "V00429",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00429:4-18"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I was trying to make it smaller..."
+    },
+    {
+      "id": "V00431",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00431:4-17"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I didn't know it would turn into that..."
+    },
+    {
+      "id": "V00438",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00438:5-13"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Are you hurt anywhere?"
+    },
+    {
+      "id": "V00440",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00440:4-16"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I almost hurt you..."
+    },
+    {
+      "id": "V00442",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00442:5-17"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "I'm not blaming you. I'm worried about you."
+    },
+    {
+      "id": "V00446",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00446:4-20"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "You don't have to explain right now. Let's get you feeling calm first."
+    },
+    {
+      "id": "V00448",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00448:4-13"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Look at me. Breathe slowly."
+    },
+    {
+      "id": "V00455",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00455:5-12"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Are you okay, Lia?"
+    },
+    {
+      "id": "V00459",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00459:4-15"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Just tell me what you remember."
+    },
+    {
+      "id": "V00462",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00462:7-18"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I think... I got distracted."
+    },
+    {
+      "id": "V00471",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00471:4-16"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "What were you thinking about when you got distracted?"
+    },
+    {
+      "id": "V00473",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00473:4-39"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I was thinking... she can still use magic. I didn't make her magical power disappear. Maybe I really can help Claire."
+    },
+    {
+      "id": "V00476",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00476:4-12"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "I just looked at her for a second."
+    },
+    {
+      "id": "V00478",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00478:4-23"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Then she called out to me, and that was when I noticed how big the fireball had gotten."
+    },
+    {
+      "id": "V00480",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00480:4-19"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "But I wasn't thinking about making the fireball smaller anymore."
+    },
+    {
+      "id": "V00484",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00484:5-21"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "I wasn't using any more magical power. I kept it the same as before."
+    },
+    {
+      "id": "V00486",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00486:5-21"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "But it suddenly got stronger. That's why I almost lost control of it."
+    },
+    {
+      "id": "V00490",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00490:4-30"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "It looks like you may be able to do more than make magic smaller. You can make it bigger, too."
+    },
+    {
+      "id": "V00492",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00492:4-34"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Your ability was still affecting the fireball when you got distracted. That may have been when your control slipped."
+    },
+    {
+      "id": "V00494",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00494:4-22"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "But I really don't know how I made it bigger."
+    },
+    {
+      "id": "V00497",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00497:4-22"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Then let's write that down for now. We can take our time figuring out why later."
+    },
+    {
+      "id": "V00501",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00501:4-19"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Rest for today. We'll look for a way tomorrow."
+    },
+    {
+      "id": "V00505",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00505:5-13"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "We'll do it together again tomorrow."
+    },
+    {
+      "id": "V00510",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00510:4-6"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Okay."
+    },
+    {
+      "id": "V00518",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00518:31-56"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "Claire, I hear you chose that girl who scored zero on the magic test as your partner?"
+    },
+    {
+      "id": "V00519",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00519:5-11"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Yes, Father."
+    },
+    {
+      "id": "V00521",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00521:19-62"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "You're an Ashford, and you've inherited our family's Eye of Observation. Why would you team up with a girl who can't even use magic?"
+    },
+    {
+      "id": "V00523",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00523:5-21"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "But Father, Lia isn't what you think she is."
+    },
+    {
+      "id": "V00524",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00524:5-46"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "Whatever she's like, she's a student who scored zero on the magic test. You're one of this family's heirs. What will people think?"
+    },
+    {
+      "id": "V00526",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00526:5-17"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "She saved me, and I believe in her."
+    },
+    {
+      "id": "V00528",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00528:5-20"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "Enough! I order you to choose a different partner tomorrow."
+    },
+    {
+      "id": "V00529",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00529:5-16"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "But I already promised Lia."
+    },
+    {
+      "id": "V00532",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00532:9-27"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "Claire! You'd defy me for that zero-score girl?"
+    },
+    {
+      "id": "V00534",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00534:5-25"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Father, I've made up my mind! I'm teaming up with Lia!"
+    },
+    {
+      "id": "V00535",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00535:5-21"
+      ],
+      "speaker": "艾德蒙",
+      "kind": "同期对白",
+      "text": "Then don't expect me to fix things for you if something goes wrong!"
+    },
+    {
+      "id": "V00537",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00537:5-10"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "I won't!"
+    },
+    {
+      "id": "V00543",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00543:4-24"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Headmaster, we've made a new discovery about Lia's ability."
+    },
+    {
+      "id": "V00545",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00545:4-9"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "What have you discovered?"
+    },
+    {
+      "id": "V00546",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00546:4-32"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Lia doesn't make other people's magic fail or disappear. She can make it smaller."
+    },
+    {
+      "id": "V00548",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00548:4-7"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Smaller?"
+    },
+    {
+      "id": "V00549",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00549:4-57"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Yes. She can shrink magic until ordinary people can't see it with the naked eye. That's why everyone, including Lia herself, thought it had disappeared. But it's actually still there."
+    },
+    {
+      "id": "V00553",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00553:4-21"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "But we discovered something else today, too."
+    },
+    {
+      "id": "V00555",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00555:4-8"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "What is it?"
+    },
+    {
+      "id": "V00556",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00556:4-28"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "It seems Lia can do more than make magic smaller... She can make it bigger, too."
+    },
+    {
+      "id": "V00558",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00558:4-17"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "What?! She can make magic bigger, too?"
+    },
+    {
+      "id": "V00559",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00559:4-36"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Yes. During training today, she accidentally made an ordinary fireball Claire had cast ten times its original size."
+    },
+    {
+      "id": "V00560",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00560:4-8"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Ten times?!"
+    },
+    {
+      "id": "V00561",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00561:4-38"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "In the end, we had no choice but to fire it into a clearing. It had ten times the power, too. Fortunately, no one was hurt."
+    },
+    {
+      "id": "V00566",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00566:4-18"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Grey, don't tell anyone else about this for now."
+    },
+    {
+      "id": "V00567",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00567:4-7"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Headmaster?"
+    },
+    {
+      "id": "V00568",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00568:4-33"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "We still don't fully understand Lia's ability. If word gets out now, it'll only cause more trouble."
+    },
+    {
+      "id": "V00570",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00570:4-34"
+      ],
+      "speaker": "校长",
+      "kind": "同期对白",
+      "text": "Keep observing her. See just how far her ability can go. But make sure you stay safe."
+    },
+    {
+      "id": "V00571",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00571:4-10"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Understood, Headmaster."
+    },
+    {
+      "id": "V00583",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00583:5-14"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "Why is she still sitting here?"
+    },
+    {
+      "id": "V00584",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00584:4-22"
+      ],
+      "speaker": "薇拉",
+      "kind": "同期对白",
+      "text": "Who knows? She can't even find a sponsor, anyway."
+    },
+    {
+      "id": "V00589",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00589:5-27"
+      ],
+      "speaker": "维克托",
+      "kind": "同期对白",
+      "text": "Claire, you're not really still going to team up with that zero-score girl, are you?"
+    },
+    {
+      "id": "V00591",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00591:4-30"
+      ],
+      "speaker": "薇拉",
+      "kind": "同期对白",
+      "text": "You're an Ashford. Aren't you afraid you'll embarrass your family by teaming up with her?"
+    },
+    {
+      "id": "V00596",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00596:5-12"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Good morning, Lia."
+    },
+    {
+      "id": "V00598",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00598:4-12"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Good morning, Claire."
+    },
+    {
+      "id": "V00605",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00605:4-13"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Claire, what's wrong?"
+    },
+    {
+      "id": "V00607",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00607:5-11"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Huh? What's wrong?"
+    },
+    {
+      "id": "V00608",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00608:4-23"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "You look like something's on your mind. Did something happen?"
+    },
+    {
+      "id": "V00611",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00611:5-13"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "It's nothing. Don't worry."
+    },
+    {
+      "id": "V00614",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00614:4-18"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Then... are we still practicing together today?"
+    },
+    {
+      "id": "V00616",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00616:5-9"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Of course."
+    },
+    {
+      "id": "V00617",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00617:4-8"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Really?"
+    },
+    {
+      "id": "V00619",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00619:5-22"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Didn't we already agree to be partners?"
+    },
+    {
+      "id": "V00621",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00621:4-6"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Yeah!"
+    },
+    {
+      "id": "V00629",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00629:4-24"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "That fireball was too dangerous last time. Today we'll use a different spell."
+    },
+    {
+      "id": "V00631",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00631:4-25"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "This time, I'll cast and control the magic. Claire will observe."
+    },
+    {
+      "id": "V00635",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00635:4-49"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "This is the most basic Rock Bolt spell. Lia, try to remember how you made the fireball bigger last time. This time, our goal is to make it bigger."
+    },
+    {
+      "id": "V00637",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00637:4-10"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Okay, Ms. Grey."
+    },
+    {
+      "id": "V00645",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00645:5-11"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "It got smaller again."
+    },
+    {
+      "id": "V00647",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00647:4-12"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Why did it get smaller again..."
+    },
+    {
+      "id": "V00650",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00650:4-13"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "It's all right. Try again."
+    },
+    {
+      "id": "V00655",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00655:4-20"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Ms. Grey, I'm trying so hard to remember..."
+    },
+    {
+      "id": "V00656",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00656:4-33"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Don't rush. You did it without meaning to before. We still need to take our time figuring out why it happened."
+    },
+    {
+      "id": "V00662",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00662:4-14"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Ms. Grey, I'd like to try again."
+    },
+    {
+      "id": "V00664",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00664:4-6"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "All right."
+    },
+    {
+      "id": "V00669",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00669:0-46"
+      ],
+      "speaker": "莉娅",
+      "kind": "内心独白",
+      "text": "Since it happened before because I wanted to help Claire practice her magic, this time I'll try helping Ms. Grey practice hers and make her rock bolt stronger."
+    },
+    {
+      "id": "V00674",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00674:9-20"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Ms. Grey! It's really getting bigger this time!"
+    },
+    {
+      "id": "V00683",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00683:5-9"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Ten times!"
+    },
+    {
+      "id": "V00685",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00685:4-13"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "It really worked..."
+    },
+    {
+      "id": "V00689",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00689:5-10"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Twenty times!"
+    },
+    {
+      "id": "V00693",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00693:5-14"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Ms. Grey, your hand is shaking!"
+    },
+    {
+      "id": "V00695",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00695:4-11"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "I can still hold it."
+    },
+    {
+      "id": "V00697",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00697:4-14"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Lia, don't stop. Keep going!"
+    },
+    {
+      "id": "V00704",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00704:5-15"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Thirty times... forty times..."
+    },
+    {
+      "id": "V00706",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00706:9-14"
+      ],
+      "speaker": "克莱尔",
+      "kind": "同期对白",
+      "text": "Fifty times!"
+    },
+    {
+      "id": "V00711",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00711:4-16"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "No... I can't hold it much longer!"
+    },
+    {
+      "id": "V00713",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00713:4-7"
+      ],
+      "speaker": "莉娅",
+      "kind": "同期对白",
+      "text": "Ms. Grey!"
+    },
+    {
+      "id": "V00716",
+      "origin": "original",
+      "source_locations": [
+        "word/document.xml#p00716:4-18"
+      ],
+      "speaker": "格蕾",
+      "kind": "同期对白",
+      "text": "Get back! I'm going to fire it!"
+    }
+  ],
+  "review": {
+    "semantic_review": true,
+    "scope_review": true,
+    "continuity_review": true,
+    "evidence": [
+      "完整读取原稿p00000–p01109及阶段一指令。",
+      "逐条连读本范围全部对白，核对否定、猜测、倍数、因果、父女称呼及说话人。",
+      "p00518与p00521仅替换动作描述内引号中的实际话音。",
+      "p00668明确以专心想着引出p00669，后者按莉娅内心独白翻译；p00659–660仅回忆描写不作旁白。",
+      "p00462和p00556等不确定措辞保留，十倍及五十倍未作体积单位推算。"
+    ],
+    "issues": []
+  }
+}

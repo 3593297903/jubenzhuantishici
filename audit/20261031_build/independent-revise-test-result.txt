@@ -1,0 +1,6 @@
+test_revise_backs_up_artifacts_and_invalidates_dependents (test_workflow_io.FileBehavior.test_revise_backs_up_artifacts_and_invalidates_dependents) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.565s
+
+OK

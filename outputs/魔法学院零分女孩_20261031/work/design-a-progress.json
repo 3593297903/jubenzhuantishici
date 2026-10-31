@@ -1,0 +1,14 @@
+{
+  "completed_ranges": [
+    "原第01–03集p00000–p00100"
+  ],
+  "reviewed_ranges": [
+    "原第01–03集p00000–p00100"
+  ],
+  "next_start": "原第04集p00102",
+  "content_files": [
+    "work/design-a.py",
+    "work/design-a.json"
+  ],
+  "issues": []
+}

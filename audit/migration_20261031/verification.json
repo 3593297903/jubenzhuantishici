@@ -1,0 +1,32 @@
+{
+  "release": "2026.10.31-portable.1",
+  "validated_code_commit": "71d7312f1199a3909bd34057721eabd79a4d76a4",
+  "repository": "https://github.com/3593297903/jubenzhuantishici",
+  "clean_remote_clone": "passed",
+  "behavior_tests": 15,
+  "sample_complete_stages": [
+    1,
+    2,
+    3
+  ],
+  "sample_seconds_estimate": 84,
+  "seven_resources_hash_equal": true,
+  "isolated_install_from_clone": "passed; all 13 file hashes equal",
+  "local_global_skill_synced": true,
+  "other_old_skills_unchanged": true,
+  "platform_ci": {
+    "Windows": "success",
+    "macOS": "success",
+    "Linux": "success",
+    "url": "https://github.com/3593297903/jubenzhuantishici/actions/runs/41173396623"
+  },
+  "ported_changes": [
+    "current-user/CODEX_HOME installation",
+    "explicit dependency requirements",
+    "portable verification without original desktop",
+    "legacy Windows relative paths on other platforms",
+    "release byte hashes and Git newline preservation"
+  ],
+  "scope": "Complete project snapshot includes source/resources/audit/examples and outputs as of commit. Active outputs may continue to change locally; upload does not run or complete their generation.",
+  "render_and_media": "No new full-drama, voice or video generation. Original missing DOCX renderer limitation still applies."
+}

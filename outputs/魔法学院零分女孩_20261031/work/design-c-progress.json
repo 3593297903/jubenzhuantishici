@@ -1,0 +1,14 @@
+{
+  "completed_ranges": [
+    "原E09–E11 p00323–p00414"
+  ],
+  "reviewed_ranges": [
+    "原E09–E11 p00323–p00414"
+  ],
+  "next_start": "原E12 p00415",
+  "content_files": [
+    "work/design-c.py",
+    "work/design-c.json"
+  ],
+  "issues": []
+}

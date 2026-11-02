@@ -5,8 +5,10 @@ Requires the environment's bundled Python with lxml and python-docx.
 """
 from __future__ import annotations
 import argparse
+from contextlib import contextmanager
 from copy import deepcopy
 from datetime import datetime, timezone
+from functools import wraps
 import hashlib
 import json
 import math
@@ -16,6 +18,8 @@ import re
 import shutil
 import sys
 import tempfile
+import threading
+import uuid
 import zipfile
 from lxml import etree as ET
 
@@ -252,56 +256,329 @@ def run_file(run, relative):
     require(result.is_relative_to(root),'Run file path escapes task directory')
     return result
 def state_path(run): return Path(run)/'work/state.json'
-def save_state(run, state):
-    state['updated_at']=now(); state['revision']=state.get('revision',0)+1
-    snapshots=Path(run)/'work/history'; snapshots.mkdir(parents=True,exist_ok=True)
-    new_json(snapshots/f"state-{state['revision']:05d}.json",state)
-    atomic_json(state_path(run),state)
+
+_STATE_LOCKS = {}
+_STATE_THREADS = threading.local()
+
+class _State(dict):
+    """A JSON dict carrying a non-serialized optimistic-write lease."""
+    def __init__(self, value, base_sha, recovered=None):
+        super().__init__(value); self.base_sha=base_sha; self.recovered=recovered
+
+@contextmanager
+def _run_lock(run):
+    root=Path(run).resolve(); key=os.path.normcase(str(root))
+    require(root.is_dir(),'Task directory does not exist')
+    lock=_STATE_LOCKS.setdefault(key,threading.RLock())
+    require(lock.acquire(blocking=False),'Task state is busy; retry after the other operation finishes')
+    active=getattr(_STATE_THREADS,'active',set()); handle=None; held=False
+    try:
+        if key not in active:
+            (root/'work').mkdir(parents=True,exist_ok=True)
+            handle=(root/'work/state.lock').open('a+b'); handle.seek(0,os.SEEK_END)
+            if handle.tell()==0: handle.write(b'\0'); handle.flush()
+            handle.seek(0)
+            try:
+                if os.name=='nt':
+                    import msvcrt
+                    msvcrt.locking(handle.fileno(),msvcrt.LK_NBLCK,1)
+                else:
+                    import fcntl
+                    fcntl.flock(handle.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
+            except OSError as error:
+                raise ValueError('Task state is busy; another process holds its lock') from error
+            held=True; active.add(key); _STATE_THREADS.active=active
+        yield
+    finally:
+        if held:
+            active.remove(key); handle.seek(0)
+            if os.name=='nt':
+                import msvcrt
+                msvcrt.locking(handle.fileno(),msvcrt.LK_UNLCK,1)
+            else:
+                import fcntl
+                fcntl.flock(handle.fileno(),fcntl.LOCK_UN)
+        if handle is not None: handle.close()
+        lock.release()
+
+def _locked(function):
+    @wraps(function)
+    def call(run,*args,**kwargs):
+        with _run_lock(run): return function(run,*args,**kwargs)
+    return call
+
+def _json_bytes(value): return (json.dumps(value,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
+def _state_payload(value):
+    return {k:v for k,v in value.items() if k not in ('revision','updated_at','checkpoint_changes','recovery_status')}
+
+def _write_history(path, candidate):
+    """Publish a complete snapshot exclusively; never replace historical bytes."""
+    path=Path(path)
+    if path.exists():
+        require(load(path)==candidate,'History conflict: '+str(path)); return
+    path.parent.mkdir(parents=True,exist_ok=True)
+    fd,tmp=tempfile.mkstemp(dir=path.parent,prefix='.history-',suffix='.json')
+    try:
+        with os.fdopen(fd,'wb') as handle:
+            handle.write(_json_bytes(candidate)); handle.flush(); os.fsync(handle.fileno())
+        try: os.link(tmp,path)
+        except FileExistsError: require(load(path)==candidate,'History conflict: '+str(path))
+    finally:
+        if Path(tmp).exists(): Path(tmp).unlink()
+
+def _progress_files(run, progress):
+    """Locate current draft bytes and verifiable saved checkpoint bytes."""
+    result={}
+    for index,relative in enumerate(progress.get('content_files',[])):
+        source=run_file(run,relative); expected=progress.get('sha256',{}).get(relative); valid=False
+        if source.is_file():
+            actual=sha(source); result[source.relative_to(Path(run).resolve()).as_posix()]=actual
+            valid=expected is None or expected==actual
+        if progress.get('snapshot'):
+            snapshot=run_file(run,progress['snapshot'])/f'{index:03d}-{source.name}'
+            if snapshot.is_file():
+                actual=sha(snapshot)
+                require(expected is None or actual==expected,'Progress snapshot hash mismatch: '+relative)
+                result[snapshot.relative_to(Path(run).resolve()).as_posix()]=actual; valid=True
+        require(valid,'Progress content/snapshot missing or changed: '+relative)
+    return result
+
+def _state_dependencies(run, state):
+    result={state['input']['copy']:state['input']['sha256']}
+    for item in state.get('stages',{}).values():
+        if item.get('status')=='complete': result.update(item['artifacts'])
+    for progress in state.get('progress',{}).values(): result.update(_progress_files(run,progress))
+    return result
+
+def _check_dependencies(run, record):
+    # Equal resource bytes preserve the previously parsed documents; recovery need not parse them again.
+    materials=load(PACKAGE/'references/resources.json')['materials']; fingerprints=[]
+    require(len(materials)==7,'Pending state materials are incomplete')
+    for material in materials:
+        path=(PACKAGE/material['path']).resolve()
+        require(path.is_relative_to(PACKAGE) and path.is_file(),'Pending resource path missing or outside package')
+        actual=sha(path)
+        require(actual==material['package_sha256'],'Pending resource version changed: '+material['path'])
+        fingerprints.append({'role':material['role'],'path':material['path'],'sha256':actual})
+    require(fingerprints==record['candidate']['resources'],'Pending state materials changed; preserve the pending record')
+    for relative,expected in record['dependencies'].items():
+        path=run_file(run,relative)
+        require(path.is_file() and sha(path)==expected,'Pending dependency missing or changed: '+relative)
+
+def _archive_file(run, operation):
+    source=run_file(run,operation['source']); target=run_file(run,operation['target'])
+    if target.exists():
+        require(target.is_file() and sha(target)==operation['sha256'],'Archive conflict: '+operation['target']); return
+    require(source.is_file() and sha(source)==operation['sha256'],'Archive source missing or changed: '+operation['source'])
+    target.parent.mkdir(parents=True,exist_ok=True)
+    fd,tmp=tempfile.mkstemp(dir=target.parent,prefix='.archive-')
+    try:
+        shutil.copy2(source,tmp)
+        require(sha(tmp)==operation['sha256'],'Archive copy hash mismatch: '+operation['source'])
+        os.fsync(fd)
+        try: os.link(tmp,target)
+        except FileExistsError: require(sha(target)==operation['sha256'],'Archive conflict: '+operation['target'])
+    finally:
+        os.close(fd)
+        if Path(tmp).exists(): Path(tmp).unlink()
+
+def _validate_pending(run, record):
+    require(record.get('schema')==1 and re.fullmatch(r'[0-9a-f]{32}',record.get('operation_id','')),'Invalid pending operation id/schema')
+    candidate=record['candidate']; revision=candidate['revision']; before=record['before']
+    require(before is not None or record['operation']=='init','A missing old state requires an initialization record')
+    require(revision==(before['revision']+1 if before else 1),'Invalid pending state revision')
+    require(record['candidate_sha256']==hashlib.sha256(_json_bytes(candidate)).hexdigest(),'Pending candidate hash mismatch')
+    require(record['history']==f'work/history/state-{revision:05d}.json','Invalid pending history location')
+    run_file(run,record['history'])
+    for relative in record['dependencies']: run_file(run,relative)
+    archive=record.get('archive'); operations=record.get('file_ops',[])
+    require(not operations or (record['operation']=='revise' and archive),'Invalid pending archive operation')
+    if archive:
+        root=run_file(run,archive['directory'])
+        require(root.is_relative_to(run_file(run,'work/versions')),'Archive escapes work/versions')
+        for op in operations:
+            source=run_file(run,op['source']); target=run_file(run,op['target'])
+            require(target.is_relative_to(root),'Archive target escapes its directory')
+            if op['remove']:
+                allowed={NAMES[s]+ext for s in range(archive['stage'],4) for ext in ('.docx','.txt')}
+                require(source.parent==run_file(run,'deliverables') and source.name in allowed,'Invalid archive cleanup source')
+
+def _finish_pending(run, record):
+    """Replay the frozen journal before ordinary completed-artifact checks."""
+    _validate_pending(run,record)
+    pending=run_file(run,'work/pending-state.json'); pending_hash=sha(pending)
+    path=state_path(run); actual=sha(path) if path.exists() else None
+    old_hash=record['before']['sha256'] if record['before'] else None
+    published=actual==record['candidate_sha256']
+    require(published or actual==old_hash,'Pending state conflict: current state is neither recorded old nor candidate state')
+    history=run_file(run,record['history'])
+    if history.exists(): require(load(history)==record['candidate'],'History conflict: '+record['history'])
+    _check_dependencies(run,record)
+    if not published:
+        for operation in record.get('file_ops',[]): _archive_file(run,operation)
+    # A published state proves cleanup already ran: never delete a later draft on retry.
+    for operation in record.get('file_ops',[]):
+        target=run_file(run,operation['target'])
+        require(target.is_file() and sha(target)==operation['sha256'],'Archive missing or changed: '+operation['target'])
+    if record.get('archive'):
+        archive=record['archive']; manifest=run_file(run,archive['directory'])/'manifest.json'
+        _write_history(manifest,{'operation_id':record['operation_id'],'stage':archive['stage'],'reason':archive['reason'],
+                                'before':record['before'],'candidate_sha256':record['candidate_sha256'],'files':record['file_ops']})
+    if not published:
+        for operation in record.get('file_ops',[]):
+            source=run_file(run,operation['source'])
+            if operation['remove'] and source.exists():
+                require(sha(path)==old_hash,'Pending state conflict before archive cleanup')
+                require(source.is_file() and sha(source)==operation['sha256'],'Archive source changed before cleanup: '+operation['source'])
+                source.unlink()
+        _check_dependencies(run,record)
+    _write_history(run_file(run,record['history']),record['candidate'])
+    if not published:
+        require((sha(path) if path.exists() else None)==old_hash,'Pending state conflict before current replacement')
+        atomic_json(path,record['candidate'])
+    require(sha(path)==record['candidate_sha256'],'Current state did not match the committed candidate')
+    require(sha(pending)==pending_hash,'Pending record changed during recovery')
+    pending.unlink()
+    return record
+
+def _legacy_candidate(run, old, candidate):
+    """Prove a narrow legacy transition, rather than trust a higher revision."""
+    require(candidate.get('input')==old.get('input') and candidate.get('resources')==old.get('resources'),'Legacy orphan input/material identity differs')
+    a=_state_payload(old); b=_state_payload(candidate)
+    changed={key for key in set(a)|set(b) if a.get(key)!=b.get(key)}
+    if changed<={'issues'}: return
+    if changed=={'reads'}:
+        old_reads=old.get('reads',{}); new_reads=candidate.get('reads',{})
+        keys=[key for key in set(old_reads)|set(new_reads) if old_reads.get(key,[])!=new_reads.get(key,[])]
+        require(len(keys)==1,'Legacy orphan has ambiguous reading changes')
+        key=keys[0]; previous=old_reads.get(key,[]); receipts=new_reads.get(key,[])
+        require(len(receipts)==len(previous)+1 and receipts[:-1]==previous,'Legacy orphan is not one appended reading receipt')
+        receipt=receipts[-1]; source=upstream(run,old,int(key)); data=inspect(source)
+        require(receipt['source_sha256']==data['sha256'] and 1<=receipt['start']<=receipt['end']<=len(data['records']),'Legacy orphan reading source/range invalid')
+        require(receipt['chunk_sha256']==digest(data['records'][receipt['start']-1:receipt['end']]),'Legacy orphan reading hash invalid')
+        return
+    if changed=={'progress'}:
+        previous=old.get('progress',{}); progress=candidate.get('progress',{})
+        keys=[key for key in set(previous)|set(progress) if previous.get(key)!=progress.get(key)]
+        require(len(keys)==1 and keys[0] in progress,'Legacy orphan has ambiguous progress changes')
+        saved=progress[keys[0]]
+        require(saved.get('content_files') and saved.get('snapshot') and saved.get('sha256'),'Legacy orphan lacks checkpoint evidence')
+        _progress_files(run,saved); return
+    raise ValueError('Legacy orphan lacks a verifiable operation/source relationship for fields '+', '.join(sorted(changed))+'; pending operation/commit or archive evidence is missing; preserve history for inspection')
+
+def _recover_state(run):
+    pending=run_file(run,'work/pending-state.json'); recovered=None
+    if pending.exists(): recovered=_finish_pending(run,load(pending))
+    path=state_path(run)
+    require(path.is_file(),'State missing; a complete pending initialization record and input copy are required')
+    state=load(path)
+    future=sorted((int(match.group(1)),p) for p in (Path(run)/'work/history').glob('state-*.json')
+                  if (match:=re.fullmatch(r'state-(\d+)\.json',p.name)) and int(match.group(1))>state['revision'])
+    for revision,history in future:
+        require(revision==state['revision']+1,'Legacy orphan history has a revision gap; no state was skipped')
+        parent=run_file(run,f"work/history/state-{state['revision']:05d}.json")
+        require(parent.is_file() and load(parent)==state,'Legacy orphan lacks matching predecessor history')
+        candidate=load(history)
+        require(candidate.get('revision')==revision,'Legacy orphan revision/content mismatch')
+        _legacy_candidate(run,state,candidate)
+        record=_pending_record(run,state,candidate,'legacy-recovery')
+        atomic_json(pending,record); recovered=_finish_pending(run,record); state=load(path)
+    return _State(state,sha(path),recovered)
+
+def _pending_record(run, old, candidate, operation, file_ops=None, archive=None):
+    return {'schema':1,'operation_id':uuid.uuid4().hex,'operation':operation,
+            'before':{'revision':old['revision'],'sha256':sha(state_path(run))} if old is not None else None,
+            'candidate':candidate,'candidate_sha256':hashlib.sha256(_json_bytes(candidate)).hexdigest(),
+            'history':f"work/history/state-{candidate['revision']:05d}.json",'dependencies':_state_dependencies(run,candidate),
+            'file_ops':file_ops or [],'archive':archive}
+
+@_locked
+def save_state(run, state, *, operation='save', file_ops=None, archive=None):
+    pending=run_file(run,'work/pending-state.json')
+    old=_recover_state(run) if state_path(run).exists() or pending.exists() else None
+    if old is not None and old.recovered and _state_payload(state)==_state_payload(old):
+        state.clear(); state.update(deepcopy(dict(old)))
+        if isinstance(state,_State): state.base_sha=old.base_sha
+        return
+    if old is not None:
+        require(state.get('revision',0)==old['revision'],'Stale state revision; reload before saving')
+        require(getattr(state,'base_sha',old.base_sha)==old.base_sha,'Stale state hash; another operation changed it')
+    else:
+        require(operation=='init','Only a recorded initialization may create the first state')
+        require(not list((Path(run)/'work/history').glob('state-*.json')),'Initialization has orphan history but no pending record')
+    candidate=deepcopy(dict(state)); candidate.pop('recovery_status',None); candidate.pop('checkpoint_changes',None)
+    candidate['updated_at']=now(); candidate['revision']=(old['revision'] if old else 0)+1
+    record=_pending_record(run,old,candidate,operation,file_ops,archive)
+    _validate_pending(run,record); _check_dependencies(run,record)
+    require(not pending.exists(),'An unfinished pending state must be recovered first')
+    atomic_json(pending,record)
+    _finish_pending(run,record)
+    state.clear(); state.update(deepcopy(candidate))
+    if isinstance(state,_State): state.base_sha=sha(state_path(run))
+@_locked
 def current(run):
-    state=load(state_path(run)); run=Path(run)
+    state=_recover_state(run); run=Path(run)
     require(sha(run_file(run,state['input']['copy']))==state['input']['sha256'],'Input copy changed; start a new batch')
     require(resources()==state['resources'],'Materials changed; revise from affected stage or start a new batch')
     for key,item in state['stages'].items():
         if item['status']=='complete':
             for f,h in item['artifacts'].items(): require(sha(run_file(run,f))==h,'Completed artifact changed: '+f)
-    state['checkpoint_changes']=[rel for progress in state['progress'].values()
+    state['checkpoint_changes']=[rel for progress in state.get('progress',{}).values()
         for rel,h in progress.get('sha256',{}).items() if not run_file(run,rel).is_file() or sha(run_file(run,rel))!=h]
+    if state.get('revisions'):
+        revision=state['revisions'][-1]; progress=state.get('progress',{}).get(str(state['stage']))
+        needs_relocation=progress is None and str(state['stage']) not in state['stages']
+        state['recovery_status']={'stage':state['stage'],'reason':revision['reason'],'archive':revision['backup'],
+            'needs_relocation':needs_relocation,'next_start':progress.get('next_start') if progress else None,
+            'message':'按回修原因重新定位；尚无新的有效checkpoint' if needs_relocation else '按当前有效状态继续'}
     return state
 def initialize(source,run):
     source=Path(source).resolve(); run=Path(run).resolve()
     require(source.is_file(),'Input missing')
     inspect(source)
-    require(not run.exists(),'Run directory exists; use status to resume')
+    if run.exists():
+        require(run_file(run,'work/pending-state.json').is_file(),'Run directory exists; use status to resume')
+        with _run_lock(run):
+            if run_file(run,'work/pending-state.json').exists():
+                recovered=_recover_state(run)
+                if recovered.recovered['operation']=='init' and recovered['input']['sha256']==sha(source): return recovered
+        raise ValueError('Run directory exists; use status to resume')
     bound=resources()
-    for sub in ['input','work','deliverables','notes']: (run/sub).mkdir(parents=True,exist_ok=True)
-    target=run/'input'/source.name; shutil.copy2(source,target)
-    state={'schema':1,'created_at':now(),'revision':0,'input':{'source':str(source),'copy':target.relative_to(run).as_posix(),'sha256':sha(target)},
-           'resources':bound,'stage':1,'reads':{},'progress':{},'stages':{},'issues':[]}
-    save_state(run,state); return state
+    try: run.mkdir(parents=True,exist_ok=False)
+    except FileExistsError as error: raise ValueError('Run directory exists; use status to resume') from error
+    with _run_lock(run):
+        for sub in ['input','work','deliverables','notes']: (run/sub).mkdir(parents=True,exist_ok=True)
+        target=run/'input'/source.name; shutil.copy2(source,target)
+        state={'schema':1,'created_at':now(),'revision':0,'input':{'source':str(source),'copy':target.relative_to(run).as_posix(),'sha256':sha(target)},
+               'resources':bound,'stage':1,'reads':{},'progress':{},'stages':{},'issues':[]}
+        save_state(run,state,operation='init'); return state
 def upstream(run,state,stage):
     require(stage in (1,2,3),'Bad stage')
     if stage==1: return run_file(run,state['input']['copy'])
     prior=state['stages'].get(str(stage-1),{})
     require(prior.get('status')=='complete','Previous COMPLETE stage is required')
     return Path(run)/'deliverables'/(NAMES[stage-1]+'.txt')
+@_locked
 def read_chunk(run,stage,start,count):
     state=current(run); source=upstream(run,state,stage); data=inspect(source)
     require(start>=1 and count>0 and start<=len(data['records']),'Bad read range')
     end=min(len(data['records']),start+count-1); chunk=data['records'][start-1:end]
     return {'source_sha256':data['sha256'],'start':start,'end':end,'total':len(data['records']),
             'chunk_sha256':digest(chunk),'records':chunk}
+@_locked
 def acknowledge(run,stage,start,end,chunk_sha,note):
     state=current(run); data=read_chunk(run,stage,start,end-start+1)
     require(data['end']==end and data['chunk_sha256']==chunk_sha,'Read receipt mismatch')
     require(note.strip(),'Reading note required')
     receipt={k:v for k,v in data.items() if k!='records'}; receipt.update({'note':note,'acknowledged_at':now()})
-    state['reads'].setdefault(str(stage),[]).append(receipt); save_state(run,state); return receipt
+    state['reads'].setdefault(str(stage),[]).append(receipt); save_state(run,state,operation='ack-read'); return receipt
 def fully_read(run,state,stage):
     data=inspect(upstream(run,state,stage)); seen=set()
     for r in state['reads'].get(str(stage),[]):
         if r['source_sha256']==data['sha256']: seen.update(range(r['start'],r['end']+1))
     require(seen==set(range(1,len(data['records'])+1)),'Full upstream reading is not acknowledged')
     return data['sha256']
+@_locked
 def checkpoint(run,stage,progress_file):
     state=current(run); progress=load(progress_file)
     for k in ['completed_ranges','reviewed_ranges','next_start','content_files','issues']:
@@ -314,8 +591,9 @@ def checkpoint(run,stage,progress_file):
     dest=Path(run)/'work/checkpoints'/f'{stage}-{datetime.now().strftime("%Y%m%d%H%M%S%f")}'
     dest.mkdir(parents=True)
     for i,rel in enumerate(hashes): shutil.copy2(run_file(run,rel),dest/f'{i:03d}-{run_file(run,rel).name}')
-    progress['sha256']=hashes; progress['snapshot']=dest.relative_to(run).as_posix(); state['progress'][str(stage)]=progress
-    save_state(run,state); return progress
+    progress['sha256']=hashes; progress['snapshot']=dest.relative_to(run).as_posix(); state.setdefault('progress',{})[str(stage)]=progress
+    save_state(run,state,operation='checkpoint'); return progress
+@_locked
 def commit(run,stage,review_path):
     state=current(run); require(str(stage) not in state['stages'] or state['stages'][str(stage)]['status']!='complete','Stage already complete; use revise')
     source_hash=fully_read(run,state,stage); review=load(review_path)
@@ -380,29 +658,51 @@ def commit(run,stage,review_path):
     review_copy=Path(run)/'work/reviews'/f'{stage}-{datetime.now().strftime("%Y%m%d%H%M%S%f")}.json'
     new_json(review_copy,review); artifacts[review_copy.relative_to(run).as_posix()]=sha(review_copy)
     state['stages'][str(stage)]={'status':'complete','upstream_sha256':source_hash,'artifacts':artifacts,'checks':result,'completed_at':now()}
-    state['stage']=min(stage+1,3); save_state(run,state); return state['stages'][str(stage)]
+    state['stage']=min(stage+1,3); save_state(run,state,operation='commit'); return state['stages'][str(stage)]
+@_locked
 def revise(run,stage,reason):
     # No recursive deletion, all previous files retained in a local version.
-    state=load(state_path(run)); require(reason.strip(),'Revision reason required')
+    state=_recover_state(run); require(reason.strip(),'Revision reason required')
+    require(stage in (1,2,3),'Bad revision stage')
+    if state.recovered and state.recovered['operation']=='revise':
+        previous=state.recovered['archive']
+        if previous['stage']==stage and previous['reason']==reason: return state
     bound=resources()
     old={m['role']:m['sha256'] for m in state['resources']}
     affected=[(1 if m['role']=='stage1_instruction' else 2 if m['role'].startswith('stage2') else 3)
               for m in bound if old.get(m['role'])!=m['sha256']]
     require(not affected or stage<=min(affected),'Revision must begin at the earliest changed material stage')
-    dest=Path(run)/'work/versions'/datetime.now().strftime('%Y%m%d%H%M%S%f'); dest.mkdir(parents=True)
+    dest=Path(run).resolve()/'work/versions'/uuid.uuid4().hex
+    operations={}
+    def archive_file(relative,expected=None,remove=False):
+        artifact=run_file(run,relative)
+        require(artifact.is_file(),'Revision evidence is missing: '+str(relative))
+        actual=sha(artifact)
+        require(expected is None or actual==expected,'Revision evidence hash mismatch: '+str(relative))
+        target=dest/artifact.name if remove else run_file(dest,relative)
+        operations[str(artifact)]={'source':artifact.relative_to(Path(run).resolve()).as_posix(),
+            'target':target.relative_to(Path(run).resolve()).as_posix(),'sha256':actual,'remove':remove}
+    archive_file('work/state.json')
     for s in range(stage,4):
-        for relative in state['stages'].get(str(s),{}).get('artifacts',{}):
+        for relative,expected in state['stages'].get(str(s),{}).get('artifacts',{}).items():
             artifact=run_file(run,relative)
-            if artifact.is_file() and artifact.parent!=(Path(run)/'deliverables').resolve():
-                backup=run_file(dest,relative); backup.parent.mkdir(parents=True,exist_ok=True)
-                shutil.copy2(artifact,backup)
+            archive_file(relative,expected,artifact.parent==run_file(run,'deliverables'))
+        for relative,expected in _progress_files(run,state.get('progress',{}).get(str(s),{})).items(): archive_file(relative,expected)
+        known=[f'work/stage{s}-body.txt',f'work/voices-stage{s}.json',f'work/review-stage{s}.json']
+        known+=['work/translation-patch.json','work/stage1-scope-check.json'] if s==1 else [f'work/timeline-stage{s}.json']
+        for relative in known:
+            if run_file(run,relative).is_file(): archive_file(relative)
         for ext in ('.txt','.docx'):
             p=Path(run)/'deliverables'/(NAMES[s]+ext)
-            if p.exists(): shutil.move(str(p),str(dest/p.name))
+            if p.exists(): archive_file(p.relative_to(run).as_posix(),remove=True)
         state['stages'].pop(str(s),None); state['reads'].pop(str(s+1),None)
+        state.get('progress',{}).pop(str(s),None)
+    if run_file(run,'work/voices.json').is_file(): archive_file('work/voices.json')
     state['resources']=bound; state['stage']=stage
     state.setdefault('revisions',[]).append({'from':stage,'reason':reason,'backup':dest.relative_to(run).as_posix(),'at':now()})
-    save_state(run,state); return state
+    save_state(run,state,operation='revise',file_ops=list(operations.values()),
+               archive={'directory':dest.relative_to(Path(run).resolve()).as_posix(),'stage':stage,'reason':reason})
+    return state
 
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__); sub=p.add_subparsers(dest='command',required=True)

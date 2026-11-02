@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "skill": "short-drama-script-to-video",
-  "version": "2026.10.31-portable.1",
+  "version": "2026.10.31-statefix.1",
   "files": [
     {
       "path": "agents/openai.yaml",
@@ -40,8 +40,8 @@
     },
     {
       "path": "references/workflow-contract.md",
-      "bytes": 8848,
-      "sha256": "0700a3810a3665d579d3e0aa743a4bdcbb3ed6784e2755b8d24e7216f03278c8"
+      "bytes": 11479,
+      "sha256": "ce3c01f4cc9a58c33307d6ac65e56c831483634b66018c934aa865650697ef66"
     },
     {
       "path": "references/中文转英文提示词.txt",
@@ -60,8 +60,8 @@
     },
     {
       "path": "scripts/workflow_io.py",
-      "bytes": 28441,
-      "sha256": "ff754c442e1dbeb790f622631e26fd038825f8b99d8b2cccc627590d8310d494"
+      "bytes": 46886,
+      "sha256": "2a3e777c4a524c54f085c0a1cb7e545a861edc2e5920d9fa33c489014048e1d9"
     },
     {
       "path": "SKILL.md",

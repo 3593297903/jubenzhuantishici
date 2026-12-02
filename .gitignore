@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 venv/
 _local/
+**/work/state.lock
 drama-scope-*/
 .pytest_cache/
 .DS_Store

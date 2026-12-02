@@ -1,5 +1,7 @@
 # 新设备安装与使用
 
+v0.1.0 提供两种生成段时长。原调用名对应 4–15 秒，新调用名 `$short-drama-script-to-video-5-30s` 对应 5–30 秒。两版均允许短镜头，单集最多 90 秒。
+
 项目需要 Codex 执行翻译、语义理解、镜头设计和审读；Python程序只做文件、状态、导出和确定性校验。克隆仓库不会自动启动整部剧生成，也不需要额外模型API密钥。
 
 ## 克隆与环境
@@ -7,7 +9,7 @@
 安装Git和Python 3.10以上（推荐3.12），将仓库克隆到任何可写目录，不要求E盘或Administrator账号。
 
 ```text
-git clone https://github.com/3593297903/jubenzhuantishici.git
+git clone -c core.longpaths=true --branch v0.1.0 https://github.com/3593297903/jubenzhuantishici.git
 cd jubenzhuantishici
 ```
 
@@ -20,7 +22,8 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -X utf8 setup_project.py --check
 .\.venv\Scripts\python.exe -X utf8 verify_project.py
-.\.venv\Scripts\python.exe -X utf8 setup_project.py
+.\.venv\Scripts\python.exe -X utf8 setup_project.py --skills-dir "$env:USERPROFILE\.agents\skills"
+.\.venv\Scripts\python.exe -X utf8 setup_project.py --variant 5-30s --skills-dir "$env:USERPROFILE\.agents\skills"
 ```
 
 macOS或Linux：
@@ -30,12 +33,13 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -X utf8 setup_project.py --check
 .venv/bin/python -X utf8 verify_project.py
-.venv/bin/python -X utf8 setup_project.py
+.venv/bin/python -X utf8 setup_project.py --skills-dir "$HOME/.agents/skills"
+.venv/bin/python -X utf8 setup_project.py --variant 5-30s --skills-dir "$HOME/.agents/skills"
 ```
 
-脚本默认将技能安装到当前用户的 `~/.codex/skills/short-drama-script-to-video`；设置了CODEX_HOME时使用其skills子目录。也可以使用 `--skills-dir /自定义位置/skills`。权限不足时按Codex正常权限提示授权，脚本不会自批权限。无需修改应用数据库或其他技能。
+上面的安装命令分别复制两版。请把 `--skills-dir` 指向本机 Codex 实际使用的技能目录。省略该参数时，脚本保留原默认目录 `CODEX_HOME/skills` 或 `~/.codex/skills`。省略 `--variant` 时只选 4–15 秒版。安装器先核对所选包的发布清单和材料哈希，再复制文件。
 
-安装遇到同名文件差异会先停止，检查差异后可显式使用 `setup_project.py --update`：它把旧技能备份至项目 `_local/installations`，只更新本包文件，保留未知用户文件。安装记录含逐文件hash。Windows的install_skill.ps1是同一Python安装器的便捷入口，支持-Python、-SkillsDirectory和-Update。
+同名文件有差异时先停止。检查差异后，在原安装命令末尾添加 `--update`，保留原有目录和版本参数。安装器先备份到 `_local/installations`，只更新所选包，保留未知文件。Windows 也可用 `install_skill.ps1`，支持 `-Python`、`-SkillsDirectory`、`-Variant 5-30s` 和 `-Update`。
 
 ## 在Codex中运行
 
@@ -52,6 +56,8 @@ Codex内置Python优先。如果Codex没有文档运行时，明确让Codex使�
 
 ## 迁移中断任务
 
+原版用 `work/state.json`，新版用 `work/state-5-30s.json`。两版分别保存中断恢复记录。续写和回修须使用创建该批次的技能。切换段长范围需另建批次，勿复制或改名套用旧状态。
+
 现有examples与outputs已随仓库保留。`examples/test-run`为已完成的走廊真实小样；`outputs`中的其他批次按各自state反映真实进度，不能因为上传而称为完成。本次上传不继续这些批次。
 
 把整个run目录移到新设备后，向Codex提供新的run绝对路径：
@@ -66,6 +72,8 @@ helper会使用run/input中的副本与相对成品路径，校验hash后恢复�
 `.gitattributes`禁止Git对资源自动转换换行，因此七份材料的字节hash在Windows/macOS/Linux克隆后仍一致。不要用编辑器自动格式化三份TXT或DOCX资源；需要更新时按固定材料更新流程修改版本清单。
 
 ## 验证与限制
+
+`python -X utf8 setup_project.py --check --variant 5-30s` 只检查新版。运行 `verify_project.py` 会检查两版，验证每包的 13 个文件及七份绑定材料。软件测试未检验真实音视频。提交前须对照时间线逐段核实最终文档中的镜头、时码和实际话音。
 
 `verify_project.py`不依赖原电脑桌面、C盘用户名、旧技能或系统Python路径：核验七份资源、发布清单、八份归档原材料、三阶段小样、已有输出状态，并运行文件行为与迁移测试。报告位于 `_local/verification.json`，测试日志位于 `_local/tests.log`。`--skip-tests`只跳过测试；`--original-machine`是原建设电脑额外检查，不应在新设备使用。
 

@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "skill": "short-drama-script-to-video",
-  "version": "2026.10.31-statefix.1",
+  "version": "v0.1.0",
   "files": [
     {
       "path": "agents/openai.yaml",
-      "bytes": 304,
-      "sha256": "5a6882e5b1839e46f4dd05f268fddc8b780f70779ede5d478eefefbca9a431a0"
+      "bytes": 315,
+      "sha256": "3b7b1bfa5f0abc240edda5205f488ed49bdfb158eccfe33500d35f422d9f7d23"
     },
     {
       "path": "assets/参考剧本1.docx",

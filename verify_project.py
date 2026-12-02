@@ -10,33 +10,40 @@ import re
 import subprocess
 import sys
 
+from setup_project import VARIANTS, check_release
+
 ROOT=Path(__file__).resolve().parent
 AUDIT=ROOT/'audit/20261031_build'
-PACKAGE=ROOT/'skills/short-drama-script-to-video'
 
 def sha(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def require(value,message):
     if not value: raise ValueError(message)
 def load(path): return json.loads(Path(path).read_text(encoding='utf-8-sig'))
 
-def verify(*,run_tests=True,original_machine=False):
-    spec=importlib.util.spec_from_file_location('shju_io',PACKAGE/'scripts/workflow_io.py')
+def verify_package(variant):
+    package,manifest=check_release(variant)
+    spec=importlib.util.spec_from_file_location('shju_io',package/'scripts/workflow_io.py')
     helper=importlib.util.module_from_spec(spec);spec.loader.exec_module(helper)
     bound=helper.resources()
-    frontmatter=(PACKAGE/'SKILL.md').read_text(encoding='utf-8').split('---',2)
-    require(len(frontmatter)==3 and 'name: short-drama-script-to-video' in frontmatter[1]
-            and 'description:' in frontmatter[1],'Invalid skill entrypoint')
-    require('$short-drama-script-to-video' in (PACKAGE/'agents/openai.yaml').read_text(encoding='utf-8'), 'UI prompt missing skill invocation')
-    manifest=load(ROOT/'release-manifest.json')
-    expected={e['path']:e['sha256'] for e in manifest['files']}
-    actual={p.relative_to(PACKAGE).as_posix():sha(p) for p in PACKAGE.rglob('*')
-            if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc'}
-    require(actual==expected,'Skill package differs from release-manifest.json')
-    for path in PACKAGE.rglob('*.md'):
+    frontmatter=(package/'SKILL.md').read_text(encoding='utf-8').split('---',2)
+    require(len(frontmatter)==3 and 'name: '+package.name in frontmatter[1].splitlines()
+            and 'description:' in frontmatter[1],'Invalid skill entrypoint: '+package.name)
+    ui=(package/'agents/openai.yaml').read_text(encoding='utf-8')
+    require('$'+package.name+' ' in ui and variant in ui, 'Invalid UI metadata: '+package.name)
+    for path in package.rglob('*.md'):
         text=path.read_text(encoding='utf-8')
         require(not re.search(r'\[TODO:|MockLLM',text),'Unfinished skill scaffold')
         for relative in re.findall(r'\]\(([^)]+)\)',text):
             require((path.parent/relative).resolve().is_file(),'Missing skill reference '+relative)
+    return helper, {'skill':package.name,'version':manifest['version'],
+                    'skill_files':len(manifest['files']),'resources':len(bound)}
+
+def verify(*,run_tests=True,original_machine=False):
+    helpers,packages={},{}
+    for variant in VARIANTS:
+        helpers[variant],packages[variant]=verify_package(variant)
+    require(len({p['version'] for p in packages.values()})==1,'Inconsistent release versions')
+    helper=helpers['4-15s']
     originals=load(AUDIT/'source-manifest.json')
     for entry in originals:
         require(sha(AUDIT/'originals'/entry['name'])==entry['sha256'],'Archived original changed: '+entry['name'])
@@ -60,11 +67,14 @@ def verify(*,run_tests=True,original_machine=False):
     timeline_check=helper.check_timeline(timeline2,voices)
     # Validate copied work-in-progress runs without continuing their generation.
     transferred=[]
-    for state_file in sorted((ROOT/'outputs').glob('*/work/state.json')):
-        run=state_file.parents[1]; copied=helper.current(run)
-        transferred.append({'run':run.relative_to(ROOT).as_posix(),'stage':copied['stage'],
-                            'completed_stages':list(copied['stages']),'state_readable':True})
-    result={'python':sys.version.split()[0],'skill_files':len(actual),'seven_resources_readable':len(bound)==7,
+    for variant,driver in helpers.items():
+        state_name=driver.state_path('.').name
+        for state_file in sorted((ROOT/'outputs').glob('*/work/'+state_name)):
+            run=state_file.parents[1]; copied=driver.current(run)
+            transferred.append({'run':run.relative_to(ROOT).as_posix(),'variant':variant,'stage':copied['stage'],
+                                'completed_stages':list(copied['stages']),'state_readable':True})
+    result={'python':sys.version.split()[0],'skill_files':packages['4-15s']['skill_files'],
+            'packages':packages,'seven_resources_readable':all(p['resources']==7 for p in packages.values()),
             'release_hashes_equal':True,'archived_original_count':len(originals),'archived_originals_equal':True,
             'original_machine_checks':original_machine,'sample_stages_complete':[1,2,3],
             'sample_docx_txt_equal':True,'sample_timeline':timeline_check,'transferred_runs':transferred}

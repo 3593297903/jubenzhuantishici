@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "binding_version": "20261031-v1-5-30s-v1",
+  "materials": [
+    {
+      "role": "stage1_instruction",
+      "path": "references/中文转英文提示词.txt",
+      "source_sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603",
+      "package_sha256": "daef1b865c641722302a1768a6f95dfcdcdf341a139b85e9708f3481291e2603",
+      "version": "source-20261031",
+      "patch_audit": null
+    },
+    {
+      "role": "stage2_reference_1",
+      "path": "assets/参考剧本1.docx",
+      "source_sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8",
+      "package_sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8",
+      "version": "source-20261031",
+      "patch_audit": null
+    },
+    {
+      "role": "stage2_reference_2",
+      "path": "assets/参考剧本2.docx",
+      "source_sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+      "package_sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+      "version": "source-20261031",
+      "patch_audit": null
+    },
+    {
+      "role": "stage2_reference_3",
+      "path": "assets/参考剧本3.docx",
+      "source_sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8",
+      "package_sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8",
+      "version": "source-20261031",
+      "patch_audit": null
+    },
+    {
+      "role": "stage3_reference",
+      "path": "assets/参考提示词1.docx",
+      "source_sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a",
+      "package_sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a",
+      "version": "source-20261031",
+      "patch_audit": null
+    },
+    {
+      "role": "stage2_instruction",
+      "path": "references/改剧本提示词.txt",
+      "source_sha256": "d65241f3f4052fc6232d695044c699fea6718ce132556d62eff28b1b14e04aee",
+      "package_sha256": "79de6715993d94d7f23af1ed90bcd6b3fd37966adb3759930149ad341ba7e759",
+      "version": "source-20261031+integration-v1+5-30s-v1",
+      "patch_audit": "改剧本提示词.txt.diff",
+      "base_package_sha256": "023d3e5db05bca4a17a7802b0d360c3f50940aaf73d9567bc4103592e3e5567d"
+    },
+    {
+      "role": "stage3_instruction",
+      "path": "references/改提示词提示词.txt",
+      "source_sha256": "858d71113dd3c0779043aeb2c50c4b1ccdb0beb9027d6dcf34184cebdd3cd0bc",
+      "package_sha256": "43d75d92098321ed14364c931ac0946bb38e6d54a5492f219094cc657849db39",
+      "version": "source-20261031+integration-v1+5-30s-v1",
+      "patch_audit": "改提示词提示词.txt.diff",
+      "base_package_sha256": "ea560da3679fc5d81d08b5f3770b9e05ecd317be11784e11fa8f362391b3c3f0"
+    }
+  ]
+}

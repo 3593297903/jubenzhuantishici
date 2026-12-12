@@ -33,3 +33,7 @@ jobs:
         run: python -X utf8 verify_project.py
       - name: Check isolated skill installation
         run: python -X utf8 setup_project.py --skills-dir _local/ci-skills
+      - name: Check 5–30s resources and runtime
+        run: python -X utf8 setup_project.py --variant 5-30s --check
+      - name: Check isolated 5–30s installation
+        run: python -X utf8 setup_project.py --variant 5-30s --skills-dir _local/ci-skills

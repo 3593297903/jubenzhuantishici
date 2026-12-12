@@ -1,6 +1,10 @@
 # 新设备安装与使用
 
-v0.1.0 提供两种生成段时长。原调用名对应 4–15 秒，新调用名 `$short-drama-script-to-video-5-30s` 对应 5–30 秒。两版均允许短镜头，单集最多 90 秒。
+5–30 秒版当前为 **v0.3.4**。[下载固定版本的安装包](../releases/v0.3.4/short-drama-script-to-video-5-30s-v0.3.4.zip)，按[跨设备安装与调用](5-30s-portable.md)更新。ZIP 的 SHA-256 为 `755a9425b1f1644d4d69d630a94cb15891585013b5dd66a519814ff1464aa8eb`。
+
+也可在可写目录运行 `git clone --depth 1 --branch v0.3.4 https://github.com/3593297903/jubenzhuantishici.git`，进入克隆目录，再执行跨设备安装页的两条 `setup_project.py --variant 5-30s` 命令。安装器会先备份有差异的同名技能，安装后逐文件核对哈希。新开 Codex 聊天调用 `$short-drama-script-to-video-5-30s` 即可开始新批次。
+
+下方保留 v0.1.0 两个包的复现方式。原调用名对应 4–15 秒，两版的单集上限均为 90 秒。
 
 项目需要 Codex 执行翻译、语义理解、镜头设计和审读；Python程序只做文件、状态、导出和确定性校验。克隆仓库不会自动启动整部剧生成，也不需要额外模型API密钥。
 
@@ -73,7 +77,7 @@ helper会使用run/input中的副本与相对成品路径，校验hash后恢复�
 
 ## 验证与限制
 
-`python -X utf8 setup_project.py --check --variant 5-30s` 只检查新版。运行 `verify_project.py` 会检查两版，验证每包的 13 个文件及七份绑定材料。软件测试未检验真实音视频。提交前须对照时间线逐段核实最终文档中的镜头、时码和实际话音。
+`python -X utf8 setup_project.py --check --variant 5-30s` 只检查新版。运行 `verify_project.py` 会检查两版，依据各版发布清单验证整个包及各自的七份绑定材料。软件测试未检验真实音视频。提交前须对照时间线逐段核实最终文档中的镜头、时码和实际话音。
 
 `verify_project.py`不依赖原电脑桌面、C盘用户名、旧技能或系统Python路径：核验七份资源、发布清单、八份归档原材料、三阶段小样、已有输出状态，并运行文件行为与迁移测试。报告位于 `_local/verification.json`，测试日志位于 `_local/tests.log`。`--skip-tests`只跳过测试；`--original-machine`是原建设电脑额外检查，不应在新设备使用。
 

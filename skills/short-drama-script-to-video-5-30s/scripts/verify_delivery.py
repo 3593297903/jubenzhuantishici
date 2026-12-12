@@ -1,0 +1,880 @@
+"""Read the printed episode, segment, shot and playback rows of a finished document."""
+
+import argparse
+import json
+import re
+from decimal import Decimal
+from pathlib import Path
+from runpy import run_path
+
+
+CLOCK = r"\d+:[0-5]\d(?:\.\d+)?"
+INTERVAL = re.compile(rf"({CLOCK})\s*[—–-]\s*({CLOCK})")
+SEP = re.compile(r"\s*[|｜]\s*")
+EPSILON = Decimal("0.000001")
+EDITORIAL_NOTE = re.compile(r"^(?:制作笔记|导演手稿|导演备注|作者自评|审读依据|质检记录)(?:[\s：:|｜]|$)")
+VIEW = run_path(str(Path(__file__).with_name("viewing.py")))
+
+
+def seconds(clock):
+    minutes, remainder = clock.split(":")
+    return 60 * Decimal(minutes) + Decimal(remainder)
+
+
+def clock_range(value):
+    match = INTERVAL.fullmatch(value)
+    if not match:
+        raise ValueError(f"时码格式有误 {value!r}")
+    return tuple(seconds(part) for part in match.groups())
+
+
+def duration(value):
+    match = re.fullmatch(r"(\d+(?:\.\d+)?)\s*秒", value)
+    if not match:
+        raise ValueError(f"时长格式有误 {value!r}")
+    return Decimal(match[1])
+
+
+def same_time(actual, expected):
+    return abs(actual - Decimal(str(expected))) <= EPSILON
+
+
+def check_printed(body, timeline, stage, shot_lines=None, *, cut_phrasings=None):
+    episodes = iter(timeline["episodes"])
+    segments = iter(())
+    shots = iter(())
+    voices = iter(())
+    episode = segment = shot = None
+    names = ("动作", "镜末", "原声") if stage == 2 else ("主体动作", "切出画面", "实际播放")
+    action, tail, playback = names
+    field_line = re.compile(rf"^({action}|{tail})(?:[\s：:]+|$)(.*)$")
+    printed_fields = set()
+    counts = dict(episodes=0, segments=0, shot_rows=0, playback_rows=0)
+    alternate = {}
+    if cut_phrasings is not None:
+        for row in _rows(cut_phrasings, "cut_phrasings"):
+            key = _word(row, "shot")
+            if key in alternate:
+                raise ValueError(f"镜末等义表述重复 {key}")
+            alternate[key] = (_word(row, "cut_on"), _word(row, "quote"))
+
+    def fail(message):
+        where = "/".join(item["id"] for item in (episode, segment, shot) if item)
+        raise ValueError(f"阶段{stage} 正文第{line_number}行 {where} {message}")
+
+    def finish_shot():
+        if shot and printed_fields != {action, tail}:
+            fail(f'镜头缺少 {", ".join(sorted({action, tail} - printed_fields))}')
+
+    def exhausted(items, label):
+        remaining = next(items, None)
+        if remaining is not None:
+            fail(f"正文缺少{label} {remaining['id']}")
+
+    def take(items, identifier, label):
+        item = next(items, None)
+        if item is None or item["id"] != identifier:
+            wanted = item["id"] if item else "已结束"
+            fail(f"{label}顺序或次数有误，期望 {wanted}，成品为 {identifier}")
+        return item
+
+    line_number = 0
+    for line_number, raw in enumerate(body.splitlines(), 1):
+        line = raw.strip()
+        columns = SEP.split(line, maxsplit=4)
+        first = columns[0]
+        title = re.fullmatch(r"(制作集|生成段|实际播放|原声)\s+(\S+)", first) if len(columns) > 1 else None
+        label, identifier = title.groups() if title else (None, None)
+        if label == "制作集":
+            finish_shot()
+            exhausted(shots, "镜头")
+            exhausted(voices, "话音")
+            exhausted(segments, "生成段")
+            episode = take(episodes, identifier, "制作集")
+            segments = iter(episode["segments"])
+            segment = shot = None
+            counts["episodes"] += 1
+        elif label == "生成段":
+            finish_shot()
+            exhausted(shots, "镜头")
+            exhausted(voices, "话音")
+            segment = take(segments, identifier, "生成段")
+            start = re.fullmatch(rf"({CLOCK})\s*起", columns[1])
+            if len(columns) < 3 or not start or not same_time(seconds(start[1]), segment["episode_start"]):
+                fail("生成段起点有误")
+            if not same_time(duration(columns[2]), segment["duration"]):
+                fail("生成段起点或时长有误")
+            shots, voices = iter(segment["shots"]), iter(segment["voices"])
+            shot = None
+            counts["segments"] += 1
+        elif len(columns) > 1 and re.match(r"^\d+:", columns[1]):
+            finish_shot()
+            shot = take(shots, first, "镜头")
+            start, end = clock_range(columns[1])
+            if not same_time(start, shot["start"]) or not same_time(end, shot["end"]):
+                fail("镜头起止有误")
+            if len(columns) < 3 or not same_time(duration(columns[2]), end - start):
+                fail("镜头标注时长有误")
+            printed_fields = set()
+            counts["shot_rows"] += 1
+        elif label in ("实际播放", "原声"):
+            event = take(voices, identifier, "实际播放")
+            if label != playback or len(columns) != 5:
+                fail(f"{identifier} 播放行栏目有误")
+            start, end = clock_range(columns[3])
+            quote = columns[4]
+            if not (quote.startswith("“") and quote.endswith("”") and len(quote) >= 2):
+                fail(f"{identifier} 播放正文应置于双引号“”中")
+            if [columns[1], columns[2], quote[1:-1]] != [event["speaker"], event["kind"], event["text"]]:
+                fail(f"{identifier} 说话人、类别或英文与时间线不同")
+            if not same_time(start, event["start"]) or not same_time(end, event["end"]):
+                fail(f"{identifier} 发声时码有误")
+            if not shot or not Decimal(str(shot["start"])) <= Decimal(str(event["start"])) < Decimal(str(shot["end"])):
+                fail(f"{identifier} 的播放行放错镜头，应随起声镜打印")
+            if shot_lines is not None:
+                shot_lines.setdefault((episode["id"], segment["id"], shot["id"]), []).append(line)
+            counts["playback_rows"] += 1
+        else:
+            field = field_line.fullmatch(line)
+            if shot_lines is not None and shot and line and tail not in printed_fields:
+                shot_lines.setdefault((episode["id"], segment["id"], shot["id"]), []).append(line)
+            if field:
+                if not shot or field[1] in printed_fields or not field[2].strip():
+                    fail(f"{field[1]} 未归属、重复或为空")
+                if field[1] == tail and cut_phrasings is not None:
+                    original, wording = alternate.pop(shot["id"], (shot["cut_on"], shot["cut_on"]))
+                    if original != shot["cut_on"] or wording not in field[2]:
+                        fail("镜末须写出二排已定的切出时刻；等义改写时对照原句和本镜实际措辞")
+                printed_fields.add(field[1])
+
+    finish_shot()
+    exhausted(shots, "镜头")
+    exhausted(voices, "话音")
+    exhausted(segments, "生成段")
+    exhausted(episodes, "制作集")
+    if alternate:
+        raise ValueError(f"镜末改写引用了其他镜号 {sorted(alternate)}")
+    return counts
+
+
+def check_readback(review, timeline, stage, source_positions=()):
+    """Validate the scope and traceable anchors of the author's review."""
+    segments = [(ep["id"], seg) for ep in timeline["episodes"] for seg in ep["segments"]]
+    field = "segment_reviews" if stage == 3 else "scene_reviews"
+    rows = review.get(field, [])
+    if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+        raise ValueError(f"{field} 应为逐条审读记录")
+    if stage == 3:
+        expected = {(episode, seg["id"]) for episode, seg in segments}
+        seen = set()
+        for row in rows:
+            key = (row.get("episode"), row.get("segment"))
+            evidence = row.get("evidence")
+            if key not in expected or key in seen or not isinstance(evidence, str) or not evidence.strip():
+                raise ValueError(f"成品逐段回读记录的段号重复、无效或缺少具体依据 {key}")
+            seen.add(key)
+        if missing := expected - seen:
+            raise ValueError(f"成品缺少逐段回读记录 {sorted(missing)[:5]}")
+        return {"reviewed_segments": len(seen)}
+
+    ordered = list(dict.fromkeys(shot["id"] for _, seg in segments for shot in seg["shots"]))
+    index = {identifier: i for i, identifier in enumerate(ordered)}
+    reviewed = set()
+    for row in rows:
+        source, first, last = row.get("source"), row.get("first_shot"), row.get("last_shot")
+        decision = row.get("decision")
+        if source not in source_positions or not isinstance(decision, str) or not decision.strip():
+            raise ValueError(f"逐场二读记录缺少有效原稿位置或具体取舍 {source}")
+        if first not in index or last not in index or index[first] > index[last]:
+            raise ValueError(f"逐场二读记录镜号区间无效 {first} 至 {last}")
+        reviewed.update(ordered[index[first]:index[last]+1])
+    if len(reviewed) != len(ordered):
+        missing = [identifier for identifier in ordered if identifier not in reviewed]
+        raise ValueError(f"逐场二读记录未覆盖镜头 {missing[:5]}")
+    return {"scene_review_rows": len(rows), "covered_shots": len(reviewed)}
+
+
+NUM = r"[0-9０-９零〇一二三四五六七八九十百千]+"
+PICTURE = re.compile(rf"^(?:原)?(?:画面|分镜|镜头|场次)\s*{NUM}(?:\s*[：:、.．)）]|\s+|$)")
+DIRECTION = re.compile(r"^(?:镜头安排|运镜与转场|拍摄要求|镜头要求|运镜要求)\s*[：:]")
+
+
+ENDS = re.compile(r"^(?:开场镜头|首镜|第一镜|收尾镜头|结尾镜头|最后一镜|末镜)\s*[：:]")
+
+
+def repeated_shot_fields(timeline):
+    """Locate a single description copied into all three distinct production fields."""
+    repeated = []
+    for episode in timeline['episodes']:
+        for segment in episode['segments']:
+            for shot in segment['shots']:
+                values = [re.sub(r'\s+', '', str(shot[name])).casefold().strip('。.!！?？')
+                          for name in ('action', 'expression', 'visible')]
+                if values[0] and values[0] == values[1] == values[2]:
+                    repeated.append((episode['id'], segment['id'], shot['id']))
+    return repeated
+
+
+def check_repeated_shot_review(timeline, review, shot_lines):
+    repeated = set(repeated_shot_fields(timeline))
+    remaining = set(repeated)
+    for row in review.get('repeated_field_reviews', []):
+        key = (row.get('episode'), row.get('segment'), row.get('shot'))
+        quote, reason = row.get('quote'), row.get('reason')
+        if (key not in remaining or not isinstance(reason, str) or not reason.strip()
+                or not isinstance(quote, str) or not quote.strip()
+                or not any(quote.strip() in line for line in shot_lines.get(key, ()))):
+            raise ValueError(f'重复栏目的留镜理由或镜内引文无效 {key}')
+        remaining.remove(key)
+    if remaining:
+        raise ValueError(f'动作、表情、可见画面三栏同文。请回看分镜或记录留镜依据：{sorted(remaining)[:8]}')
+    return {'repeated_shots_reviewed': len(repeated)}
+
+
+def voice_rehearsal(timeline, voices, limit=5):
+    """Locate the most compressed spoken lines for a human performance read."""
+    spans = {}
+    for episode in timeline["episodes"]:
+        for segment in episode["segments"]:
+            for event in segment["voices"]:
+                info = spans.setdefault(event["id"], {"seconds": 0, "start": [episode["id"], segment["id"]]})
+                info["seconds"] += event["end"] - event["start"]
+    readings = []
+    for voice in voices:
+        info = spans.get(voice["id"])
+        words = len(re.findall(r"[A-Za-z]+(?:['’-][A-Za-z]+)*", voice["text"]))
+        if info and info["seconds"] > 0 and words:
+            readings.append((words / info["seconds"], {"id": voice["id"], "start": info["start"],
+                "seconds": round(info["seconds"], 4), "words": words, "text": voice["text"]}))
+    readings.sort(key=lambda row: row[0], reverse=True)
+    return [row for _, row in readings[:limit]]
+
+
+def source_anchors(records):
+    anchors = []
+    for record in records:
+        line = record["text"].strip()
+        if PICTURE.match(line):
+            kind = "编号画面"
+        elif DIRECTION.match(line):
+            kind = "明示拍法"
+        elif ENDS.match(line):
+            kind = "首尾镜要求"
+        else:
+            continue
+        anchors.append({"source": record["location"], "kind": kind, "text": line})
+    return anchors
+
+
+def check_source_anchors(anchors, rows, shot_lines):
+    positions = {row["source"]: row for row in anchors}
+    if not isinstance(rows, list):
+        raise ValueError("原稿落镜记录应为数组")
+    by_id = {}
+    for (_, _, shot_id), lines in shot_lines.items():
+        by_id.setdefault(shot_id, []).extend(lines)
+    seen = set()
+    context_only = []
+    for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError("原稿落镜条目应为对象")
+        pos = row.get("source")
+        if pos not in positions or pos in seen:
+            raise ValueError(f"原稿落镜位置重复或不属于显式原文 {pos}")
+        seen.add(pos)
+        reason = row.get("decision")
+        if not isinstance(reason, str) or not reason.strip():
+            raise ValueError(f"缺少逐条落实说明 {pos}")
+        if row.get("context_only") is True:
+            context_only.append({"source": pos, "reason": reason})
+            continue
+        shot, quote = row.get("evidence_shot"), row.get("quote")
+        if not isinstance(quote, str) or not quote.strip() or not any(
+                quote.strip() in line for line in by_id.get(shot, ())):
+            raise ValueError(f"原稿落点缺少该镜中的成稿原句 {pos} {shot}")
+    missing = positions.keys() - seen
+    if missing:
+        raise ValueError(f"仍缺少显式原画面或拍法的落点 {sorted(missing)[:6]}")
+    return {"numbered_pictures": sum(x["kind"] == "编号画面" for x in anchors),
+            "explicit_directions": sum(x["kind"] == "明示拍法" for x in anchors),
+            "opening_closing": sum(x["kind"] == "首尾镜要求" for x in anchors),
+            "printed_evidence": len(seen) - len(context_only), "context_only": context_only}
+
+
+def check_scene_plan(scenes, timeline, source_positions):
+    """A scene may share a shot with a neighbour, or return later under a separate id."""
+    if not isinstance(scenes, list) or not scenes:
+        raise ValueError("首排缺少原场清单")
+    ids = set()
+    rows = []
+    for scene in scenes:
+        if not isinstance(scene, dict):
+            raise ValueError("原场清单应为对象数组")
+        identifier = scene.get("id")
+        if not isinstance(identifier, str) or not identifier.strip() or identifier in ids:
+            raise ValueError(f"原场编号为空或重复 {identifier}")
+        ids.add(identifier)
+        rows.append(dict(scene, decision=scene.get("intent")))
+    return check_readback({"scene_reviews": rows}, timeline, 2, source_positions)
+
+
+def check_director_evidence(review, timeline, stage, scenes, shot_lines):
+    expected = {scene["id"]: scene["source"] for scene in scenes}
+    ordered = list(dict.fromkeys(shot["id"] for ep in timeline["episodes"]
+                                for seg in ep["segments"] for shot in seg["shots"]))
+    index = {identifier: i for i, identifier in enumerate(ordered)}
+    by_id = {}
+    for (_, _, identifier), lines in shot_lines.items():
+        by_id.setdefault(identifier, []).extend(lines)
+    seen = set()
+    rows = review["scene_reviews" if stage == 2 else "segment_reviews"]
+    for row in rows:
+        shot = row.get("evidence_shot")
+        quote = row.get("quote")
+        if stage == 2:
+            key = row.get("scene_id")
+            if key not in expected or row.get("source") != expected[key]:
+                raise ValueError(f"定稿场次未对应首排原场 {key}")
+            seen.add(key)
+            if shot not in index or not index[row["first_shot"]] <= index[shot] <= index[row["last_shot"]]:
+                raise ValueError(f"原场 {key} 的引文镜号不在该场范围内 {shot}")
+            lines = by_id.get(shot, ())
+        else:
+            key = (row["episode"], row["segment"], shot)
+            lines = shot_lines.get(key, ())
+        if not isinstance(quote, str) or not quote.strip() or not any(quote.strip() in line for line in lines):
+            raise ValueError(f"审读引文不在所指成稿镜头内 {key} {shot}")
+    if stage == 2 and (missing := expected.keys() - seen):
+        raise ValueError(f"二排漏读首排已列的原场 {sorted(missing)[:6]}")
+    return {"source_scenes": len(seen), "printed_quotes": len(rows)} if stage == 2 else {"printed_quotes": len(rows)}
+
+
+def _rows(value, name):
+    if not isinstance(value, list) or any(not isinstance(item, dict) for item in value):
+        raise ValueError(f"{name} 应为对象数组")
+    return value
+
+
+def _word(item, field):
+    value = item.get(field)
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError(f"字段 {field} 应为非空文字")
+    return value
+
+
+def _source_span(item, ranks):
+    first = _word(item, "source")
+    last = item.get("last_source", first)
+    if first not in ranks or not isinstance(last, str) or last not in ranks or ranks[first] > ranks[last]:
+        raise ValueError(f"原稿范围无效 {first} 至 {last}")
+    return range(ranks[first], ranks[last] + 1)
+
+
+def _source_basis(item, lines):
+    basis = _rows(item.get("basis"), "basis")
+    if not basis:
+        raise ValueError("缺少原稿短引")
+    locations = []
+    for citation in basis:
+        if citation.keys() - {"source", "quote"}:
+            raise ValueError("原文依据只含 source 与 quote")
+        source = _word(citation, "source")
+        if source not in lines or _word(citation, "quote").strip() not in lines[source]:
+            raise ValueError(f"引文不在指定原稿位置 {source}")
+        locations.append(source)
+    return locations
+
+
+def _collect_points(items, scene_id, span, lines, ranks, points, *, directed=False):
+    for item in _rows(items, "points"):
+        identifier = _word(item, "id")
+        allowed = {"id", "basis", "expect", "view", "trigger"} if directed else {"id", "basis", "expect"}
+        if identifier in points or item.keys() - allowed:
+            raise ValueError(f"剧情变化编号重复或混入镜头等未知字段 {identifier}")
+        if "view" in item and item["view"] not in ("same_shot", "direct_cut"):
+            raise ValueError(f"未知的原稿拍法 {identifier}")
+        _word(item, "expect")
+        locations = _source_basis(item, lines)
+        if not any(ranks[source] in span for source in locations):
+            raise ValueError(f"剧情变化的原文依据均在本场以外 {identifier}")
+        points[identifier] = scene_id
+
+
+def source_inventory(plan, records, added_scenes=(), *, directed=False):
+    """Read only source evidence. Ordered nonempty source locations cover prose, tables and notes."""
+    lines = {r["location"]: r["text"] for r in records if r["text"].strip()}
+    ranks = {source: rank for rank, source in enumerate(lines)}
+    if not isinstance(plan, dict) or plan.keys() - {"scenes", "context_ranges"}:
+        raise ValueError("原稿登记只含 scenes 和可选的 context_ranges")
+    original = _rows(plan.get("scenes"), "scenes")
+    if not original:
+        raise ValueError("原稿登记缺少场次")
+    scenes, points, covered = {}, {}, set()
+    for scene in [*original, *added_scenes]:
+        name = _word(scene, "id")
+        allowed = {"id", "source", "last_source", "points"}
+        if directed:
+            allowed.update(("episode", "staging", "groups", "shared_group"))
+        if name in scenes or scene.keys() - allowed:
+            raise ValueError(f"原场编号重复或混入非原稿字段 {name}")
+        span = _source_span(scene, ranks)
+        scenes[name] = span
+        covered.update(span)
+        _collect_points(scene.get("points"), name, span, lines, ranks, points, directed=directed)
+    for item in _rows(plan.get("context_ranges", []), "context_ranges"):
+        if item.keys() - {"source", "last_source", "reason"}:
+            raise ValueError("资料区间只含原文位置和理由")
+        _word(item, "reason")
+        covered.update(_source_span(item, ranks))
+    if len(covered) != len(lines):
+        missing = [loc for loc, rank in ranks.items() if rank not in covered]
+        raise ValueError(f"原稿仍有未归入场次或制作资料的位置 {missing[:5]}")
+    return scenes, points, lines, ranks
+
+
+def validate_facts(facts, records):
+    spans, points, lines, ranks = source_inventory(facts, records, directed=True)
+    cited = set()
+    starts = [span.start for span in spans.values()]
+    if starts != sorted(starts):
+        raise ValueError("原稿事实按原文出场顺序登记；回到之前的场景可另记连续片段")
+    for scene in facts["scenes"]:
+        if scene.keys() - {"id", "episode", "source", "last_source", "points"} or not scene["points"]:
+            raise ValueError(f"原稿事实只写本场原文和发生的变化，尚不编组或写镜头 {scene['id']}")
+        _word(scene, "episode")
+        for point in scene["points"]:
+            _word(point, "trigger")
+            for ref in point["basis"]:
+                rank = ranks[ref["source"]]
+                line = lines[ref["source"]].strip()
+                header = PICTURE.match(line)
+                if rank in spans[scene["id"]] and (not header or
+                        (line[header.end():].strip() and ref["quote"].strip() not in header.group())):
+                    cited.add(rank)
+    ordered = list(lines.values())
+    locations = list(lines)
+    narrative = set().union(*spans.values())
+    covered_pictures = 0
+    for start, text in enumerate(ordered):
+        if start not in narrative or not PICTURE.match(text.strip()):
+            continue
+        end = start + 1
+        while end < len(ordered) and end in narrative and not PICTURE.match(ordered[end].strip()):
+            end += 1
+        # Stop at the end of the natural scene containing the numbered heading.
+        stop = max(span.stop for span in spans.values() if start in span)
+        if not any(pos in cited for pos in range(start, min(end, stop))):
+            raise ValueError(f"编号画面缺少本处原文依据 {locations[start]} {text[:44]}")
+        covered_pictures += 1
+    return {"scenes": len(spans), "points": len(points), "numbered_pictures": covered_pictures}
+
+
+def plan_with_facts(draft, facts, *, final=False):
+    """Compose without retyping facts. Final revisions may add scenes and observations."""
+    if not isinstance(draft, dict) or draft.keys() - {"scenes", "context_ranges"}:
+        raise ValueError("组计划只含 scenes 与已登记的资料区间")
+    originals = {s["id"]: s for s in facts["scenes"]}
+    scenes = _rows(draft.get("scenes"), "scenes")
+    ids = [_word(s, "id") for s in scenes]
+    if [sid for sid in ids if sid in originals] != list(originals) or (not final and len(ids) != len(originals)):
+        raise ValueError("组计划须依原序覆盖每个已封存的原场")
+    result = []
+    for scene in scenes:
+        original = originals.get(scene["id"])
+        if original is None:
+            result.append(scene)
+            continue
+        for key in ("source", "last_source", "episode"):
+            if key in scene and scene[key] != original.get(key):
+                raise ValueError(f"组计划改变了原场的 {key}：{scene['id']}")
+        if "points" in scene:
+            old = {p["id"]: p for p in original["points"]}
+            given = _rows(scene["points"], "points")
+            if [p for p in given if p.get("id") in old] != original["points"] or (not final and given != original["points"]):
+                raise ValueError(f"组计划遗漏或改写了封存的原稿事项 {scene['id']}")
+        result.append({**original, **scene})
+    if "context_ranges" in draft and draft["context_ranges"] != facts.get("context_ranges", []):
+        raise ValueError("组计划的资料区间与独立登记不符")
+    return {**facts, "scenes": result}
+
+
+def directing_plan(plan, records, version=1, voices=()):
+    """Validate the scene rehearsal and source-cited, pre-numbering group boundaries."""
+    spans, _, lines, ranks = source_inventory(plan, records, directed=True)
+    owners = {}
+    shared = []
+    for index, scene in enumerate(plan["scenes"]):
+        sid = scene["id"]
+        episode = _word(scene, "episode")
+        _word(scene, "staging")
+        groups = _rows(scene.get("groups"), "groups")
+        if not groups or "shared_group" in scene:
+            shared.append((index, episode, _word(scene, "shared_group")))
+        for group in groups:
+            gid = _word(group, "id")
+            if gid in owners or group.keys() - {"id", "basis", "question", "trigger", "payoff", "attention", "point_ids"}:
+                raise ValueError(f"剧情组重复或在首排定组时混入镜头字段 {gid}")
+            if not any(ranks[p] in spans[sid] for p in _source_basis(group, lines)):
+                raise ValueError(f"剧情组缺少本场原文依据 {gid}")
+            for field in ("question", "trigger", "payoff"):
+                _word(group, field)
+            steps = group.get("attention")
+            if version == 1 and (not isinstance(steps, list) or not steps or not all(isinstance(s, str) and s.strip() for s in steps)):
+                raise ValueError(f"缺少组内观看顺序 {gid}")
+            owners[gid] = (index, episode)
+    for index, episode, gid in shared:
+        owner = owners.get(gid)
+        if not owner or owner[1] != episode or abs(owner[0] - index) != 1:
+            raise ValueError(f"跨场共用镜组须属于本原集的相邻场 {gid}")
+        adjacent = plan["scenes"][owner[0]]["groups"]
+        boundary = adjacent[-1] if owner[0] < index else adjacent[0]
+        if boundary["id"] != gid:
+            raise ValueError(f"共用镜须在两场相接的组界 {gid}")
+    assigned = group_points(plan)
+    if version in (2, 3):
+        VIEW["moments"](plan, spans, lines, ranks, assigned, voices, _source_basis, version=version)
+    return len(owners)
+
+
+def group_points(plan):
+    """Each registered source change may be shown by several groups and shots."""
+    groups = {g["id"]: g for scene in plan["scenes"] for g in scene["groups"]}
+    owners = {}
+    points = {}
+    for scene in plan["scenes"]:
+        candidates = {g["id"] for g in scene["groups"]}
+        if "shared_group" in scene:
+            candidates.add(scene["shared_group"])
+        for point in scene["points"]:
+            owners[point["id"]] = candidates
+            points[point["id"]] = point
+    assigned = {pid: set() for pid in owners}
+    for gid, group in groups.items():
+        ids = group.get("point_ids", [])
+        if not isinstance(ids, list) or any(not isinstance(pid, str) for pid in ids) or len(set(ids)) != len(ids):
+            raise ValueError(f"剧情组的 point_ids 应列出本场互异的原文事项 {gid}")
+        for pid in ids:
+            if gid not in owners.get(pid, ()):
+                raise ValueError(f"剧情组引用了其他场或不存在的原文事项 {gid}/{pid}")
+            assigned[pid].add(gid)
+    for pid, candidates in owners.items():
+        if assigned[pid]:
+            continue
+        if len(candidates) == 1:
+            assigned[pid] = candidates
+            continue
+        matches = {gid for gid in candidates if any(
+            p["source"] == g["source"] and (p["quote"] in g["quote"] or g["quote"] in p["quote"])
+            for p in points[pid]["basis"] for g in groups[gid]["basis"])}
+        if len(matches) != 1:
+            raise ValueError(f"同场有多个剧情组，请在承载这处变化的组用 point_ids 指向 {pid}")
+        assigned[pid] = matches
+    return assigned
+
+
+def first_view(cut):
+    """Only the actual first-pass picture and sound go to the reader."""
+    lines = []
+    for number, scene in enumerate(cut["scenes"], 1):
+        lines.append(f"原场 {number:03d}  {scene['first_shot']}–{scene['last_shot']}")
+    fields = (("framing", "景别"), ("position", "机位"), ("composition", "构图"), ("movement", "运镜"),
+              ("action", "动作"), ("expression", "表演"), ("visible", "可见画面"), ("environment", "环境"),
+              ("light", "光"), ("sound", "声音"), ("cut_on", "切出"))
+    for ep in cut["timeline"]["episodes"]:
+        lines.append(f"\n制作集 {ep['id']}")
+        for seg in ep["segments"]:
+            lines.append(f"\n生成段 {seg['id']}")
+            for shot in seg["shots"]:
+                lines.append(f"{shot['id']}  {shot['start']}–{shot['end']} 秒")
+                lines.extend(f"{label}  {shot[key]}" for key, label in fields)
+                for event in seg["voices"]:
+                    if shot["start"] <= event["start"] < shot["end"]:
+                        lines.append(f"段内 {event['start']}–{event['end']} 秒  {event['speaker']}（{event['kind']}）  {event['text']}")
+                    elif event["start"] < shot["start"] < event["end"]:
+                        lines.append(f"承接上镜话音  {event['speaker']}（{event['id']}），至段内 {event['end']} 秒")
+    return "\n".join(lines) + "\n"
+
+
+def singleton_scenes(cut):
+    counts = {g["id"]: len(g["shots"]) for g in cut["manuscript"]["groups"]}
+    return [s["id"] for s in cut["plan"]["scenes"] if any(
+        counts[a["id"]] == counts[b["id"]] == 1 for a, b in zip(s["groups"], s["groups"][1:]))]
+
+
+def first_readback(cut, review, records):
+    if review.get("mode") not in ("independent", "self_read"):
+        raise ValueError("请如实登记独立读者或作者隔稿自读")
+    if cut.get("directing_version") in (2, 3):
+        raise ValueError("新版读评需要先封存原稿观察与首排观感")
+    shots = {s["id"]: s for ep in cut["timeline"]["episodes"] for seg in ep["segments"] for s in seg["shots"]}
+    playback = {s["id"]: [e["text"] for e in seg["voices"] if s["start"] <= e["start"] < s["end"]]
+                for ep in cut["timeline"]["episodes"] for seg in ep["segments"] for s in seg["shots"]}
+    ranks = {sid: i for i, sid in enumerate(shots)}
+    scenes = {s["id"]: s for s in cut["scenes"]}
+    spans, _, lines, source_ranks = source_inventory(cut["plan"], records, directed=True)
+    flagged = set(singleton_scenes(cut))
+    rows = _rows(review.get("scenes"), "scenes")
+    if [r.get("scene") for r in rows] != list(scenes):
+        raise ValueError("首排读评须按原场顺序覆盖全剧，每场一次")
+    for row in rows:
+        scene = row["scene"]
+        _word(row, "readback")
+        if not any(source_ranks[p] in spans[scene] for p in _source_basis(row, lines)):
+            raise ValueError(f"读评的原文依据在本场以外 {scene}")
+        if row.get("status") not in ("clear", "revise"):
+            raise ValueError(f"逐场标明可看清或需回修 {scene}")
+        if row["status"] == "revise":
+            _word(row, "issue")
+        if scene in flagged:
+            _word(row, "boundary_read")
+        sid = _word(row, "shot")
+        span = scenes[scene]
+        if sid not in ranks or not ranks[span["first_shot"]] <= ranks[sid] <= ranks[span["last_shot"]]:
+            raise ValueError(f"首排读评引用本场以外的镜 {sid}")
+        quote = _word(row, "quote").strip()
+        fields = ("action", "expression", "visible", "sound", "framing", "position", "composition",
+                  "movement", "environment", "light", "cut_on")
+        if not any(quote in shots[sid][key] for key in fields) and not any(quote in text for text in playback[sid]):
+            raise ValueError(f"首排读评引文不在实际镜内 {sid}")
+    return {"mode": review["mode"], "scenes": len(rows), "reread_boundaries": sorted(flagged),
+            "to_revise": [r["scene"] for r in rows if r["status"] == "revise"]}
+
+
+def directed_delivery(cut, first_read, review, shot_lines, proofs, records=()):
+    """Bind printed scene ranges, point evidence and first-reader findings to the final members."""
+    ordered = [r["shot"] for r in cut["projection"]]
+    ranks = {sid: i for i, sid in enumerate(ordered)}
+    owner = {r["shot"]: r["group"] for r in cut["projection"]}
+    assigned = group_points(cut["plan"])
+    for pid, parts in proofs.items():
+        if pid not in assigned or any(owner[key[2]] not in assigned[pid] for key in parts.values()):
+            raise ValueError(f"成稿引文落在没有承载这处原文变化的剧情组 {pid}")
+    ranges = {s["id"]: set(ordered[ranks[s["first_shot"]]:ranks[s["last_shot"]] + 1])
+              for s in cut["scenes"]}
+    rows = review["scene_reviews"]
+    covered = {sid: set() for sid in ranges}
+    for row in rows:
+        scene = row["scene_id"]
+        if scene not in ranges:
+            raise ValueError(f"二排缺少封存的剧情组 {scene}")
+        first, last = ranks[row["first_shot"]], ranks[row["last_shot"]]
+        covered[scene].update(ordered[first:last + 1])
+    if covered != ranges:
+        raise ValueError("二排实际审读的镜号与定稿剧情组归属不符")
+    if cut.get("directing_version") in (2, 3):
+        evidence = VIEW["printed"](cut, review, shot_lines)
+        resolved = VIEW["resolutions"](cut, first_read, review, evidence, records)
+        return {"printed_point_occurrences": sum(map(len, proofs.values())), "watch_occurrences": len(evidence),
+                "first_read_resolutions": resolved}
+    needed = {row["scene"] for row in first_read["scenes"] if row["status"] == "revise"}
+    seen = set()
+    for row in _rows(review.get("first_read_resolutions", []), "first_read_resolutions"):
+        scene = _word(row, "scene")
+        key = _printed_point(row, shot_lines)
+        if scene not in needed or scene in seen or key[2] not in ranges[scene]:
+            raise ValueError(f"首排问题的二排复核归属有误 {scene}")
+        _word(row, "decision")
+        seen.add(scene)
+    if needed != seen:
+        raise ValueError(f"首排读评指出的问题仍缺二排成稿复核 {sorted(needed-seen)}")
+    return {"printed_point_occurrences": sum(map(len, proofs.values())), "first_read_resolutions": len(seen)}
+
+
+def _printed_point(evidence, shot_lines):
+    key = tuple(_word(evidence, name) for name in ("episode", "segment", "shot"))
+    quote = _word(evidence, "quote").strip()
+    if not any(quote in line and not EDITORIAL_NOTE.match(line) for line in shot_lines.get(key, ())):
+        raise ValueError(f"引文不在所指成稿镜内 {key}")
+    return key
+
+
+def _cue_clocks(timeline):
+    shots, voices = {}, {}
+    clock = Decimal(0)
+    for episode in timeline["episodes"]:
+        source = episode.get("source_episode", episode["id"])
+        for seg in episode["segments"]:
+            for item in seg["shots"]:
+                key = episode["id"], seg["id"], item["id"]
+                shots[key] = (len(shots), source, clock + Decimal(str(item["start"])),
+                              clock + Decimal(str(item["end"])))
+            for item in seg["voices"]:
+                key = source, item["id"]
+                start = clock + Decimal(str(item["start"]))
+                end = clock + Decimal(str(item["end"]))
+                if key in voices:
+                    start, end = min(start, voices[key][0]), max(end, voices[key][1])
+                voices[key] = start, end
+            clock += Decimal(str(seg["duration"]))
+    return shots, voices
+
+
+def cue_checks(timeline, shot_lines, review, previous=None):
+    """Check only declared timing promises against the locked shot and sound tracks."""
+    shots, voices = _cue_clocks(timeline)
+    signatures, marked = {}, set()
+    for row in _rows(review.get("cue_checks", []), "cue_checks"):
+        identifier, kind = _word(row, "id"), _word(row, "kind")
+        key = _printed_point(row, shot_lines)
+        rank, source, start, end = shots[key]
+        if identifier in signatures:
+            raise ValueError(f"时序核对编号重复 {identifier}")
+        origin = key
+        if "from" in row:
+            ref = row["from"]
+            if not isinstance(ref, dict):
+                raise ValueError(f"时序起镜格式无效 {identifier}")
+            origin = tuple(_word(ref, name) for name in ("episode", "segment", "shot"))
+            if origin not in shots:
+                raise ValueError(f"找不到时序起镜 {origin}")
+        if kind == "direct_cut":
+            if shots[origin][0] + 1 != rank:
+                raise ValueError(f"要求直接切入的两镜之间另有镜头 {identifier}")
+            signature = (kind, key, origin)
+        elif kind in ("cut_after_voice", "action_before_voice"):
+            voice = _word(row, "voice")
+            if (source, voice) not in voices:
+                raise ValueError(f"本原集找不到话音 {voice}")
+            onset, finish = voices[source, voice]
+            if kind == "cut_after_voice":
+                edge = _word(row, "edge")
+                if edge not in ("in", "out") or "from" in row:
+                    raise ValueError(f"切点需指定本镜 in 或 out {identifier}")
+                boundary = start if edge == "in" else end
+                if finish > boundary + EPSILON:
+                    raise ValueError(f"{identifier} 切点早于 {voice} 话尾 {finish-boundary} 秒")
+                marked.add(key)
+                signature = (kind, key, voice, edge)
+            else:
+                _word(row, "basis")
+                value = str(row.get("seconds", ""))
+                if not re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", value) or Decimal(value) <= 0:
+                    raise ValueError(f"需给出正数的动作排演秒数 {identifier}")
+                first, episode, begins, _ = shots[origin]
+                if episode != source or first > rank:
+                    raise ValueError(f"动作起镜应在同原集、结束镜以前或本镜 {identifier}")
+                available = min(end, onset) - begins
+                if onset < start - EPSILON or Decimal(value) > available + EPSILON:
+                    raise ValueError(f"{identifier} 先完成动作再发声，实际最多可用 {available} 秒")
+                signature = (kind, key, origin, voice, Decimal(value))
+        else:
+            raise ValueError(f"未知时序核对类型 {kind}")
+        signatures[identifier] = signature
+    for key, lines in shot_lines.items():
+        for line in lines:
+            if (not EDITORIAL_NOTE.match(line) and re.search(r"(?:说完|讲完|话音落完)[，、 ]*(?:才|再)切", line)
+                    and key not in marked):
+                raise ValueError(f"镜内明确说完才切，需登记该话音与切入或切出点 {key}")
+    if previous is not None and signatures != previous:
+        raise ValueError("成品与二排登记的动作、话音或切点不对应")
+    return signatures
+
+
+def storyboard_points(plan, records, review, timeline, shot_lines, *, directed=False):
+    """Freeze the second pass as individual evidence occurrences, including both sides of cuts."""
+    added = _rows(review.get("added_scenes", []), "added_scenes")
+    scenes, expected, lines, ranks = source_inventory(plan, records, added, directed=directed)
+    order = (shot["id"] for ep in timeline["episodes"] for seg in ep["segments"] for shot in seg["shots"])
+    positions = {identifier: rank for rank, identifier in enumerate(order)}
+    reviews = _rows(review.get("scene_reviews"), "scene_reviews")
+    ranges = {}
+    for row in reviews:
+        scene = _word(row, "scene_id")
+        if scene not in scenes:
+            raise ValueError(f"二排引用了未登记原场 {scene}")
+        first, last = positions[row["first_shot"]], positions[row["last_shot"]]
+        ranges.setdefault(scene, []).append(range(first, last + 1))
+        _collect_points(row.get("added_points", []), scene, scenes[scene], lines, ranks, expected, directed=directed)
+    resolved, merged, proofs = set(), {}, {}
+    for row in reviews:
+        for point in _rows(row.get("points", []), "scene_reviews.points"):
+            pid = _word(point, "point_id")
+            if expected.get(pid) != row["scene_id"] or pid in resolved:
+                raise ValueError(f"剧情变化重复或不属于本场 {pid}")
+            resolved.add(pid)
+            status = point.get("status", "filmed")
+            if status in ("context", "merged"):
+                _word(point, "reason")
+                if not any(ranks[s] in scenes[row["scene_id"]] for s in _source_basis(point, lines)):
+                    raise ValueError(f"处置理由的原稿依据不在本场 {pid}")
+                if status == "merged":
+                    merged[pid] = _word(point, "into")
+                continue
+            if status != "filmed":
+                raise ValueError(f"未知剧情变化处置 {pid} {status}")
+            evidence = _rows(point.get("evidence"), "points.evidence")
+            if not evidence:
+                raise ValueError(f"剧情变化缺少分镜落点 {pid}")
+            parts = {}
+            for number, item in enumerate(evidence, 1):
+                key = _printed_point(item, shot_lines)
+                part = _word(item, "part") if "part" in item else str(number)
+                if part in parts or not any(positions[key[2]] in span for span in ranges[row["scene_id"]]):
+                    raise ValueError(f"剧情变化的落点重复或不在本场镜号范围 {pid} {part}")
+                parts[part] = list(key)
+            proofs[pid] = parts
+    if missing := expected.keys() - resolved:
+        raise ValueError(f"二排仍有剧情变化未核对 {sorted(missing)[:8]}")
+    for pid, target in merged.items():
+        if target not in proofs:
+            raise ValueError(f"合并的剧情变化应指向有镜内证据的事项 {pid} → {target}")
+    if directed:
+        requirements = [p for scene in [*plan["scenes"], *added] for p in scene["points"]]
+        requirements.extend(p for row in reviews for p in row.get("added_points", []))
+        cited = {p["point_id"]: p.get("evidence", []) for row in reviews for p in row.get("points", [])}
+        for point in requirements:
+            if "view" not in point:
+                continue
+            pid = merged.get(point["id"], point["id"])
+            occurrences = cited.get(pid, [])
+            if len({e["quote"].strip() for e in occurrences}) < 2:
+                raise ValueError(f"原稿指定的拍法须分别指认两处可见事实 {pid}")
+            ordered = list(dict.fromkeys(positions[e["shot"]] for e in occurrences))
+            if point["view"] == "same_shot" and len(ordered) != 1:
+                raise ValueError(f"原稿要求同框或连续，举证却跨了切点 {pid}")
+            if point["view"] == "direct_cut" and (len(ordered) != 2 or ordered[1] != ordered[0] + 1):
+                raise ValueError(f"原稿指定的直接切换不是相邻两镜 {pid}")
+    return proofs
+
+
+def prompt_points(proofs, review, shot_lines, *, distinct_points=()):
+    remaining = {(pid, part) for pid, parts in proofs.items() for part in parts}
+    quotes = set()
+    for row in _rows(review.get("segment_reviews"), "segment_reviews"):
+        for point in _rows(row.get("point_evidence", []), "segment_reviews.point_evidence"):
+            pid = _word(point, "point_id")
+            key = _printed_point(point, shot_lines)
+            if key[:2] != (row["episode"], row["segment"]):
+                raise ValueError(f"成品证据写在其他生成段 {pid} {key}")
+            parts = proofs.get(pid, {})
+            matches = [part for part, place in parts.items() if tuple(place) == key]
+            part = point.get("part", matches[0] if len(matches) == 1 else None)
+            if not isinstance(part, str) or part not in matches or (pid, part) not in remaining:
+                raise ValueError(f"成品未对应二排的该项、分步和镜号，或重复举证 {pid} {key}")
+            if pid in distinct_points:
+                citation = pid, key, point["quote"].strip()
+                if citation in quotes:
+                    raise ValueError(f"同框中的不同事实应分别指认成品原句 {pid}")
+                quotes.add(citation)
+            remaining.remove((pid, part))
+    if remaining:
+        raise ValueError(f"成品仍缺二排确认的镜内变化 {sorted(remaining)[:8]}")
+    return {"filmed_points": len(proofs), "printed_occurrences": sum(map(len, proofs.values()))}
+
+
+def main():
+    workflow = run_path(str(Path(__file__).with_name("workflow_io.py")))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("run", type=Path)
+    parser.add_argument("--stage", type=int, choices=(2, 3), required=True)
+    args = parser.parse_args()
+    base = args.run / "deliverables" / workflow["NAMES"][args.stage]
+    body = workflow["plain"](base.with_suffix(".txt"))
+    if workflow["plain"](base.with_suffix(".docx")) != body:
+        raise ValueError(f"Word 和 TXT 正文不一致 {base.name}")
+    timeline = workflow["load"](args.run / "work" / f"timeline-stage{args.stage}.json")
+    print(json.dumps(check_printed(body, timeline, args.stage), ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

@@ -28,13 +28,21 @@ def verify_package(variant):
     frontmatter=(package/'SKILL.md').read_text(encoding='utf-8').split('---',2)
     require(len(frontmatter)==3 and 'name: '+package.name in frontmatter[1].splitlines()
             and 'description:' in frontmatter[1],'Invalid skill entrypoint: '+package.name)
+    if release := re.search(r'^  version: (v\d+\.\d+\.\d+)$', frontmatter[1], re.M):
+        require(release[1] == manifest['version'], 'Skill entry and release version differ: '+package.name)
     ui=(package/'agents/openai.yaml').read_text(encoding='utf-8')
     require('$'+package.name+' ' in ui and variant in ui, 'Invalid UI metadata: '+package.name)
     for path in package.rglob('*.md'):
         text=path.read_text(encoding='utf-8')
         require(not re.search(r'\[TODO:|MockLLM',text),'Unfinished skill scaffold')
         for relative in re.findall(r'\]\(([^)]+)\)',text):
-            require((path.parent/relative).resolve().is_file(),'Missing skill reference '+relative)
+            filename, _, anchor = relative.partition('#')
+            target = (path.parent/filename).resolve() if filename else path
+            require(target.is_file(),'Missing skill reference '+relative)
+            if anchor:
+                headings = re.findall(r'^#{1,6} (.+?)\s*$', target.read_text(encoding='utf-8'), re.M)
+                anchors = {re.sub(r'[^\w -]', '', title.lower()).replace(' ', '-') for title in headings}
+                require(anchor in anchors,'Missing skill heading '+relative)
     return helper, {'skill':package.name,'version':manifest['version'],
                     'skill_files':len(manifest['files']),'resources':len(bound)}
 
@@ -42,7 +50,6 @@ def verify(*,run_tests=True,original_machine=False):
     helpers,packages={},{}
     for variant in VARIANTS:
         helpers[variant],packages[variant]=verify_package(variant)
-    require(len({p['version'] for p in packages.values()})==1,'Inconsistent release versions')
     helper=helpers['4-15s']
     originals=load(AUDIT/'source-manifest.json')
     for entry in originals:

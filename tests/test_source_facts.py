@@ -1,0 +1,213 @@
+"""v0.3.4 rehearsal, first-cut editing and source-grounded second reading."""
+from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+from test_viewing import DIRECT, IO, LOC, LOC2, VERIFY, VIEW, basis, member, show
+
+
+def point(pid, quote, trigger, loc=LOC):
+    return dict(id=pid, basis=basis(quote, loc), trigger=trigger, expect=quote)
+
+
+def step(mid, pid, edit, subject, change, **extra):
+    return dict(id=mid, point=pid, edit=edit, reason="看清" + change, trigger=change,
+                subject=subject, change=change, channel="picture", **extra)
+
+
+def example():
+    rows = [dict(location=LOC, text="船还没停，她的手仍握着缆绳。"),
+            dict(location=LOC2, text="听到准许，她松开了手。")]
+    facts = {"scenes": [dict(id="A", episode="E01", source=LOC, last_source=LOC2, points=[
+        point("P1", "仍握着缆绳", "船还没停"), point("P2", "她松开了手", "听到准许", LOC2)])]}
+    group = dict(id="G", question="她等到什么时候", trigger="船向岸边靠", payoff="获准才能松手",
+                 basis=basis("仍握着缆绳"), attention=[
+                     step("W1", "P1", "start", "拳头", "绳圈绷紧"),
+                     step("W2", "P2", "cut", "绳头", "末圈落地")])
+    draft = {"scenes": [dict(id="A", staging="站在船尾顺绳看向岸上，船停稳才放开。", groups=[group])]}
+    manuscript = {"groups": [dict(id="G", shots=[
+        member("拳头", 5, [show("W1", "action", "绳圈绷紧")], action="绳圈绷紧"),
+        member("脚边", 2, [show("W2", "action", "末圈落地")], action="末圈落地")])]}
+    return rows, facts, draft, manuscript
+
+
+class SourceToScreen(unittest.TestCase):
+    def test_numbered_pictures_have_local_source_evidence_and_notes_are_separate(self):
+        records = [dict(location=str(i), text=t) for i, t in enumerate(
+            ["画面1", "手停在闸把上", "画面2：她抬起头", "资料", "画面3（索引）"])]
+        facts = dict(scenes=[dict(id="A", episode="E1", source="0", last_source="2",
+                                  points=[point("P1", "手停", "来声", "1")])],
+                     context_ranges=[dict(source="3", last_source="4", reason="制作索引")])
+        with self.assertRaisesRegex(ValueError, "编号画面"):
+            VERIFY["validate_facts"](facts, records)
+        facts["scenes"][0]["points"].append(point("P2", "抬起头", "听清", "2"))
+        self.assertEqual(VERIFY["validate_facts"](facts, records)["numbered_pictures"], 2)
+        for key, value in [("groups", []), ("staging", "从成员镜反推")]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                VERIFY["validate_facts"](dict(facts, scenes=[dict(facts["scenes"][0], **{key: value})]), records)
+
+    def test_each_fact_is_scored_and_authored_edits_survive_actual_compilation(self):
+        raw, facts, draft, manuscript = example()
+        plan = VERIFY["plan_with_facts"](draft, facts)
+        verify = lambda: VERIFY["directing_plan"](plan, raw, 3)
+        build = lambda: DIRECT["compile_cut"](plan, manuscript, [], 3)
+        verify()
+        self.assertEqual(len(build()["projection"]), 2)
+        steps = plan["scenes"][0]["groups"][0]["attention"]
+        steps[1]["point"] = "P1"
+        with self.assertRaisesRegex(ValueError, "未在承载"): verify()
+        steps[1]["point"] = "P2"
+        steps[1]["edit"] = "shift"
+        with self.assertRaisesRegex(ValueError, "同一镜"): build()
+        actors = manuscript["groups"][0]["shots"]
+        actors[0]["shows"] += actors[1]["shows"]
+        actors[0]["action"] += "，随后末圈落地"
+        actors.pop()
+        self.assertEqual(len(build()["projection"]), 1)
+        steps[1]["edit"] = "cut"
+        with self.assertRaisesRegex(ValueError, "相邻两镜"): build()
+        steps[1]["edit"] = "hold"
+        steps[1]["reason"] = ""
+        with self.assertRaisesRegex(ValueError, "reason"): verify()
+        with self.assertRaisesRegex(ValueError, "改写"):
+            VERIFY["plan_with_facts"]({"scenes":[dict(draft["scenes"][0], points=[])]}, facts)
+
+    def test_explicit_same_frame_and_direct_cut_even_across_groups(self):
+        _, facts, draft, manuscript = example()
+        scene = facts["scenes"][0]
+        scene["points"] = [dict(scene["points"][0], view="same_shot")]
+        groups = draft["scenes"][0]["groups"]
+        first, second = groups[0]["attention"]
+        second.update(point="P1", edit="start")
+        groups[0].update(attention=[first], point_ids=["P1"])
+        groups.append(dict(groups[0], id="G2", attention=[second]))
+        actors = manuscript["groups"][0]["shots"]
+        manuscript["groups"].append(dict(id="G2", shots=[actors.pop()]))
+        plan = VERIFY["plan_with_facts"](draft, facts)
+        with self.assertRaisesRegex(ValueError, "同一镜"): DIRECT["compile_cut"](plan, manuscript, [], 3)
+        scene["points"][0]["view"] = "direct_cut"
+        self.assertEqual(len(DIRECT["compile_cut"](plan, manuscript, [], 3)["projection"]), 2)
+
+    def test_same_scene_earlier_reaction_cannot_clear_later_one(self):
+        raw, facts, draft, manuscript = example()
+        plan = VERIFY["plan_with_facts"](draft, facts)
+        cut = dict(DIRECT["compile_cut"](plan, manuscript, [], 3), plan=plan, directing_version=3)
+        notes = {"scenes":[dict(points=[dict(id="O1",basis=basis("握着缆绳")), dict(id="O2",basis=basis("松开了手", LOC2))])]}
+        one = dict(id="F1", observation="O1", status="clear", channel="picture", decision="仍握绳",
+                   moment="W1", shot="M001", field="action", quote="绳圈绷紧")
+        two = dict(one, id="F2", observation="O2")
+        check = lambda: VIEW["findings"](dict(findings=[one,two]), notes, cut, raw, VERIFY["_source_basis"])
+        with self.assertRaisesRegex(ValueError, "不能证明"): check()
+        two.update(moment="W2", shot="M002", quote="末圈落地")
+        self.assertEqual(check()["F2"], basis("松开了手", LOC2))
+        two["moment"] = "W1"
+        with self.assertRaisesRegex(ValueError, "同一次"): check()
+        # Two different observations within one paragraph must also use the actual short quote.
+        self.assertFalse(VIEW["same_citation"](basis("第一句前捏着"), basis("第二句后松开")))
+
+    def test_same_moment_on_two_shots_cannot_use_pre_cue_occurrence(self):
+        raw, facts, draft, manuscript = example()
+        plan = VERIFY["plan_with_facts"](draft, facts)
+        steps = plan["scenes"][0]["groups"][0]["attention"]
+        steps[0]["voice"] = dict(id="V1", phrase="Hold.", relation="during")
+        later = manuscript["groups"][0]["shots"][1]
+        later["shows"].insert(0, show("W1", "visible", "蓝线仍紧"))
+        later["visible"] = "蓝线仍紧"
+        later["playback"] = [dict(id="V1", start=0, end=1)]
+        voice = dict(id="V1", text="Hold.", speaker="A", kind="现场对白")
+        cut = dict(DIRECT["compile_cut"](plan, manuscript, [voice], 3), plan=plan, directing_version=3)
+        self.assertEqual([p["voice_cues"] for p in cut["projection"]], [[], ["W1"]])
+        finding = dict(id="F1", basis=basis("仍握着缆绳"), status="clear", channel="picture", decision="看清",
+                       moment="W1", shot="M001", field="action", quote="绳圈绷紧")
+        with self.assertRaisesRegex(ValueError, "声窗"):
+            VIEW["findings"](dict(findings=[finding]), {"scenes":[]}, cut, raw, VERIFY["_source_basis"])
+
+    def test_normal_entry_freezes_reads_compiles_retries_and_restarts_from_facts(self):
+        raw, facts, draft, manuscript = example()
+        with TemporaryDirectory() as temp:
+            base = Path(temp)
+            src, run = base/"原稿.txt", base/"作品"
+            src.write_text("\n".join(r["text"] for r in raw), encoding="utf8")
+            def save(name, data):
+                dest = base/(name + ".json")
+                IO["atomic_json"](dest, data)
+                return dest
+            def ack(stage):
+                data = IO["read_chunk"](run, stage, 1, 100)
+                IO["acknowledge"](run, stage, 1, data["end"], data["chunk_sha256"], "逐场阅读")
+            state = IO["initialize"](src, run)
+            self.assertEqual((state["directing_version"], state["package_version"]), (3,"v0.3.4"))
+            ack(1)
+            IO["atomic_json"](run/"work/translation-patch.json", dict(source_sha256=IO["sha"](src), replacements=[]))
+            IO["atomic_json"](run/"work/voices.json", [])
+            dest = run/"deliverables"/IO["NAMES"][1]
+            IO["export"](src, dest.with_suffix(".docx"), dest.with_suffix(".txt"))
+            review = dict(complete_range="全剧", semantic_review=True, scope_review=True, continuity_review=True, issues=[])
+            IO["commit"](run, 1, save("review", review))
+            ack(2)
+            with self.assertRaisesRegex(ValueError, "source-facts"): IO["source_plan"](run, save("分组", draft))
+            frozen = IO["source_facts"](run, save("原稿事实", facts))
+            self.assertEqual(frozen, IO["source_facts"](run, save("幂等", facts)))
+            IO["source_plan"](run, save("分组", draft))
+            cut = IO["first_cut"](run, save("成员", manuscript))
+            self.assertEqual(cut["episode_readback"][0]["shots"], 2)
+            self.assertIn("末圈落地", IO["first_view"](run))
+            self.assertEqual(IO["load"](run/cut["snapshot"])["source_facts_sha256"], frozen["sha256"])
+            old = deepcopy(facts)
+            old["scenes"][0]["points"][1]["trigger"] = "提早松手"
+            with self.assertRaisesRegex(ValueError, "封存"): IO["source_facts"](run, save("改写", old))
+            source_notes = {"scenes":[dict(id="另读", source=LOC, last_source=LOC2, points=[
+                dict(id="O1", basis=basis("握着缆绳"), expect="第一状态"),
+                dict(id="O2", basis=basis("松开了手", LOC2), expect="第二状态")])]}
+            obs = IO["first_read"](run, save("观察", source_notes), "source")
+            screen = {"scenes":[dict(scene=1, readback="两处按序出现", shot="M002", field="action", quote="末圈落地")]}
+            scr = IO["first_read"](run, save("声画", screen), "screen")
+            findings = [
+                dict(id="F1", observation="O1", status="clear", channel="picture", decision="第一状态",
+                     moment="W1", shot="M001", field="action", quote="绳圈绷紧"),
+                dict(id="F2", observation="O2", point="P2", status="revise", channel="picture", decision="明确落点",
+                     shot="M002", field="action", quote="末圈落地")]
+            IO["first_read"](run, save("对读", dict(mode="self_read", first_cut_sha256=cut["sha256"],
+                source_read_sha256=obs["sha256"], screen_read_sha256=scr["sha256"], findings=findings)))
+            manuscript["groups"][0]["shots"][1]["action"] = "末圈落地，停在刻线右侧"
+            manuscript["groups"][0]["shots"][1]["shows"][0]["quote"] = "停在刻线右侧"
+            manuscript["changes"] = [dict(before=["G"], after=["G"], reason="区分两个落点")]
+            IO["final_cut"](run, save("定稿", manuscript))
+            board = IO["load"](run/"work/timeline-stage2.json")
+            idx = IO["load"](Path(IO["PACKAGE"])/"references/reference-reading.json")
+            places = [dict(episode="P001", segment="S001", shot=sid, quote=q)
+                      for sid, q in (("M001","绳圈绷紧"),("M002","停在刻线右侧"))]
+            for stage in (2, 3):
+                if stage == 3:
+                    ack(3)
+                    IO["atomic_json"](run/"work/timeline-stage3.json", board)
+                action, tail = ("动作","镜末") if stage == 2 else ("主体动作","切出画面")
+                body = base/f"{stage}.txt"
+                body.write_text(f"制作集 P001 ｜ E01\n生成段 S001 ｜ 00:00 起 ｜ 7 秒\n"
+                    f"M001 ｜ 00:00–00:05 ｜ 5 秒\n{action} 绳圈绷紧\n{tail} 手离开台面\n"
+                    f"M002 ｜ 00:05–00:07 ｜ 2 秒\n{action} 末圈落地，停在刻线右侧\n{tail} 手离开台面", encoding="utf8")
+                out = run/"deliverables"/IO["NAMES"][stage]
+                IO["export"](body, out.with_suffix(".docx"), out.with_suffix(".txt"))
+                roles = ["stage2_reference_1","stage2_reference_2","stage2_reference_3"] if stage == 2 else ["stage3_reference"]
+                rr = dict(review, cue_checks=[], reference_uses={role: dict(places[0], first=idx[role]["passage"][0],
+                    last=idx[role]["passage"][1], decision="对齐指定位置") for role in roles})
+                if stage == 2:
+                    rr["scene_reviews"] = [dict(source=LOC, scene_id="A", first_shot="M001", last_shot="M002",
+                        decision="区分两个落点", evidence_shot="M002", quote=places[1]["quote"],
+                        points=[dict(point_id=f"P{i}", evidence=[pos]) for i,pos in enumerate(places,1)])]
+                    rr["first_read_resolutions"] = [dict(finding="F2", scene="A", decision="定位至第二处", shot="M001", moment="W1")]
+                    with self.assertRaisesRegex(ValueError, "这次触发"): IO["commit"](run, 2, save("错处", rr))
+                    rr["first_read_resolutions"][0].update(shot="M002", moment="W2")
+                else:
+                    rr["segment_reviews"] = [dict(episode="P001", segment="S001", evidence="按序可读", evidence_shot="M002",
+                        quote=places[1]["quote"], point_evidence=[dict(pos, point_id=f"P{i}") for i,pos in enumerate(places,1)])]
+                committed = IO["commit"](run, stage, save(f"审读{stage}", rr))
+                self.assertIn(frozen["snapshot"], committed["artifacts"])
+                self.assertTrue(committed["checks"]["body_equal"])
+            revised = IO["revise"](run, 2, "原文勘误", from_facts=True)
+            self.assertNotIn("first_cut", revised)
+            self.assertNotIn("source_facts", revised)
+            self.assertEqual(revised["stages"]["1"]["status"], "complete")
+            self.assertTrue((run/revised["revisions"][-1]["backup"]/frozen["snapshot"]).is_file())
+            self.assertEqual(frozen, IO["source_facts"](run, save("再次封存", facts)))

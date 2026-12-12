@@ -1,0 +1,42 @@
+{
+  "stage2_reference_1": {
+    "document_sha256": "3b5153af63e25f4207ffc71861351ad09431ecceaae9d223ce2747482df9efa8",
+    "records": 7903,
+    "ordered_sha256": "d2e7b0b1063048ec3f91476977e4335df8f12c2840efaee6a00f693e8d8a7d7e",
+    "passage": [
+      82,
+      101
+    ],
+    "method": "原声继续时，画面可换到刚刚获得信息的对象。找听者能够作出反应的具体词。"
+  },
+  "stage2_reference_2": {
+    "document_sha256": "55114b0dea177656fc9a5bf0e731cb3459067630e619b0952012903aab9ec503",
+    "records": 2029,
+    "ordered_sha256": "12e9eebe97a5e2261a105c34d6346249a18ebb0ddebd53e91bfb8a71f87a1efd",
+    "passage": [
+      56,
+      65
+    ],
+    "method": "机位、画内实物与有来源的声音共同决定证据在何时能被辨认。"
+  },
+  "stage2_reference_3": {
+    "document_sha256": "d603d1038c2bc7f86f3285b494801b03d7a5cb091f7b87579c2650efd285aab8",
+    "records": 4608,
+    "ordered_sha256": "2573acebd768aac87d1c1ebae3fcb79177938a5007363212ef056eb91813193d",
+    "passage": [
+      3560,
+      3569
+    ],
+    "method": "让观众在同框内看完连续的身体变化，换视点才确认前一动作造成的结果。"
+  },
+  "stage3_reference": {
+    "document_sha256": "7789e1e222e1493e98259a7123f199a00a41632e884ec098b524fbf0f50ff43a",
+    "records": 9866,
+    "ordered_sha256": "e01ce4064fe121921d52fe7a614f7369a929928ce3f135ff183ba33d8d61f8c5",
+    "passage": [
+      168,
+      201
+    ],
+    "method": "和参考剧本1的同场镜头对读，找回每镜的观看对象、末帧和原声接续，把已定分镜变成可单独执行的生成段。"
+  }
+}

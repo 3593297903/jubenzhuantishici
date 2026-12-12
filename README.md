@@ -1,6 +1,6 @@
 # 中文短剧三阶段工作流
 
-## v0.1.0
+## 5–30 秒 v0.3.4 与 4–15 秒 v0.1.0
 
 此版本提供两个可独立安装的 Codex 技能。时长范围指每个生成段，含两端。单镜可短于段长下限，两版的单集上限均为 90 秒。
 
@@ -30,7 +30,13 @@ $short-drama-script-to-video
 
 这是由当前Codex模型执行创作和审读的skill，Python只负责文件与确定性检查。无需额外模型API或密钥，不自动调用配音、视频生成、外发或发布服务。
 
-## 新设备快速开始
+## 新设备使用 5–30 秒版
+
+固定版本可直接[下载 v0.3.4 安装包](releases/v0.3.4/short-drama-script-to-video-5-30s-v0.3.4.zip)。ZIP 的 SHA-256 为 `755a9425b1f1644d4d69d630a94cb15891585013b5dd66a519814ff1464aa8eb`。
+
+使用 **v0.3.4 独立 ZIP**，按[跨设备安装与调用](docs/5-30s-portable.md)安装。包内含三份操作指令、四份完整 Word 范本和逐场复核方法。装好后新开聊天，附原剧本，发送 `$short-drama-script-to-video-5-30s` 即可。新批次先独立封存逐场的原稿事实和触发，再沿原稿排整场戏，在剧情组下决定留镜、移焦或切镜。程序按组内手稿编镜。首排把组内重要词句与实际画面逐项对应，分别封存原稿观察和声画观感并逐项对读，二排按原文回修并逐镜转写成品。旧批次可按原契约继续。
+
+## 从 v0.1.0 标签复现旧版安装
 
 需要Codex、Git、Python 3.10以上（推荐3.12）。克隆到任何可写目录：
 
@@ -76,7 +82,7 @@ python3 -m venv .venv
 |[install_skill.ps1](install_skill.ps1)|Windows便捷安装入口，调用同一个Python安装器|
 |[requirements.txt](requirements.txt)|明确的文档依赖版本|
 |[verify_project.py](verify_project.py)、[tests](tests)|可在新设备运行的自检、文件行为和迁移测试|
-|[4–15 秒发布清单](release-manifest.json)、[5–30 秒发布清单](release-manifest-5-30s.json)|每包 13 个文件的字节数和 SHA-256|
+|[4–15 秒发布清单](release-manifest.json)、[5–30 秒发布清单](release-manifest-5-30s.json)|各版本完整文件清单、字节数和 SHA-256|
 |[examples/test-run/deliverables](examples/test-run/deliverables)|真实走廊小样三阶段完整DOCX与TXT|
 |[小样六份成品 ZIP](examples/三阶段真实小样_六份成品.zip)|同一小样的便捷打包|
 |[audit/20261031_build](audit/20261031_build/validation-report.md)|原材料备份、接入差异、完整读取覆盖、建设验证和历史审计|

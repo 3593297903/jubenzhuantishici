@@ -73,6 +73,20 @@ class Variants(unittest.TestCase):
             for f in record['files']:
                 self.assertEqual(setup.sha(Path(record['target'])/f['path']), f['sha256'])
 
+    def test_partial_existing_install_is_backed_up_on_update(self):
+        parent, audit = self.folder/'skills', self.folder/'audit'
+        source, manifest = setup.check_release('5-30s')
+        partial = parent/source.name
+        partial.mkdir(parents=True)
+        (partial/'SKILL.md').write_bytes((source/'SKILL.md').read_bytes())
+        (partial/'my-note.txt').write_text('Keep this file.', encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'Existing skill differs'):
+            setup.install(parent, audit_dir=audit, variant='5-30s')
+        record = setup.install(parent, audit_dir=audit, variant='5-30s', update=True)
+        self.assertEqual((Path(record['backup'])/'my-note.txt').read_text(), 'Keep this file.')
+        self.assertEqual(len(record['replaced_files']), len(manifest['files']) - 1)
+        self.assertEqual((partial/'my-note.txt').read_text(), 'Keep this file.')
+
     def test_checkpoint_recovery_and_wrong_variant(self):
         source = self.folder / '纸船.txt'
         source.write_text('日光照着纸船。', encoding='utf-8')

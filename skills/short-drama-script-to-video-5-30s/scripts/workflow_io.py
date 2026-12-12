@@ -15,6 +15,7 @@ import math
 import os
 from pathlib import Path
 import re
+from runpy import run_path
 import shutil
 import sys
 import tempfile
@@ -109,6 +110,60 @@ def resources(package=PACKAGE):
         checked.append({'role':m['role'],'path':m['path'],'sha256':sha(p)})
     return checked
 
+def study_references(stage, uses=None, package=PACKAGE):
+    """Verify the ordered reading record, then return the chosen passages from the actual DOCX."""
+    package = Path(package)
+    materials = load(package/'references/resources.json')['materials']
+    index = load(package/'references/reference-reading.json')
+    roles = ('stage2_reference_1', 'stage2_reference_2', 'stage2_reference_3') if stage == 2 else ('stage3_reference',)
+    require(stage in (2, 3), 'References are used in stage 2 or 3')
+    if uses is not None:
+        require(isinstance(uses, dict) and set(uses) == set(roles), 'reference_uses must cover this stage’s bound references')
+    paths = {m['role']: m for m in materials}
+    passages = []
+    for role in roles:
+        entry, material = index[role], paths[role]
+        path = (package/material['path']).resolve()
+        require(path.is_relative_to(package.resolve()), 'Reference path escapes package')
+        document = inspect(path)
+        records = document['records']
+        sequence = [[r['location'], r['text']] for r in records]
+        encoded = json.dumps(sequence, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+        digest = hashlib.sha256(encoded).hexdigest()
+        require(document['sha256'] == entry['document_sha256'] == material['package_sha256']
+                and len(records) == entry['records'] and digest == entry['ordered_sha256'],
+                'Reference reading index differs from the bound original: '+role)
+        body = [r for r in records if r['location'].startswith('word/document.xml#p')]
+        if uses is None:
+            first, last = entry['passage']
+        else:
+            row = uses[role]
+            require(isinstance(row, dict), 'Expected a reference use for '+role)
+            first, last = row.get('first'), row.get('last')
+        require(type(first) is int and type(last) is int and 0 <= first <= last < len(body),
+                'Reference passage outside document body: '+role)
+        selected = body[first:last+1]
+        require(any(r['text'].strip() for r in selected), 'Empty reference passage: '+role)
+        passages.append({'role': role, 'file': material['path'], 'document_sha256': document['sha256'],
+                         'ordered_records': len(records), 'ordered_sha256': digest, 'method': entry['method'],
+                         'first': first, 'last': last, 'passage': selected})
+    return passages
+
+
+def check_reference_uses(stage, review, shot_lines):
+    uses = review.get('reference_uses')
+    require(isinstance(uses, dict), '缺少 reference_uses，请把范本片段和实际成稿镜头对应')
+    passages = study_references(stage, uses)
+    for passage in passages:
+        row = uses[passage['role']]
+        decision, quote = row.get('decision'), row.get('quote')
+        require(isinstance(decision, str) and decision.strip(), 'Reference decision missing: '+passage['role'])
+        lines = shot_lines.get((row.get('episode'), row.get('segment'), row.get('shot')), ())
+        require(isinstance(quote, str) and quote.strip() and any(quote.strip() in line for line in lines),
+                'Reference decision lacks a quote in its printed shot: '+passage['role'])
+    return {'references': len(passages), 'printed_evidence': len(uses)}
+
+
 def patch(source, changes, output):
     """Replace ONLY model-selected character ranges, including spans across runs."""
     source=Path(source); output=Path(output)
@@ -193,8 +248,8 @@ def export(body, docx_out, txt_out):
     for i,line in enumerate(body.split('\n')):
         p=doc.add_paragraph(line)
         if i==0: p.style='Title'
-        elif re.match(r'^(第\d+集|第\d+生成段|【段落信息】)',line): p.style='Heading 1'
-        elif line in ('基础设定','氛围与画质','分镜内容','段尾承接'): p.style='Heading 2'
+        elif re.match(r'^(第\d+集|第\d+生成段|【段落信息】|制作集\s+\S+\s*[|｜])',line): p.style='Heading 1'
+        elif line in ('基础设定','氛围与画质','分镜内容','段尾承接') or re.match(r'^生成段\s+\S+\s*[|｜]', line): p.style='Heading 2'
     Path(docx_out).parent.mkdir(parents=True,exist_ok=True)
     with Path(docx_out).open('xb') as f: doc.save(f)
     write_new(txt_out,body)
@@ -352,6 +407,9 @@ def _progress_files(run, progress):
 
 def _state_dependencies(run, state):
     result={state['input']['copy']:state['input']['sha256']}
+    for key in ('source_facts', 'first_cut', 'source_plan', 'source_read', 'screen_read', 'first_read', 'final_cut'):
+        if pointer := state.get(key): result[pointer['path']]=pointer['sha256']
+    for pointer in state.get('source_plan_history', []): result[pointer['path']]=pointer['sha256']
     for item in state.get('stages',{}).values():
         if item.get('status')=='complete': result.update(item['artifacts'])
     for progress in state.get('progress',{}).values(): result.update(_progress_files(run,progress))
@@ -525,6 +583,7 @@ def save_state(run, state, *, operation='save', file_ops=None, archive=None):
 @_locked
 def current(run):
     state=_recover_state(run); run=Path(run)
+    require(state.get('directing_version') in (None, 1, 2, 3), '当前安装包不支持本批的导演契约')
     require(sha(run_file(run,state['input']['copy']))==state['input']['sha256'],'Input copy changed; start a new batch')
     require(resources()==state['resources'],'Materials changed; revise from affected stage or start a new batch')
     for key,item in state['stages'].items():
@@ -532,12 +591,23 @@ def current(run):
             for f,h in item['artifacts'].items(): require(sha(run_file(run,f))==h,'Completed artifact changed: '+f)
     state['checkpoint_changes']=[rel for progress in state.get('progress',{}).values()
         for rel,h in progress.get('sha256',{}).items() if not run_file(run,rel).is_file() or sha(run_file(run,rel))!=h]
+    if first := state.get('first_cut'):
+        require(sha(run_file(run,first['path']))==first['sha256'],'Saved first cut changed')
+    if plan := state.get('source_plan'):
+        require(sha(run_file(run,plan['path']))==plan['sha256'],'Saved source plan changed')
+    for pointer in [state.get('source_facts'), state.get('source_read'), state.get('screen_read'), state.get('first_read'),
+                    state.get('final_cut'), *state.get('source_plan_history', [])]:
+        if pointer:
+            require(sha(run_file(run,pointer['path']))==pointer['sha256'],'封存的导演记录已改变')
     if state.get('revisions'):
         revision=state['revisions'][-1]; progress=state.get('progress',{}).get(str(state['stage']))
         needs_relocation=progress is None and str(state['stage']) not in state['stages']
         state['recovery_status']={'stage':state['stage'],'reason':revision['reason'],'archive':revision['backup'],
             'needs_relocation':needs_relocation,'next_start':progress.get('next_start') if progress else None,
             'message':'按回修原因重新定位；尚无新的有效checkpoint' if needs_relocation else '按当前有效状态继续'}
+        if all(state['stages'].get(str(i), {}).get('status') == 'complete' for i in (1, 2, 3)):
+            state['recovery_status'].update(needs_relocation=False, next_start=None,
+                                            message='三阶段已完成，可直接读取六份成品。')
     return state
 def initialize(source,run):
     source=Path(source).resolve(); run=Path(run).resolve()
@@ -551,13 +621,17 @@ def initialize(source,run):
                 if recovered.recovered['operation']=='init' and recovered['input']['sha256']==sha(source): return recovered
         raise ValueError('Run directory exists; use status to resume')
     bound=resources()
+    entry = (PACKAGE/'SKILL.md').read_text(encoding='utf-8')
+    release = re.search(r'^  version: (v\d+\.\d+\.\d+)$', entry, re.M)
+    require(release, '技能入口缺少生成版本')
     try: run.mkdir(parents=True,exist_ok=False)
     except FileExistsError as error: raise ValueError('Run directory exists; use status to resume') from error
     with _run_lock(run):
         for sub in ['input','work','deliverables','notes']: (run/sub).mkdir(parents=True,exist_ok=True)
         target=run/'input'/source.name; shutil.copy2(source,target)
-        state={'schema':1,'created_at':now(),'revision':0,'input':{'source':str(source),'copy':target.relative_to(run).as_posix(),'sha256':sha(target)},
-               'resources':bound,'stage':1,'reads':{},'progress':{},'stages':{},'issues':[]}
+        state={'schema':1,'printed_layout':1,'director_pass':1,'reference_pass':1,'whole_shot_packing':1,'created_at':now(),'revision':0,'input':{'source':str(source),'copy':target.relative_to(run).as_posix(),'sha256':sha(target)},
+               'source_plan_version':1,'directing_version':3,'cue_review':1,'package_version':release[1],'resources':bound,
+               'stage':1,'reads':{},'progress':{},'stages':{},'issues':[]}
         save_state(run,state,operation='init'); return state
 def upstream(run,state,stage):
     require(stage in (1,2,3),'Bad stage')
@@ -600,6 +674,274 @@ def checkpoint(run,stage,progress_file):
     for i,rel in enumerate(hashes): shutil.copy2(run_file(run,rel),dest/f'{i:03d}-{run_file(run,rel).name}')
     progress['sha256']=hashes; progress['snapshot']=dest.relative_to(run).as_posix(); state.setdefault('progress',{})[str(stage)]=progress
     save_state(run,state,operation='checkpoint'); return progress
+@_locked
+def source_facts(run, facts_file):
+    state = current(run)
+    require(state.get('directing_version') == 3, '本入口用于 v0.3.4 新批次')
+    upstream_sha = fully_read(run, state, 2)
+    raw = inspect(run_file(run, state['input']['copy']))
+    facts = load(facts_file)
+    counts = run_path(str(PACKAGE/'scripts/verify_delivery.py'))['validate_facts'](facts, raw['records'])
+    snapshot = dict(facts=facts, input_sha256=raw['sha256'], upstream_sha256=upstream_sha)
+    saved = _freeze_directing(run, state, 'source_facts', 'source-facts', snapshot)
+    return dict(snapshot=saved['path'], sha256=saved['sha256'], **counts)
+
+
+def registered_facts(run, state, source_sha, upstream_sha):
+    pointer = state.get('source_facts')
+    require(pointer, '先独立阅读原稿并封存 source-facts，再按整场戏定组')
+    sealed = load(run_file(run, pointer['path']))
+    require(sealed['input_sha256'] == source_sha and sealed['upstream_sha256'] == upstream_sha,
+            '原稿事实清单与当前原稿或英文稿版本不同')
+    return sealed['facts']
+
+
+@_locked
+def source_plan(run, draft_file, changes_file=None):
+    state = current(run)
+    require(state.get('source_plan_version') == 1, '旧批次沿用建批时的原场契约')
+    upstream_hash = fully_read(run, state, 2)
+    source = inspect(run_file(run, state['input']['copy']))
+    draft = load(draft_file)
+    verifier = run_path(str(PACKAGE/'scripts/verify_delivery.py'))
+    version = state.get('directing_version')
+    directed = version in (1, 2, 3)
+    if version == 3:
+        facts = registered_facts(run, state, source['sha256'], upstream_hash)
+        draft = verifier['plan_with_facts'](draft, facts)
+    scenes, points, _, _ = verifier['source_inventory'](draft, source['records'], directed=directed)
+    originals = load(run_file(run, 'work/voices-stage1.json')) if version in (2, 3) else ()
+    count = verifier['directing_plan'](draft, source['records'], version, originals) if directed else None
+    canonical = json.loads(json.dumps(draft, ensure_ascii=False, sort_keys=True))
+    snapshot = {'input_sha256': source['sha256'], 'upstream_sha256': upstream_hash, 'plan': canonical}
+    if version == 3:
+        snapshot['source_facts_sha256'] = state['source_facts']['sha256']
+    previous = state.get('source_plan')
+    if changes_file is not None:
+        require(directed and previous and not state.get('first_cut'), '仅可在分配镜号前修订已登记的组界')
+        changes = load(changes_file)
+        old = load(run_file(run, previous['path']))
+        if canonical == old['plan']:
+            require(old.get('changes') == changes, '同一修订请使用原有改组依据')
+            return {'snapshot':previous['path'], 'scenes':len(scenes), 'points':len(points), 'groups':count}
+        require(changes, '修改已登记的导演方案须写改动依据')
+        run_path(str(PACKAGE/'scripts/directed_cut.py'))['change_history'](old['plan'], canonical, changes)
+        snapshot.update(previous=previous['sha256'], changes=changes)
+    elif previous and load(run_file(run, previous['path']))['plan'] == canonical and directed:
+        return {'snapshot':previous['path'], 'scenes':len(scenes), 'points':len(points), 'groups':count}
+    checksum = hashlib.sha256(_json_bytes(snapshot)).hexdigest()
+    relative = f'work/source-plans/{checksum}.json'
+    pointer = {'path': relative, 'sha256': checksum}
+    if previous and changes_file is None:
+        require(state['source_plan'] == pointer, '原稿登记已冻结，新增或更正放入二排记录')
+    else:
+        require(not state.get('first_cut') and '2' not in state['stages'], '原稿登记须在首排前完成')
+        _write_history(run_file(run, relative), snapshot)
+        if previous: state.setdefault('source_plan_history', []).append(previous)
+        state['source_plan'] = pointer
+        save_state(run, state, operation='source-plan')
+    result = {'snapshot': relative, 'scenes': len(scenes), 'points': len(points)}
+    if directed: result['groups'] = count
+    return result
+
+
+@_locked
+def first_cut(run, timeline_file, scene_file=None):
+    state = current(run)
+    if state.get('directing_version') in (1, 2, 3):
+        require(state.get('source_plan'), '分配镜号前请先保存 source-plan 剧情组')
+        require(scene_file is None, '本版 first-cut 从剧情组手稿编镜，不能提交已编号的时间线')
+        return _directed_cut(run, state, timeline_file, final=False)
+    require(state.get('director_pass') == 1, '这个批次沿用创建时的工作契约')
+    require(scene_file is not None, '旧批次 first-cut 需要时间线和原场清单')
+    upstream_sha = fully_read(run, state, 2)
+    timeline, scenes = load(timeline_file), load(scene_file)
+    voices = load(Path(run)/'work/voices.json')
+    originals = [v for v in voices if v.get('origin') == 'original']
+    require(originals == load(Path(run)/'work/voices-stage1.json'), '首排原话与已提交英文稿不一致')
+    stats = check_timeline(timeline, voices)
+    source = inspect(run_file(run, state['input']['copy']))
+    positions = {r['location'] for r in source['records'] if r['text'].strip()}
+    verifier = run_path(str(Path(__file__).with_name('verify_delivery.py')))
+    verifier['check_scene_plan'](scenes, timeline, positions)
+    snapshot = {'upstream_sha256': upstream_sha, 'scenes': scenes, 'timeline': timeline, 'voices': voices}
+    if state.get('source_plan_version') == 1:
+        pointer = state.get('source_plan')
+        require(pointer, '分配镜号前请先保存 source-plan 原稿登记')
+        saved = load(run_file(run, pointer['path']))
+        require(saved['upstream_sha256'] == upstream_sha and saved['input_sha256'] == source['sha256'],
+                '原稿登记对应的输入或英文稿已改变')
+        registered = {row['id']: row['source'] for row in saved['plan']['scenes']}
+        require({row['id']: row['source'] for row in scenes} == registered, '首排原场未逐一对应原稿登记')
+        snapshot['source_plan_sha256'] = pointer['sha256']
+    checksum = hashlib.sha256(_json_bytes(snapshot)).hexdigest()
+    relative = f'work/first-cuts/{checksum}.json'
+    pointer = {'path': relative, 'sha256': checksum}
+    if state.get('first_cut'):
+        require(state['first_cut'] == pointer, '本轮首排已保存；二排改定稿，旧首排用于比较')
+    else:
+        require('2' not in state['stages'], '阶段二已完成')
+        _write_history(run_file(run, relative), snapshot)
+        state['first_cut'] = pointer
+        save_state(run, state, operation='first-cut')
+    covered = {v['id']: set() for v in originals}
+    for episode in timeline['episodes']:
+        for segment in episode['segments']:
+            for event in segment['voices']:
+                if event['id'] in covered:
+                    for shot in segment['shots']:
+                        if min(shot['end'], event['end']) > max(shot['start'], event['start']):
+                            covered[event['id']].add(shot['id'])
+    repeated = verifier['repeated_shot_fields'](timeline)
+    return {'snapshot': relative, 'scenes': len(scenes), 'shots': stats['shots'], 'segments': stats['segments'],
+            'three_repeated_fields': {'count': len(repeated), 'first_locations': repeated[:8]},
+            'original_voices': len(covered), 'original_voices_across_cuts': sum(len(ids) > 1 for ids in covered.values()),
+            'voices_to_rehearse': verifier['voice_rehearsal'](timeline, voices)}
+
+
+def _freeze_directing(run, state, key, directory, content):
+    canonical = json.loads(json.dumps(content, ensure_ascii=False, sort_keys=True))
+    checksum = hashlib.sha256(_json_bytes(canonical)).hexdigest()
+    relative = f'work/{directory}/{checksum}.json'
+    pointer = {'path': relative, 'sha256': checksum}
+    if key in state:
+        require(state[key] == pointer, f'{key} 已封存，请保留原稿对照；定稿回修使用 revise --stage 2')
+    else:
+        require('2' not in state['stages'], '阶段二已提交')
+        _write_history(run_file(run, relative), canonical)
+        state[key] = pointer
+        save_state(run, state, operation=key.replace('_', '-'))
+    return pointer
+
+
+def _directed_cut(run, state, manuscript_file, *, final, plan_file=None):
+    version = state.get('directing_version')
+    require(version in (1, 2, 3), '此入口用于按剧情组编镜的新批次')
+    pointer = state.get('source_plan')
+    require(pointer, '首排前须保存 source-plan')
+    upstream_sha = fully_read(run, state, 2)
+    source = inspect(run_file(run, state['input']['copy']))
+    registered = load(run_file(run, pointer['path']))
+    require(registered['upstream_sha256'] == upstream_sha and registered['input_sha256'] == source['sha256'],
+            '原稿或英文稿与组计划不符')
+    plan = load(plan_file) if plan_file is not None else registered['plan']
+    manuscript = load(manuscript_file)
+    require(isinstance(manuscript, dict) and not manuscript.keys() - ({'groups', 'changes'} if final else {'groups'}),
+            '请使用按组写成的成员镜手稿')
+    verifier = run_path(str(PACKAGE/'scripts/verify_delivery.py'))
+    compiler = run_path(str(PACKAGE/'scripts/directed_cut.py'))
+    originals = load(run_file(run, 'work/voices-stage1.json'))
+    if version == 3:
+        facts = registered_facts(run, state, source['sha256'], upstream_sha)
+        require(registered.get('source_facts_sha256') == state['source_facts']['sha256'], '组计划使用了另一版原稿事实')
+        plan = verifier['plan_with_facts'](plan, facts, final=final)
+    verifier['directing_plan'](plan, source['records'], version, originals)
+    if final:
+        require(state.get('first_read'), '进入二排前请先封存完整首排的 first-read')
+        first = load(run_file(run, state['first_cut']['path']))
+        # Original scene and point citations remain available for the downstream review.
+        current_scenes = {s['id']:s for s in plan['scenes']}
+        for previous in first['plan']['scenes']:
+            new = current_scenes.get(previous['id'], {})
+            require(new.get('source') == previous['source'] and new.get('last_source') == previous.get('last_source'),
+                    '二排须保留原场；漏场可另行补记')
+            points = {p['id']:p for p in new['points']}
+            require(all(points.get(p['id']) == p for p in previous['points']), '二排须保留首排已登记的原文事项')
+        compiler['change_history'](first['plan'], plan, manuscript.get('changes', []), first['manuscript'], manuscript)
+    voices = load(run_file(run, 'work/voices.json'))
+    require(all(v.get('origin') in ('original', 'added') for v in voices), '每条话音须标原稿或新增')
+    require([v for v in voices if v.get('origin') == 'original'] == originals,
+            '组内手稿须沿用已提交的原英语及话音顺序')
+    compiled = compiler['compile_cut'](plan, manuscript, voices, version)
+    stats = check_timeline(compiled['timeline'], voices)
+    snapshot = {key:compiled[key] for key in ('projection', 'timeline', 'scenes')}
+    snapshot.update(input_sha256=source['sha256'], upstream_sha256=upstream_sha, source_plan_sha256=pointer['sha256'],
+                    plan=plan, manuscript=manuscript, voices=voices)
+    if version in (2, 3):
+        snapshot['directing_version'] = version
+    if version == 3:
+        snapshot['source_facts_sha256'] = state['source_facts']['sha256']
+    if final:
+        snapshot.update(first_cut_sha256=state['first_cut']['sha256'], first_read_sha256=state['first_read']['sha256'])
+        saved = _freeze_directing(run, state, 'final_cut', 'final-cuts', snapshot)
+        # Regenerate derived work copies on retry after a partial write.
+        for name, key in [('director-groups', 'director'), ('shot-order', 'order'), ('timeline-stage2', 'timeline')]:
+            path = run_file(run, f'work/{name}.json')
+            if not path.exists() or load(path) != compiled[key]:
+                atomic_json(path, compiled[key])
+    else:
+        saved = _freeze_directing(run, state, 'first_cut', 'first-cuts', snapshot)
+    repeated = verifier['repeated_shot_fields'](compiled['timeline'])
+    result = {'snapshot': saved['path'], 'sha256': saved['sha256'], 'scenes': len(compiled['scenes']),
+            'groups': len(compiled['director']['groups']), 'shots': stats['shots'], 'segments': stats['segments'],
+            'reread_boundaries': verifier['singleton_scenes'](snapshot),
+            'three_repeated_fields': {'count': len(repeated), 'first_locations': repeated[:8]},
+            'voices_to_rehearse': verifier['voice_rehearsal'](compiled['timeline'], voices)}
+    if version in (2, 3):
+        result['reread_group_endpoints'] = verifier['VIEW']['reread_groups'](plan)
+    if version == 3:
+        result['episode_readback'] = verifier['VIEW']['episode_readback'](compiled['timeline'], voices)
+    return result
+
+
+@_locked
+def first_view(run, output=None):
+    state = current(run)
+    require(state.get('directing_version') in (1, 2, 3) and state.get('first_cut'), '请先封存当前全剧首排')
+    pointer = state['first_cut']
+    cut = load(run_file(run, pointer['path']))
+    view = run_path(str(PACKAGE/'scripts/verify_delivery.py'))['first_view'](cut)
+    if output is None:
+        return view
+    path = Path(output)
+    if path.exists():
+        require(path.read_bytes() == view.encode('utf-8'), '读者稿位置已有不同内容')
+    else:
+        write_new(path, view)
+    return {'path':str(path), 'first_cut_sha256':pointer['sha256']}
+
+
+@_locked
+def first_read(run, review_file, part=None):
+    state = current(run)
+    require(state.get('directing_version') in (1, 2, 3) and state.get('first_cut'), '请先封存当前全剧首排')
+    pointer = state['first_cut']
+    cut = load(run_file(run, pointer['path']))
+    review = load(review_file)
+    raw = inspect(run_file(run, state['input']['copy']))['records']
+    verifier = run_path(str(PACKAGE/'scripts/verify_delivery.py'))
+    if part is not None:
+        require(state.get('directing_version') in (2, 3) and part in ('source', 'screen'), '分读只适用于 v0.3.3 起的新批次')
+        if part == 'source':
+            verifier['VIEW']['source_notes'](review, raw, verifier['source_inventory'])
+        else:
+            verifier['VIEW']['screen_notes'](review, cut)
+        payload = dict(notes=review, input_sha256=cut['input_sha256'], upstream_sha256=cut['upstream_sha256'],
+                       first_cut_sha256=pointer['sha256'])
+        saved = _freeze_directing(run, state, part + '_read', part + '-reads', payload)
+        return {'snapshot':saved['path'], 'sha256':saved['sha256'], 'scenes':len(review['scenes'])}
+    require(review.get('first_cut_sha256') == pointer['sha256'], '读评对应的首排版本不符')
+    if state.get('directing_version') in (2, 3):
+        require(state.get('source_read') and state.get('screen_read'), '先分别封存原稿观察与首排观感')
+        require(set(review) == {'mode', 'first_cut_sha256', 'source_read_sha256', 'screen_read_sha256', 'findings'}
+                and review['mode'] in ('self_read', 'independent'), '请按新契约提交逐问题对读并标明实际读法')
+        for key in ('source_read', 'screen_read'):
+            require(review[key + '_sha256'] == state[key]['sha256'], '独立观察的版本不符 ' + key)
+        source_notes = load(run_file(run, state['source_read']['path']))['notes']
+        review['finding_basis'] = verifier['VIEW']['findings'](review, source_notes, cut, raw, verifier['_source_basis'])
+        checks = {'mode':review['mode'], 'scenes':len(cut['scenes']), 'findings':len(review['findings']),
+                  'to_revise':[r['id'] for r in review['findings'] if r['status'] != 'clear']}
+    else:
+        checks = verifier['first_readback'](cut, review, raw)
+    saved = _freeze_directing(run, state, 'first_read', 'first-reads', review)
+    return {'snapshot':saved['path'], **checks}
+
+
+@_locked
+def final_cut(run, manuscript_file, plan_file=None):
+    return _directed_cut(run, current(run), manuscript_file, final=True, plan_file=plan_file)
+
+
 @_locked
 def commit(run,stage,review_path):
     state=current(run); require(str(stage) not in state['stages'] or state['stages'][str(stage)]['status']!='complete','Stage already complete; use revise')
@@ -644,9 +986,121 @@ def commit(run,stage,review_path):
     else:
         originals=load(Path(run)/'work/voices-stage1.json')
         require([v for v in voices if v['origin']=='original']==originals,'Original voice ledger changed')
+        directed = state.get('directing_version') in (1, 2, 3)
+        if directed:
+            require(state.get('first_read') and state.get('final_cut'), '须先保存首排读评和二排组内定稿 final-cut')
+            final = load(run_file(run, state['final_cut']['path']))
+            if state.get('directing_version') == 3:
+                facts = state['source_facts']
+                require(final.get('source_facts_sha256') == facts['sha256'], '定稿与原稿事实并非同一版')
+                artifacts[facts['path']] = facts['sha256']
+            require(final['voices'] == voices and final['first_read_sha256'] == state['first_read']['sha256']
+                    and final['first_cut_sha256'] == state['first_cut']['sha256'], '定稿的首排、读评或声轨版本不符')
         timeline_path=Path(run)/f'work/timeline-stage{stage}.json'
         timeline=load(timeline_path); result.update(check_timeline(timeline,voices))
+        if directed:
+            groups = run_file(run, 'work/director-groups.json')
+            verify = run_path(str(PACKAGE/'scripts/verify_shot_groups.py'))['verify']
+            result['directed_groups'] = verify(load(groups), timeline, final)
+            artifacts['work/director-groups.json'] = sha(groups)
+            for key in ('first_read', 'final_cut'):
+                saved = state[key]
+                artifacts[saved['path']] = saved['sha256']
+            if state['directing_version'] in (2, 3):
+                for key in ('source_read', 'screen_read'):
+                    saved = state[key]
+                    artifacts[saved['path']] = saved['sha256']
+        if state.get('whole_shot_packing') == 1:
+            order_path = Path(run)/'work/shot-order.json'
+            require(order_path.is_file(), '缺少定稿镜序及镜长 work/shot-order.json')
+            packer = run_path(str(Path(__file__).with_name('pack_shots.py')))
+            result['whole_shot_packing'] = packer['verify_timeline'](timeline, load(order_path))
+            artifacts['work/shot-order.json'] = sha(order_path)
         cursor=0; body=plain(txt)
+        if state.get('printed_layout') == 1:
+            verifier = run_path(str(Path(__file__).with_name('verify_delivery.py')))
+            shot_lines = {} if state.get('director_pass') == 1 else None
+            cut_phrasings = review.get('cut_phrasings', []) if directed else None
+            result['printed_delivery'] = verifier['check_printed'](body, timeline, stage, shot_lines, cut_phrasings=cut_phrasings)
+            source_positions = set()
+            if stage == 2:
+                input_records = inspect(run_file(run, state['input']['copy']))['records']
+                source_positions = {record['location'] for record in input_records if record['text'].strip()}
+            result['readback_coverage'] = verifier['check_readback'](review, timeline, stage, source_positions)
+            if state.get('reference_pass') == 1:
+                result['reference_uses'] = check_reference_uses(stage, review, shot_lines)
+                if stage == 2:
+                    result['repeated_field_review'] = verifier['check_repeated_shot_review'](timeline, review, shot_lines)
+            if shot_lines is not None:
+                first = state.get('first_cut')
+                require(first, '缺少真实首排，请先保存 first-cut 并完成逐场二排')
+                snapshot = load(run_file(run, first['path']))
+                effective_scenes = snapshot['scenes']
+                if state.get('source_plan_version') == 1:
+                    pointer = state.get('source_plan')
+                    require(pointer and snapshot.get('source_plan_sha256') == pointer['sha256'],
+                            '首排与原稿登记不相符')
+                    if stage == 2:
+                        plan = load(run_file(run, pointer['path']))['plan']
+                        proofs = verifier['storyboard_points'](plan, input_records, review, timeline, shot_lines, directed=directed)
+                        if directed:
+                            readback = load(run_file(run, state['first_read']['path']))
+                            source_scenes = {s['id']:s for s in [*plan['scenes'], *review.get('added_scenes', [])]}
+                            reviewed = {s:{p['id']:p for p in r['points']} for s, r in source_scenes.items()}
+                            for row in review['scene_reviews']:
+                                reviewed[row['scene_id']].update((p['id'], p) for p in row.get('added_points', []))
+                            require(set(reviewed) == {s['id'] for s in final['plan']['scenes']}, '补记场次须与二排手稿对应')
+                            for scene in final['plan']['scenes']:
+                                sid = scene['id']
+                                require(all(source_scenes[sid].get(k) == scene.get(k) for k in ('source', 'last_source'))
+                                        and reviewed[sid] == {p['id']:p for p in scene['points']},
+                                        '补记的原文位置和变化须与二排手稿对应：' + sid)
+                            result['directed_evidence'] = verifier['directed_delivery'](final, readback, review, shot_lines, proofs, input_records)
+                        effective_scenes = [*effective_scenes, *review.get('added_scenes', [])]
+                        result['source_points'] = {'filmed_points': len(proofs),
+                                                   'printed_occurrences': sum(map(len, proofs.values()))}
+                        artifacts[pointer['path']] = pointer['sha256']
+                    else:
+                        previous = state['stages']['2']
+                        archived = previous['review_file']
+                        require(archived in previous['artifacts'], '二排审读快照未归档')
+                        board = load(run_file(run, 'work/timeline-stage2.json'))
+                        require(timeline == board, 'Stage3 changed locked stage2 production data')
+                        board_lines = {}
+                        verifier['check_printed'](plain(upstream(run, state, 3)), board, 2, board_lines)
+                        plan = load(run_file(run, pointer['path']))['plan']
+                        raw = inspect(run_file(run, state['input']['copy']))['records']
+                        board_review = load(run_file(run, archived))
+                        proofs = verifier['storyboard_points'](plan, raw, board_review, board, board_lines, directed=directed)
+                        distinct = set()
+                        if directed:
+                            points = [p for s in [*plan['scenes'], *board_review.get('added_scenes', [])] for p in s['points']]
+                            points.extend(p for r in board_review['scene_reviews'] for p in r.get('added_points', []))
+                            merged = {p['point_id']:p['into'] for r in board_review['scene_reviews']
+                                      for p in r.get('points', []) if p.get('status') == 'merged'}
+                            distinct = {merged.get(p['id'], p['id']) for p in points if p.get('view') == 'same_shot'}
+                        result['source_points'] = verifier['prompt_points'](proofs, review, shot_lines, distinct_points=distinct)
+                        if state.get('directing_version') in (2, 3):
+                            result['watch_occurrences'] = len(verifier['VIEW']['printed'](final, review, shot_lines))
+                    if state.get('cue_review') == 1:
+                        previous_cues = None
+                        if stage == 3:
+                            previous_cues = verifier['cue_checks'](board, board_lines, board_review)
+                        cues = verifier['cue_checks'](timeline, shot_lines, review, previous_cues)
+                        result['timing_cues'] = len(cues)
+                result['director_evidence'] = verifier['check_director_evidence'](
+                    review, timeline, stage, effective_scenes, shot_lines)
+                if stage == 2:
+                    artifacts[first['path']] = first['sha256']
+                    result['voices_to_rehearse'] = verifier['voice_rehearsal'](timeline, voices)
+                    anchors = verifier['source_anchors'](input_records)
+                    if anchors:
+                        mapping = Path(run)/'work/source-checks.json'
+                        require(mapping.is_file(), '原稿含明确编号画面或拍法，缺少 work/source-checks.json')
+                        result['source_anchors'] = verifier['check_source_anchors'](
+                            anchors, load(mapping), shot_lines)
+                        artifacts['work/source-checks.json'] = sha(mapping)
+
         for ep in timeline['episodes']:
             for seg in ep['segments']:
                 for event in seg['voices']:
@@ -665,21 +1119,26 @@ def commit(run,stage,review_path):
     review_copy=Path(run)/'work/reviews'/f'{stage}-{datetime.now().strftime("%Y%m%d%H%M%S%f")}.json'
     new_json(review_copy,review); artifacts[review_copy.relative_to(run).as_posix()]=sha(review_copy)
     state['stages'][str(stage)]={'status':'complete','upstream_sha256':source_hash,'artifacts':artifacts,'checks':result,'completed_at':now()}
+    if stage == 2 and state.get('source_plan_version') == 1:
+        state['stages']['2']['review_file'] = review_copy.relative_to(run).as_posix()
     state['stage']=min(stage+1,3); save_state(run,state,operation='commit'); return state['stages'][str(stage)]
 @_locked
-def revise(run,stage,reason):
+def revise(run,stage,reason,from_facts=False):
     # No recursive deletion, all previous files retained in a local version.
+    run = Path(run).resolve()
     state=_recover_state(run); require(reason.strip(),'Revision reason required')
     require(stage in (1,2,3),'Bad revision stage')
+    require(not from_facts or (stage == 2 and state.get('directing_version') == 3),
+            '--from-facts 仅适用于新版批次从阶段二重读原稿')
     if state.recovered and state.recovered['operation']=='revise':
         previous=state.recovered['archive']
-        if previous['stage']==stage and previous['reason']==reason: return state
+        if previous['stage']==stage and previous['reason']==reason and previous.get('from_facts', False)==from_facts: return state
     bound=resources()
     old={m['role']:m['sha256'] for m in state['resources']}
     affected=[(1 if m['role']=='stage1_instruction' else 2 if m['role'].startswith('stage2') else 3)
               for m in bound if old.get(m['role'])!=m['sha256']]
     require(not affected or stage<=min(affected),'Revision must begin at the earliest changed material stage')
-    dest=Path(run).resolve()/'work/versions'/uuid.uuid4().hex
+    dest=run/'work/versions'/uuid.uuid4().hex
     operations={}
     def archive_file(relative,expected=None,remove=False):
         artifact=run_file(run,relative)
@@ -690,6 +1149,15 @@ def revise(run,stage,reason):
         operations[str(artifact)]={'source':artifact.relative_to(Path(run).resolve()).as_posix(),
             'target':target.relative_to(Path(run).resolve()).as_posix(),'sha256':actual,'remove':remove}
     archive_file(STATE_FILE)
+    restart_directing = from_facts or stage == 1 or any(item <= 2 for item in affected)
+    fields = ['final_cut'] if stage <= 2 else []
+    if restart_directing:
+        fields.extend(('source_facts', 'first_cut', 'source_plan', 'source_read', 'screen_read', 'first_read'))
+        for previous in state.pop('source_plan_history', []):
+            archive_file(previous['path'], previous['sha256'])
+    for field in fields:
+        if previous := state.pop(field, None):
+            archive_file(previous['path'], previous['sha256'])
     for s in range(stage,4):
         for relative,expected in state['stages'].get(str(s),{}).get('artifacts',{}).items():
             artifact=run_file(run,relative)
@@ -708,13 +1176,16 @@ def revise(run,stage,reason):
     state['resources']=bound; state['stage']=stage
     state.setdefault('revisions',[]).append({'from':stage,'reason':reason,'backup':dest.relative_to(run).as_posix(),'at':now()})
     save_state(run,state,operation='revise',file_ops=list(operations.values()),
-               archive={'directory':dest.relative_to(Path(run).resolve()).as_posix(),'stage':stage,'reason':reason})
+               archive={'directory':dest.relative_to(Path(run).resolve()).as_posix(),'stage':stage,'reason':reason,
+                        **({'from_facts':True} if from_facts else {})})
     return state
 
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__); sub=p.add_subparsers(dest='command',required=True)
     sub.add_parser('resources')
+    c=sub.add_parser('study-references'); c.add_argument('--stage',type=int,choices=(2,3),required=True); c.add_argument('--out')
     c=sub.add_parser('inspect'); c.add_argument('source'); c.add_argument('--out')
+    c=sub.add_parser('source-anchors'); c.add_argument('source'); c.add_argument('--out')
     c=sub.add_parser('init'); c.add_argument('source'); c.add_argument('run')
     c=sub.add_parser('read'); c.add_argument('run'); c.add_argument('--stage',type=int,required=True); c.add_argument('--start',type=int,default=1); c.add_argument('--count',type=int,default=150)
     c=sub.add_parser('ack-read'); c.add_argument('run'); c.add_argument('--stage',type=int,required=True); c.add_argument('--start',type=int,required=True); c.add_argument('--end',type=int,required=True); c.add_argument('--sha',required=True); c.add_argument('--note',required=True)
@@ -722,15 +1193,33 @@ def main(argv=None):
     c=sub.add_parser('extract'); c.add_argument('source'); c.add_argument('output')
     c=sub.add_parser('export'); c.add_argument('body'); c.add_argument('docx'); c.add_argument('txt')
     c=sub.add_parser('checkpoint'); c.add_argument('run'); c.add_argument('--stage',type=int,required=True); c.add_argument('progress')
+    c=sub.add_parser('first-cut'); c.add_argument('run'); c.add_argument('manuscript'); c.add_argument('scenes', nargs='?', help='旧批次的原场清单')
+    c=sub.add_parser('source-plan'); c.add_argument('run'); c.add_argument('draft'); c.add_argument('--changes')
+    c=sub.add_parser('source-facts'); c.add_argument('run'); c.add_argument('facts')
+    c=sub.add_parser('first-view'); c.add_argument('run'); c.add_argument('--out')
+    c=sub.add_parser('first-read'); c.add_argument('run'); c.add_argument('review'); c.add_argument('--part', choices=('source','screen'))
+    c=sub.add_parser('final-cut'); c.add_argument('run'); c.add_argument('manuscript'); c.add_argument('--plan')
     c=sub.add_parser('commit'); c.add_argument('run'); c.add_argument('--stage',type=int,required=True); c.add_argument('review')
     c=sub.add_parser('status'); c.add_argument('run')
     c=sub.add_parser('revise'); c.add_argument('run'); c.add_argument('--stage',type=int,choices=[1,2,3],required=True); c.add_argument('--reason',required=True)
+    c.add_argument('--from-facts', action='store_true', help='归档现有分镜记录，从原稿事实重排阶段二')
     c=sub.add_parser('check-timeline'); c.add_argument('timeline'); c.add_argument('voices'); c.add_argument('--against')
     a=p.parse_args(argv)
     if a.command=='resources': result=resources()
+    elif a.command=='study-references':
+        result=study_references(a.stage)
+        if a.out:
+            new_json(a.out,result)
+            result={'path':a.out,'documents':len(result),'ordered_records':sum(p['ordered_records'] for p in result)}
     elif a.command=='inspect':
         result=inspect(a.source)
         if a.out: new_json(a.out,result); result={k:v for k,v in result.items() if k!='records'}
+    elif a.command=='source-anchors':
+        verifier = run_path(str(Path(__file__).with_name('verify_delivery.py')))
+        result = verifier['source_anchors'](inspect(a.source)['records'])
+        if a.out:
+            new_json(a.out, result)
+            result = {'path': a.out, 'count': len(result)}
     elif a.command=='init': result=initialize(a.source,a.run)
     elif a.command=='read': result=read_chunk(a.run,a.stage,a.start,a.count)
     elif a.command=='ack-read': result=acknowledge(a.run,a.stage,a.start,a.end,a.sha,a.note)
@@ -738,13 +1227,20 @@ def main(argv=None):
     elif a.command=='extract': write_new(a.output,plain(a.source)); result={'output':a.output,'sha256':sha(a.output)}
     elif a.command=='export': result=export(a.body,a.docx,a.txt)
     elif a.command=='checkpoint': result=checkpoint(a.run,a.stage,a.progress)
+    elif a.command=='first-cut': result=first_cut(a.run,a.manuscript,a.scenes)
+    elif a.command=='source-plan': result=source_plan(a.run,a.draft,a.changes)
+    elif a.command=='source-facts': result=source_facts(a.run,a.facts)
+    elif a.command=='first-view': result=first_view(a.run,a.out)
+    elif a.command=='first-read': result=first_read(a.run,a.review,a.part)
+    elif a.command=='final-cut': result=final_cut(a.run,a.manuscript,a.plan)
     elif a.command=='commit': result=commit(a.run,a.stage,a.review)
     elif a.command=='status': result=current(a.run)
-    elif a.command=='revise': result=revise(a.run,a.stage,a.reason)
+    elif a.command=='revise': result=revise(a.run,a.stage,a.reason,a.from_facts)
     elif a.command=='check-timeline':
         t=load(a.timeline); result=check_timeline(t,load(a.voices))
         if a.against: require(t==load(a.against),'Production information differs'); result['locked_data_equal']=True
-    print(json.dumps(result,ensure_ascii=False,indent=2))
+    if isinstance(result, str): print(result, end='')
+    else: print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':
     try: main()

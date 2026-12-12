@@ -1,4 +1,4 @@
 interface:
   display_name: "短剧三阶段工作流（5-30s）"
-  short_description: "从中文主稿制作英文话音剧本、分镜和视频提示词，每个生成段 5–30 秒"
+  short_description: "从原剧本排整场戏，在剧情组内设计镜头，交付每段 5–30 秒的视频提示词"
   default_prompt: "使用 $short-drama-script-to-video-5-30s 处理我提供的原始主剧本，按每段 5–30 秒、每集最多 90 秒连续交付三阶段完整 DOCX 与 TXT。"

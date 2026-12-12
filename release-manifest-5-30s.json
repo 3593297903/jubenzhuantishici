@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "skill": "short-drama-script-to-video-5-30s",
-  "version": "v0.1.0",
+  "version": "v0.3.4",
   "files": [
     {
       "path": "agents/openai.yaml",
-      "bytes": 368,
-      "sha256": "ba14d4fadc8b979917a25217f8cdbecbc11c4fe4ce65af1b008f21dd0c6e1f82"
+      "bytes": 371,
+      "sha256": "7d67e114ddafe792c57e6e62c278efaceeda254e018f863e7d07de1c5abe6ee2"
     },
     {
       "path": "assets/参考剧本1.docx",
@@ -30,8 +30,13 @@
     },
     {
       "path": "references/material-index.md",
-      "bytes": 2525,
-      "sha256": "0502d9ebb26fda8f72a8e8681b56824f779e76d7fcdacab9347da9b92ef212a4"
+      "bytes": 6500,
+      "sha256": "fa4a8b48d13b925a9627392facdc8bec647910a0a8e4611b772e3866db53a172"
+    },
+    {
+      "path": "references/reference-reading.json",
+      "bytes": 1613,
+      "sha256": "d8e0687bef2a216f3b6ac946069a4682df72664f40e90538b429dc39f6d33365"
     },
     {
       "path": "references/resources.json",
@@ -40,8 +45,8 @@
     },
     {
       "path": "references/workflow-contract.md",
-      "bytes": 11743,
-      "sha256": "767f0ae97ab23e481240520aa9e3a235ae82b721343f77d975b0d00c86eba3db"
+      "bytes": 36613,
+      "sha256": "55941a35b52982f5fdacb792e9af90a0cea821470debcf44f1ac9c337800787c"
     },
     {
       "path": "references/中文转英文提示词.txt",
@@ -59,14 +64,49 @@
       "sha256": "43d75d92098321ed14364c931ac0946bb38e6d54a5492f219094cc657849db39"
     },
     {
+      "path": "references/逐场导演复核.md",
+      "bytes": 17475,
+      "sha256": "21ae84fefcd1aa784b05fc19d24cb226df8421c508f54833776ee1a48856ecdf"
+    },
+    {
+      "path": "references/首排与分读.md",
+      "bytes": 13509,
+      "sha256": "d6420f525979a36b9f1b7be499dd7a5de1d93af0098d5dbdac03a95bd1857153"
+    },
+    {
+      "path": "scripts/directed_cut.py",
+      "bytes": 11072,
+      "sha256": "aecaef9c8ab957102fc8e3ed0d7758d5745f330a7f45da8e99bb09c972ffb185"
+    },
+    {
+      "path": "scripts/pack_shots.py",
+      "bytes": 7421,
+      "sha256": "080b45ac4faff6956766c172259894a436b7b7f8d582c57c6814084a77430bf3"
+    },
+    {
+      "path": "scripts/verify_delivery.py",
+      "bytes": 45565,
+      "sha256": "17a3797cdd4d3d19e4c66c0610197a6c78a50332ff68d68e65294b028d49ee2b"
+    },
+    {
+      "path": "scripts/verify_shot_groups.py",
+      "bytes": 5166,
+      "sha256": "2028ab58b71c1eda151cdddea0e364644de7bf2f52033083761cef97bbc2ce26"
+    },
+    {
+      "path": "scripts/viewing.py",
+      "bytes": 22201,
+      "sha256": "31ab805b1884436f502f6b97fab3ced1acd877d9b62640be96bdee091f569d86"
+    },
+    {
       "path": "scripts/workflow_io.py",
-      "bytes": 47311,
-      "sha256": "7644c960c08acc9c138114634759e2e47511bc24cc1631ced61c0d78429b450e"
+      "bytes": 80307,
+      "sha256": "f4827ca718e79a3d2fa79ebc3d77dc21e7a83c5a5d63d12920e4157525002c00"
     },
     {
       "path": "SKILL.md",
-      "bytes": 7369,
-      "sha256": "1dad6f97447a7b0d0288ae0853e0bc945e65e71a09fd3588ac3dab00ec38ef09"
+      "bytes": 14672,
+      "sha256": "5b32231c20b56480f58d1aebba19408a7eda23a09b86232a798c777224135566"
     }
   ]
 }

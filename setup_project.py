@@ -7,6 +7,7 @@ import importlib.metadata
 import importlib.util
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import sys
@@ -36,7 +37,8 @@ def check_release(variant):
     actual = {p.relative_to(package).as_posix(): (p.stat().st_size, sha(p))
               for p in package_files(package)}
     expected = {f['path']: (f['bytes'], f['sha256']) for f in release['files']}
-    if (release['skill'] != name or 'SKILL.md' not in actual or actual != expected
+    if (release.get('schema') != 1 or not re.fullmatch(r'v\d+\.\d+\.\d+', str(release.get('version', '')))
+            or release['skill'] != name or 'SKILL.md' not in actual or actual != expected
             or len(expected) != len(release['files'])):
         raise ValueError(f'{name} differs from {filename}')
     return package, release
@@ -76,7 +78,10 @@ def install(skills_dir=None, *, update=False, audit_dir=None, variant='4-15s'):
     for entry in manifest:
         dest=target/entry['path']
         if not dest.resolve().is_relative_to(target.resolve()): raise ValueError('Installed file escapes target directory')
-        if dest.exists() and (not dest.is_file() or sha(dest)!=entry['sha256']): changed.append(entry['path'])
+        if dest.exists() and not dest.is_file():
+            raise ValueError('Expected a file in the installation: '+entry['path'])
+        if target.is_dir() and (not dest.is_file() or sha(dest)!=entry['sha256']):
+            changed.append(entry['path'])
     if changed and not update:
         raise ValueError('Existing skill differs; compare the listed files first, then use --update to back up and replace only package files: '+', '.join(changed))
     audit.mkdir(parents=True)
@@ -95,7 +100,12 @@ def install(skills_dir=None, *, update=False, audit_dir=None, variant='4-15s'):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--variant',choices=VARIANTS,default='4-15s',help='Generation segment range (default: 4-15s)')
+    # A standalone distribution contains one variant. Full checkouts keep the historical default.
+    available=[key for key,(name,manifest) in VARIANTS.items()
+               if (ROOT/manifest).is_file() and (ROOT/'skills'/name).is_dir()]
+    default_variant=available[0] if len(available)==1 else '4-15s'
+    p.add_argument('--variant',choices=VARIANTS,default=default_variant,
+                   help='Generation segment range (default: %(default)s)')
     p.add_argument('--check',action='store_true',help='Check runtime and all seven resources without installing')
     p.add_argument('--skills-dir',type=Path,help='Skills parent directory; defaults to CODEX_HOME/skills or ~/.codex/skills')
     p.add_argument('--audit-dir',type=Path,help='Installation record directory; defaults to project _local/installations')

@@ -531,7 +531,7 @@ def directing_plan(plan, records, version=1, voices=()):
         if boundary["id"] != gid:
             raise ValueError(f"共用镜须在两场相接的组界 {gid}")
     assigned = group_points(plan)
-    if version in (2, 3):
+    if version in (2, 3, 4):
         VIEW["moments"](plan, spans, lines, ranks, assigned, voices, _source_basis, version=version)
     return len(owners)
 
@@ -604,7 +604,7 @@ def singleton_scenes(cut):
 def first_readback(cut, review, records):
     if review.get("mode") not in ("independent", "self_read"):
         raise ValueError("请如实登记独立读者或作者隔稿自读")
-    if cut.get("directing_version") in (2, 3):
+    if cut.get("directing_version") in (2, 3, 4):
         raise ValueError("新版读评需要先封存原稿观察与首排观感")
     shots = {s["id"]: s for ep in cut["timeline"]["episodes"] for seg in ep["segments"] for s in seg["shots"]}
     playback = {s["id"]: [e["text"] for e in seg["voices"] if s["start"] <= e["start"] < s["end"]]
@@ -661,7 +661,7 @@ def directed_delivery(cut, first_read, review, shot_lines, proofs, records=()):
         covered[scene].update(ordered[first:last + 1])
     if covered != ranges:
         raise ValueError("二排实际审读的镜号与定稿剧情组归属不符")
-    if cut.get("directing_version") in (2, 3):
+    if cut.get("directing_version") in (2, 3, 4):
         evidence = VIEW["printed"](cut, review, shot_lines)
         resolved = VIEW["resolutions"](cut, first_read, review, evidence, records)
         return {"printed_point_occurrences": sum(map(len, proofs.values())), "watch_occurrences": len(evidence),
@@ -731,7 +731,7 @@ def cue_checks(timeline, shot_lines, review, previous=None):
             if shots[origin][0] + 1 != rank:
                 raise ValueError(f"要求直接切入的两镜之间另有镜头 {identifier}")
             signature = (kind, key, origin)
-        elif kind in ("cut_after_voice", "action_before_voice"):
+        elif kind in ("cut_after_voice", "action_before_voice", "action_after_voice"):
             voice = _word(row, "voice")
             if (source, voice) not in voices:
                 raise ValueError(f"本原集找不到话音 {voice}")
@@ -753,10 +753,21 @@ def cue_checks(timeline, shot_lines, review, previous=None):
                 first, episode, begins, _ = shots[origin]
                 if episode != source or first > rank:
                     raise ValueError(f"动作起镜应在同原集、结束镜以前或本镜 {identifier}")
-                available = min(end, onset) - begins
-                if onset < start - EPSILON or Decimal(value) > available + EPSILON:
-                    raise ValueError(f"{identifier} 先完成动作再发声，实际最多可用 {available} 秒")
-                signature = (kind, key, origin, voice, Decimal(value))
+                offset = str(row.get("from_offset", 0))
+                if not re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", offset) or begins + Decimal(offset) >= shots[origin][3]:
+                    raise ValueError(f"{identifier} 动作起点超出起镜")
+                begins += Decimal(offset)
+                if kind == "action_before_voice":
+                    available = min(end, onset) - begins
+                    if onset < start - EPSILON or Decimal(value) > available + EPSILON:
+                        raise ValueError(f"{identifier} 先完成动作再发声，实际最多可用 {available} 秒")
+                else:
+                    if "from_offset" in row and begins < finish - EPSILON:
+                        raise ValueError(f"{identifier} 动作早于话尾 {finish-begins} 秒")
+                    available = end - max(begins, finish)
+                    if Decimal(value) > available + EPSILON:
+                        raise ValueError(f"{identifier} 话尾后动作实际最多可用 {available} 秒")
+                signature = (kind, key, origin, voice, Decimal(value), Decimal(offset))
         else:
             raise ValueError(f"未知时序核对类型 {kind}")
         signatures[identifier] = signature
@@ -862,18 +873,180 @@ def prompt_points(proofs, review, shot_lines, *, distinct_points=()):
     return {"filmed_points": len(proofs), "printed_occurrences": sum(map(len, proofs.values()))}
 
 
+
+# Hints are review questions, never a semantic verdict. Keep the actual source
+# and the two exported texts independent of the author's declared action list.
+_SCAN = (
+    ("order", re.compile(r"(?:说完|听完|讲完|话音落|最后一[个字]|末字|关实|坐稳|握稳|接稳|松开后|收回后|才开口|才发送|才按下)")),
+    ("state", re.compile(r"(?:仍在|还在|仍握|一直[放拿握挂]|再次[交递放]|已经[交递放]|换手|接过|递给|从.{0,6}取出|回忆起)")),
+    ("edit", re.compile(r"(?:再切[回到至向]|随后切|突然切至|硬切[回到至向]|切回.{1,8}再切)")),
+)
+
+
+def review_flags(cut, records=(), body=""):
+    """One question per location, with stable source / shot / segment keys."""
+    flags = {}
+    def note(key, kind, line):
+        entry = flags.setdefault(key, {})
+        entry.setdefault(kind, line.strip()[:160])
+    def scan(key, line):
+        for kind, pattern in _SCAN:
+            match = pattern.search(line)
+            if match:
+                note(key, kind, line[max(0, match.start()-24):match.end()+48])
+    for r in records:
+        scan("source/" + r["location"], r["text"])
+    for i, message in enumerate(cut["warnings"], 1):
+        note("time/" + str(i), "estimate", message)
+    last = None
+    for ep in cut["timeline"]["episodes"]:
+        for seg in ep["segments"]:
+            for shot in seg["shots"]:
+                key = shot["id"]
+                for field in ("action", "visible", "expression", "sound", "composition", "movement", "cut_on"):
+                    scan(key, shot.get(field, ""))
+                if last and all(shot.get(f) == last.get(f) and len(shot.get(f,"")) >= 2
+                                for f in ("framing", "composition", "position")):
+                    note(key, "composition", last["id"] + " 与本镜同景别、机位及构图，复查有效变化")
+                last = shot
+    key = "global"
+    segment = None
+    for raw in body.splitlines():
+        line = raw.strip()
+        cols = SEP.split(line, maxsplit=2)
+        if len(cols) > 1 and re.fullmatch(r"(?:制作集|生成段) \S+", cols[0]):
+            key = cols[0].split()[-1]
+            segment = key if cols[0].startswith("生成段") else None
+        elif len(cols) > 1 and re.match(r"^\d+:", cols[1]):
+            key = cols[0]
+        elif line.startswith("段尾承接") and segment:
+            key = segment
+        scan(key, line)
+    return flags
+
+
+def _segment_text(body):
+    """Retain the instructions a generator sees outside M rows too."""
+    blocks, current = {}, None
+    for raw in body.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        cols = SEP.split(line, maxsplit=2)
+        if len(cols) > 1 and re.fullmatch(r"(制作集|生成段)\s+\S+", cols[0]):
+            current = None
+            if cols[0].startswith("生成段"):
+                current = []
+                blocks[cols[0].split()[-1]] = current
+        elif current is not None:
+            current.append(line)
+    return blocks
+
+
+def _review_edges(cut, body, review):
+    blocks = _segment_text(body)
+    reviews = {r["segment"]:r for r in review["segment_reviews"]}
+    expected = {seg["id"]:seg for ep in cut["timeline"]["episodes"] for seg in ep["segments"]}
+    if set(blocks) != set(expected) or set(reviews) != set(expected):
+        raise ValueError("段首段尾对照与时间线不一致")
+    # Where a state changes in this segment, pin the first before/last after.
+    # A spanning action has no implicit intermediate state.
+    belongs = {shot["id"]:sid for sid, seg in expected.items() for shot in seg["shots"]}
+    states = {sid:{} for sid in expected}
+    for action in cut["actions"]:
+        first, last = belongs[action["shot"]], belongs[action["end_shot"]]
+        for change in action["changes"]:
+            k = tuple(change[f] for f in ("scope", "entity", "field"))
+            states[first].setdefault(("opening", *k), change["before"])
+            states[last]["closing", *k] = change["after"]
+    count = 0
+    for sid, lines in blocks.items():
+        row = reviews[sid]
+        positions = [i for i,line in enumerate(lines) if re.match(r"^M\d+\s*[|｜]",line)]
+        if not positions:
+            raise ValueError(f"{sid} 缺少独立镜号")
+        texts = {}
+        for edge, name in (("opening","首帧"),("closing","段尾承接")):
+            matches = [(i, m[1]) for i,line in enumerate(lines)
+                       if (m := re.fullmatch(name + r"[\s：:]+(.+)", line))]
+            if len(matches) != 1:
+                raise ValueError(f"{sid} 须有一条独立的{name}说明")
+            i, text = matches[0]
+            if ((edge == "opening" and i >= positions[0]) or
+                    (edge == "closing" and (i <= positions[-1] or any(
+                        re.match(r"^(?:切出画面|主体动作|实际播放)[\s：:]", t) for t in lines[i+1:])))):
+                raise ValueError(f"{sid} {name}位置有误")
+            if _word(row, edge) not in text:
+                raise ValueError(f"{sid} {name}短引不在实际正文")
+            texts[edge] = text
+        pending = states[sid].copy()
+        for r in _rows(row.get("states", []), "states"):
+            key = tuple(_word(r,f) for f in ("edge","scope","entity","field"))
+            if pending.pop(key, None) != _word(r, "value") or _word(r,"quote") not in texts[key[0]]:
+                raise ValueError(f"{sid} 首尾状态或短引与定稿不符 {key}")
+            count += 1
+        if pending:
+            raise ValueError(f"{sid} 未核对已登记的首尾状态 {list(pending)}")
+        # No invented reference assets. When present, check local key bindings.
+        needed = set(re.findall(r"@图片\d+", "\n".join(lines)))
+        used = set()
+        for asset in _rows(row.get("assets", []), "assets"):
+            name = _word(asset, "id")
+            quote = _word(asset, "quote")
+            _word(asset, "role")
+            if name in used or name not in quote or not any(quote in text for text in lines):
+                raise ValueError(f"{sid} 图片引用重复或没有正文证据 {name}")
+            used.add(name)
+        if needed != used:
+            raise ValueError(f"{sid} 请逐项核对实际使用的参考图 {sorted(needed ^ used)}")
+    return dict(segments=len(blocks), state_edges=count)
+
+
+def production_review(cut, records, body, stage, review):
+    hints = review_flags(cut, records if stage == 2 else (), body)
+    if stage == 2 and review_flags(cut, records) != cut["review_flags"]:
+        raise ValueError("原稿与定稿复读线索不一致")
+    remaining = set(hints)
+    for item in _rows(review.get("continuity_checks", []), "continuity_checks"):
+        key = _word(item, "key")
+        if key not in remaining:
+            raise ValueError(f"复读位置重复或已变化 {key}")
+        remaining.remove(key)
+        _word(item, "decision")
+        # New locations and wording must be reread after a revision.
+        if item.get("evidence") != hints[key]:
+            raise ValueError(f"{key} 复读依据发生变化，请按当前原文或成稿重新核对")
+    if remaining:
+        raise ValueError(f"请按 verify_delivery.py --flags 复读并填写 continuity_checks {sorted(remaining)[:8]}")
+    result = dict(reviewed=len(hints), actions=len(cut["actions"]), estimates=cut["warnings"])
+    if stage == 3:
+        result.update(_review_edges(cut, body, review))
+    return result
+
+
 def main():
     workflow = run_path(str(Path(__file__).with_name("workflow_io.py")))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
     parser.add_argument("--stage", type=int, choices=(2, 3), required=True)
+    parser.add_argument("--flags", action="store_true", help="列出当前成稿的复读位置与依据")
     args = parser.parse_args()
     base = args.run / "deliverables" / workflow["NAMES"][args.stage]
     body = workflow["plain"](base.with_suffix(".txt"))
     if workflow["plain"](base.with_suffix(".docx")) != body:
         raise ValueError(f"Word 和 TXT 正文不一致 {base.name}")
     timeline = workflow["load"](args.run / "work" / f"timeline-stage{args.stage}.json")
-    print(json.dumps(check_printed(body, timeline, args.stage), ensure_ascii=False))
+    checks = check_printed(body, timeline, args.stage)
+    if args.flags:
+        state = workflow["current"](args.run)
+        if state.get("directing_version") != 4 or not state.get("final_cut"):
+            raise ValueError("此入口须有契约 4 的 final-cut")
+        cut = workflow["load"](args.run / state["final_cut"]["path"])
+        if cut["timeline"] != timeline:
+            raise ValueError("成稿与定稿的时间线不同")
+        source = workflow["inspect"](args.run / state["input"]["copy"])["records"] if args.stage == 2 else ()
+        checks["flags"] = review_flags(cut, source, body)
+    print(json.dumps(checks, ensure_ascii=False))
 
 
 if __name__ == "__main__":

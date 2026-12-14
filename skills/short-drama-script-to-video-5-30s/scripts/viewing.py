@@ -1,5 +1,6 @@
 """Validate the authored viewing moments and the two readings of a first cut."""
 from collections import defaultdict
+from decimal import Decimal
 import re
 
 
@@ -36,9 +37,11 @@ def moments(plan, spans, lines, ranks, assigned, voices, cite, *, version=2):
     ledger = {v["id"]: v for v in voices}
     seen = set()
     carried = defaultdict(set)
-    editorial = {"edit", "reason"} if version == 3 else set()
+    editorial = {"edit", "reason"} if version in (3, 4) else set()
+    if version == 4:
+        editorial.add("action_required")
     for scene in plan["scenes"]:
-        if version == 3:
+        if version in (3, 4):
             for point in scene["points"]:
                 word(point, "trigger")
         for group in scene["groups"]:
@@ -50,10 +53,12 @@ def moments(plan, spans, lines, ranks, assigned, voices, cite, *, version=2):
                     "id", "point", "basis", "trigger", "subject", "change", "channel", "voice"
                 }, f"观看时刻重复或字段无效 {mid}")
                 seen.add(mid)
-                if version == 3:
+                if version in (3, 4):
                     choices = {"start"} if index == 0 else {"cut", "hold", "shift"}
                     require(word(item, "edit") in choices, f"首个时刻写 start，后续明确切、留或镜内交接 {mid}")
                     word(item, "reason")
+                    require(type(item.get("action_required", False)) is bool,
+                            f"{mid} 的 action_required 应为布尔值")
                 for key in ("trigger", "subject", "change"):
                     word(item, key)
                 require(word(item, "channel") in FIELDS, f"观看证据类别无效 {mid}")
@@ -69,7 +74,7 @@ def moments(plan, spans, lines, ranks, assigned, voices, cite, *, version=2):
                     require(word(v, "id") in ledger and word(v, "phrase") in ledger[v["id"]]["text"],
                             f"触发词不在已核准的英文话音中 {mid}")
                     require(v.get("relation", "during") in ("during", "before", "after"), f"话音先后无效 {mid}")
-    if version == 3:
+    if version in (3, 4):
         missing = [pid for pid, groups in assigned.items() if groups != carried[pid]]
         require(not missing, f"原稿事项未在承载它的组里落到观看时刻 {missing[:8]}")
 
@@ -148,7 +153,7 @@ def check_edits(plan, projection):
                     raise ValueError(f"原稿指定的直接切换须在相邻两镜 {point['id']}")
 
 
-def voice_landings(plan, projection, clocks, events, *, mark=False):
+def voice_landings(plan, projection, clocks, events, *, mark=False, exact_parts=False):
     """Only align to the authored speech fragment. No word-level timestamps are invented."""
     windows = defaultdict(list)
     eligible = defaultdict(set)
@@ -182,6 +187,9 @@ def voice_landings(plan, projection, clocks, events, *, mark=False):
                         valid.update(sid for sid, a, b in spans if a < begin)
                     elif relation == "after":
                         valid.update(sid for sid, a, b in spans if b > end)
+                    elif exact_parts:
+                        valid.update(sid for sid, a, b in spans
+                                     if any(a < part["end"] and b > part["start"] for part in hit))
                     else:
                         valid.update(sid for sid, a, b in spans if a < end and b > begin)
                 require(valid, f"{step['id']} 的观看镜与英文触发片段的声窗不相符")
@@ -191,6 +199,174 @@ def voice_landings(plan, projection, clocks, events, *, mark=False):
     if mark:
         for row in projection:
             row["voice_cues"] = sorted(eligible[row["shot"]])
+
+
+def _seconds(value, label):
+    require(type(value) in (int, float, Decimal), f"{label} 须为数字")
+    n = Decimal(str(value))
+    require(n.is_finite() and n >= 0, f"{label} 须为有限非负秒数")
+    return n
+
+
+def _phrase_cue(rule, parts, start, label, warnings):
+    """Use the actual audio fragment limits. Never convert character counts into seconds."""
+    phrase = word(rule, "phrase")
+    matches = list(re.finditer(re.escape(phrase), "".join(part["text"] for part in parts)))
+    require(matches, f"{label} 找不到原词 {phrase}")
+    ordinal = rule.get("occurrence", 1 if len(matches) == 1 else None)
+    require(type(ordinal) is int and 1 <= ordinal <= len(matches), f"{label} 请指明原词第几次出现 occurrence")
+    match = matches[ordinal - 1]
+    offset = 0
+    for part in parts:
+        offset += len(part["text"])
+        if match.end() <= offset:
+            break
+    lo, hi = part["start"], part["end"]
+    if "offset" in rule:
+        word(rule, "time_basis")
+        cue = parts[0]["start"] + _seconds(rule["offset"], label)
+        require(lo < cue <= hi, f"{label} 触发词末音偏移不在对应话音片段")
+        require(start >= cue, f"{label} 动作先于触发词 {phrase}，差 {cue-start} 秒")
+    else:
+        require("time_basis" not in rule, f"{label} 有计时依据但缺少 offset")
+        require(start > lo, f"{label} 动作早于听到 {phrase}")
+        if start < hi:
+            warnings.append(f"{label} 请复听或试读第 {ordinal} 处 {phrase}；片段内无可靠词级时间")
+
+
+def _check_requirements(action, spans, by_voice, warnings):
+    aid = action["id"]
+    start, end = spans[aid]
+    tag = f"{action['episode']}/{action['group']}/{action['shot']} 动作 {aid}"
+    for rule in rows(action, "requires"):
+        relation = word(rule, "relation")
+        if relation == "start_after_action":
+            other = word(rule, "action")
+            require(set(rule) == {"relation", "action"} and other in spans and other != aid,
+                    f"{tag} 引用的前置动作无效 {other}")
+            release = spans[other][1]
+            require(start >= release, f"{tag} 必须等 {other} 完成，还差 {release-start} 秒")
+            continue
+        vid = word(rule, "voice")
+        parts = by_voice.get(vid)
+        label = f"{tag} / {vid}"
+        require(parts, f"{label} 找不到对应话音")
+        extra = {"phrase", "occurrence", "offset", "time_basis"} if relation == "after_phrase" else set()
+        require(not rule.keys() - {"relation", "voice"} - extra, f"{label} 时序关系字段无效")
+        onset, finish = parts[0]["start"], parts[-1]["end"]
+        if relation == "finish_before_voice":
+            require(end <= onset, f"{label} 起声前只有 {max(0,onset-start)} 秒，动作还差 {end-onset} 秒")
+        elif relation == "start_after_voice":
+            require(start >= finish, f"{label} 须在整句话尾后开始，提前了 {finish-start} 秒")
+        elif relation == "during_voice":
+            require(any(start < p["end"] and p["start"] < end for p in parts),
+                    f"{label} 动作未与实际播放区间重叠")
+        elif relation == "after_phrase":
+            _phrase_cue(rule, parts, start, label, warnings)
+        else:
+            raise ValueError(f"{label} 未知的时序关系 {relation}")
+
+
+def _state_chain(action, start, end, last_state, busy):
+    """Only explicit exclusive resources are locked. Holding a prop is not itself an action."""
+    aid = action["id"]
+    tag = f"{action['episode']}/{action['group']}/{action['shot']} 动作 {aid}"
+    uses = action["uses"]
+    require(isinstance(uses, list) and all(isinstance(r, str) and r.strip() for r in uses)
+            and len(set(uses)) == len(uses), f"{aid} 的 uses 应列出不重复的占用对象")
+    for resource in uses:
+        if resource in busy:
+            release, other = busy[resource]
+            require(start >= release, f"{tag} 与 {other} 同时占用 {resource}，相差 {release-start} 秒")
+        busy[resource] = (end, aid)
+    seen = set()
+    for change in rows(action, "changes"):
+        require(set(change) == {"scope", "entity", "field", "before", "after", "origin"},
+                f"{aid} 状态变化的字段不完整或含多余字段")
+        key = tuple(word(change, k) for k in ("scope", "entity", "field"))
+        label = f"{tag} / {'/'.join(key)}"
+        require(key not in seen, f"{label} 重复修改同一状态，请拆成按时演进的动作")
+        seen.add(key)
+        word(change, "origin")
+        before, after = word(change, "before"), word(change, "after")
+        if key in last_state:
+            release, other, previous, value = last_state[key]
+            if before == after == previous == value and end <= release:
+                continue  # Two simultaneous observations can confirm the same unchanged state.
+            require(start >= release or before == after == previous == value,
+                    f"{label} 与 {other} 同时改写同一状态")
+            require(before == value, f"{label} 起点 {before} 与之前 {other} 留下的 {value} 不符")
+        last_state[key] = (end, aid, before, after)
+
+
+def action_checks(plan, manuscript, projection, clocks, events):
+    """Map member-local intervals to the frozen performance before packing generation segments."""
+    steps = {m["id"]: m for s in plan["scenes"] for g in s["groups"] for m in g["attention"]}
+    episodes = {s["id"]: s["episode"] for s in plan["scenes"]}
+    indices = {(p["group"], p["member"]): i for i, p in enumerate(projection)}
+    members = [m for g in manuscript["groups"] for m in g["shots"]]
+    require(len(members) == len(projection), "动作时间线缺少成员镜")
+    spans, actions, covered = {}, [], set()
+    forbidden, by_voice = defaultdict(list), defaultdict(list)
+    warnings = []
+    for event in events:
+        by_voice[event["id"]].append(event)
+    for i, (p, m) in enumerate(zip(projection, members)):
+        sid = p["shot"]
+        origin, duration = clocks[sid]
+        for item in rows({"actions": m.get("actions", [])}, "actions"):
+            aid, moment = word(item, "id"), word(item, "moment")
+            label = f"{episodes[p['scene']]}/{p['group']}/{sid}/{aid}"
+            require(not item.keys() - {"id", "moment", "start", "end", "basis", "proof", "changes",
+                    "end_member", "end_group", "end_proof", "uses", "min_seconds", "requires",
+                    "keep_together"}, f"{label} 含未定义的动作字段")
+            require(aid not in spans, f"{label} 动作号重复")
+            require(moment in steps and any(r["moment"] == moment for r in p["shows"]),
+                    f"{label} 动作未对应本镜观看时刻 {moment}")
+            covered.add(moment)
+            channel = steps[moment]["channel"]
+            word(item, "basis")
+            together = item.get("keep_together", False)
+            require(type(together) is bool, f"{label} 的 keep_together 应为布尔值")
+            first, last = _seconds(item.get("start"), label), _seconds(item.get("end"), label)
+            j = i
+            if "end_member" in item:
+                gid = word(item, "end_group") if "end_group" in item else p["group"]
+                j = indices.get((gid, word(item, "end_member")), -1)
+                require(j > i and episodes[projection[j]["scene"]] == episodes[p["scene"]],
+                        f"{label} 终镜必须是本原集后续的成员镜")
+            else:
+                require("end_group" not in item and "end_proof" not in item,
+                        f"{label} 跨镜动作缺少 end_member")
+            for position, key in ([(i, "proof"), (j, "end_proof")] if j > i else [(i, "proof")]):
+                quote = word(item, key)
+                require(any(quote in members[position].get(f, "") for f in FIELDS[channel]),
+                        f"{label} {key} 缺少对应的 {channel} 镜内证据")
+            end_shot = projection[j]["shot"]
+            end_origin, length = clocks[end_shot]
+            start, end = origin + first, end_origin + last
+            require(first < duration and 0 < last <= length and end > start, f"{label} 动作区间超出所指成员镜")
+            if "min_seconds" in item:
+                needed = _seconds(item["min_seconds"], label)
+                require(needed > 0 and end - start >= needed,
+                        f"{label} 可用 {end-start} 秒，排演需 {needed} 秒")
+            spans[aid] = start, end
+            actions.append(dict(item, shot=sid, end_shot=end_shot, episode=episodes[p["scene"]],
+                                group=p["group"], member=p["member"],
+                                channel=channel, start=float(start), end=float(end), keep_together=together,
+                                changes=item.get("changes", []), uses=item.get("uses", []),
+                                requires=item.get("requires", [])))
+            if together:
+                for k in range(i, j):
+                    forbidden[projection[k]["shot"]].append(aid)
+    missing = [mid for mid, step in steps.items() if step.get("action_required") and mid not in covered]
+    require(not missing, f"必需的观看动作没有登记 {missing[:8]}")
+    last_state, busy = {}, {}
+    actions.sort(key=lambda a: spans[a["id"]])
+    for action in actions:
+        _check_requirements(action, spans, by_voice, warnings)
+        _state_chain(action, *spans[action["id"]], last_state, busy)
+    return {"forbidden": dict(forbidden), "actions": actions, "warnings": warnings}
 
 
 def source_notes(notes, records, inventory):
@@ -251,7 +427,7 @@ def findings(review, source, cut, records, cite):
     shots = shot_index(cut)
     ranks = {sid: i for i, sid in enumerate(shots)}
     scenes = {s["id"]: s for s in cut["scenes"]}
-    strict = cut.get("directing_version") == 3
+    strict = cut.get("directing_version") in (3, 4)
     points = {p["id"]: p for s in cut["plan"]["scenes"] for p in s["points"]}
     steps = {m["id"]: m for s in cut["plan"]["scenes"] for g in s["groups"] for m in g["attention"]}
     shows = {(r["shot"], p["moment"]): p for r in cut.get("projection", []) for p in r.get("shows", [])}
@@ -347,6 +523,21 @@ def printed(cut, review, shot_lines):
             require(previous == proof["quote"], f"{sid} 的不同观看时刻在成品中须分别指认 {mid}")
             result[(sid, mid)] = (key, channel, quote)
     require(not alternatives, f"有未归入镜头的观看依据改写 {list(alternatives)}")
+    if cut.get("directing_version") == 4:
+        phrases = {}
+        for row in rows({"items": review.get("action_phrasings", [])}, "items"):
+            key = word(row, "id"), word(row, "shot")
+            require(key not in phrases, f"成品中的动作短引重复 {key}")
+            phrases[key] = word(row, "quote")
+        for action in cut["actions"]:
+            aid, channel = action["id"], action["channel"]
+            for field, sid in (("proof", action["shot"]), ("end_proof", action["end_shot"])):
+                if field not in action:
+                    continue
+                quote = phrases.pop((aid, sid), action[field])
+                require(sid in by_shot and any(printed_field(line, channel, quote) for line in by_shot[sid][1]),
+                        f"{aid} 在成品 {sid} 找不到动作 {field}（可用 action_phrasings 等义改写）")
+        require(not phrases, f"未匹配到成品动作的等义改写 {list(phrases)}")
     return result
 
 
@@ -404,7 +595,7 @@ def resolutions(cut, first_read, review, evidence, records):
         require(proof and proof[1] == needed[fid]["channel"], f"读评未落在定稿的对应声画时刻 {fid}")
         scene = word(row, "scene")
         original = first_read["finding_basis"][fid]
-        strict = cut.get("directing_version") == 3
+        strict = cut.get("directing_version") in (3, 4)
         locations = [r["source"] for r in original] if strict else original
         require(scene in spans and in_scene(sid, scenes[scene], shot_ranks)
                 and any(spans[scene][0] <= ranks[p] <= spans[scene][1] for p in locations),

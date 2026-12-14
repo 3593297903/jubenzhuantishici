@@ -124,7 +124,24 @@ class SourceToScreen(unittest.TestCase):
             VIEW["findings"](dict(findings=[finding]), {"scenes":[]}, cut, raw, VERIFY["_source_basis"])
 
     def test_normal_entry_freezes_reads_compiles_retries_and_restarts_from_facts(self):
+        self.exercise_contract(3)
+
+    def test_v4_voice_action_six_deliverables_and_restart(self):
+        self.exercise_contract(4)
+
+    def exercise_contract(self, version):
         raw, facts, draft, manuscript = example()
+        voices = []
+        if version == 4:
+            raw[1]["text"] = "岸上（画外）：“Release.” " + raw[1]["text"]
+            voices = [dict(id="V001", text="Release.", speaker="岸上", kind="画外", origin="original",
+                           source_locations=[LOC2])]
+            draft["scenes"][0]["groups"][0]["attention"][1].update(action_required=True)
+            shots = manuscript["groups"][0]["shots"]
+            shots[0]["playback"] = [dict(id="V001", start=4.5, end=5.3)]
+            shots[1]["actions"] = [dict(id="A1", moment="W2", start=0.4, end=1.8, basis="text_estimate",
+                 proof="末圈落地", requires=[dict(relation="start_after_voice", voice="V001")],
+                 changes=[dict(scope="present", entity="绳", field="位置", before="手里", after="地上", origin="source")])]
         with TemporaryDirectory() as temp:
             base = Path(temp)
             src, run = base/"原稿.txt", base/"作品"
@@ -137,10 +154,14 @@ class SourceToScreen(unittest.TestCase):
                 data = IO["read_chunk"](run, stage, 1, 100)
                 IO["acknowledge"](run, stage, 1, data["end"], data["chunk_sha256"], "逐场阅读")
             state = IO["initialize"](src, run)
-            self.assertEqual((state["directing_version"], state["package_version"]), (3,"v0.3.4"))
+            self.assertEqual((state["directing_version"], state["package_version"]), (4,"v0.4.0"))
+            if version == 3:
+                state.update(directing_version=3, package_version="v0.3.4")
+                IO["save_state"](run, state)
+            self.assertEqual(IO["current"](run)["directing_version"], version)
             ack(1)
             IO["atomic_json"](run/"work/translation-patch.json", dict(source_sha256=IO["sha"](src), replacements=[]))
-            IO["atomic_json"](run/"work/voices.json", [])
+            IO["atomic_json"](run/"work/voices.json", voices)
             dest = run/"deliverables"/IO["NAMES"][1]
             IO["export"](src, dest.with_suffix(".docx"), dest.with_suffix(".txt"))
             review = dict(complete_range="全剧", semantic_review=True, scope_review=True, continuity_review=True, issues=[])
@@ -152,6 +173,8 @@ class SourceToScreen(unittest.TestCase):
             IO["source_plan"](run, save("分组", draft))
             cut = IO["first_cut"](run, save("成员", manuscript))
             self.assertEqual(cut["episode_readback"][0]["shots"], 2)
+            if version == 4:
+                self.assertEqual((cut["actions"], cut["protected_boundaries"]), (1, 1))
             self.assertIn("末圈落地", IO["first_view"](run))
             self.assertEqual(IO["load"](run/cut["snapshot"])["source_facts_sha256"], frozen["sha256"])
             old = deepcopy(facts)
@@ -187,6 +210,13 @@ class SourceToScreen(unittest.TestCase):
                 body.write_text(f"制作集 P001 ｜ E01\n生成段 S001 ｜ 00:00 起 ｜ 7 秒\n"
                     f"M001 ｜ 00:00–00:05 ｜ 5 秒\n{action} 绳圈绷紧\n{tail} 手离开台面\n"
                     f"M002 ｜ 00:05–00:07 ｜ 2 秒\n{action} 末圈落地，停在刻线右侧\n{tail} 手离开台面", encoding="utf8")
+                if version == 4:
+                    t = body.read_text(encoding="utf8")
+                    voice_name = "原声" if stage == 2 else "实际播放"
+                    t = t.replace("M002 ｜", voice_name+" V001 ｜ 岸上 ｜ 画外 ｜ 00:04.5–00:05.3 ｜ “Release.”\nM002 ｜")
+                    if stage == 3:
+                        t = t.replace("M001 ｜","首帧 绳仍握在手里\nM001 ｜") + "\n段尾承接 绳在地上"
+                    body.write_text(t, encoding="utf8")
                 out = run/"deliverables"/IO["NAMES"][stage]
                 IO["export"](body, out.with_suffix(".docx"), out.with_suffix(".txt"))
                 roles = ["stage2_reference_1","stage2_reference_2","stage2_reference_3"] if stage == 2 else ["stage3_reference"]
@@ -202,7 +232,26 @@ class SourceToScreen(unittest.TestCase):
                 else:
                     rr["segment_reviews"] = [dict(episode="P001", segment="S001", evidence="按序可读", evidence_shot="M002",
                         quote=places[1]["quote"], point_evidence=[dict(pos, point_id=f"P{i}") for i,pos in enumerate(places,1)])]
+                if version == 4:
+                    final = IO["load"](run/IO["current"](run)["final_cut"]["path"])
+                    hints = VERIFY["review_flags"](final, raw if stage == 2 else (), body.read_text(encoding="utf8"))
+                    rr["continuity_checks"] = [dict(key=k, evidence=v, decision="松手在许可话尾之后") for k,v in hints.items()]
+                    if stage == 3:
+                        row = rr["segment_reviews"][0]
+                        row.update(opening="绳仍握在手里", closing="绳在地上",
+                           states=[dict(edge=edge, scope="present", entity="绳", field="位置", value=value, quote=value)
+                                   for edge, value in (("opening","手里"),("closing","地上"))])
+                        with self.assertRaisesRegex(ValueError, "首尾状态"):
+                            row["states"][0]["value"] = "地上"
+                            IO["commit"](run, stage, save("错位", rr))
+                        row["states"][0]["value"] = "手里"
                 committed = IO["commit"](run, stage, save(f"审读{stage}", rr))
+                if version == 4:
+                    result = committed["checks"]["production_review"]
+                    self.assertEqual(result["actions"], 1)
+                    if stage == 3:
+                        self.assertEqual(result["state_edges"], 2)
+                        self.assertEqual(len(list((run/"deliverables").glob("*"))), 6)
                 self.assertIn(frozen["snapshot"], committed["artifacts"])
                 self.assertTrue(committed["checks"]["body_equal"])
             revised = IO["revise"](run, 2, "原文勘误", from_facts=True)

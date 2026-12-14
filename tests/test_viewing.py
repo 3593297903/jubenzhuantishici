@@ -110,6 +110,147 @@ class WatchMoments(unittest.TestCase):
                           {key:["动作 她听完，钥匙留在桌面"]})),2)
 
 
+class PerformanceActions(unittest.TestCase):
+    def setUp(self):
+        self.a = dict(id="A4", moment="W4", start=.2, end=2.9, basis="text_estimate",
+                      proof="梅替她合上手", requires=[dict(relation="finish_before_voice", voice="V2")],
+                      changes=[dict(scope="present", entity="key", field="holder", before="梅",
+                                    after="艾", origin="source")], keep_together=True)
+        self.one = member("counter", 5.2, [show("W4", "action", "合上")], action="梅替她合上手，撤回手。",
+                          actions=[self.a], playback=[dict(id="V2", start=3.2, end=4.9)])
+        self.two = member("after", 5, [show("W5", "action", "松开")], action="她松开手")
+        self.steps = [moment("W4", "钥匙", edit="start", reason="先看交接", action_required=True),
+                      moment("W5", "松开", edit="cut", reason="手心细节")]
+        self.plan = {"scenes": [scene("A", "G", LOC, "钥匙", self.steps)]}
+        self.voices = [dict(id="V2", text="Go. Go.", speaker="梅", kind="现场对白")]
+        self.draft = {"groups": [dict(id="G", shots=[self.one, self.two])]}
+
+    def compile(self):
+        return DIRECT["compile_cut"](self.plan, self.draft, self.voices, 4)
+
+    def test_action_required_and_local_intervals(self):
+        source = [{"location": LOC, "text": "她交出钥匙，又松开手。"}]
+        VERIFY["directing_plan"](self.plan, source, 4, self.voices)
+        with self.assertRaises(ValueError):
+            VERIFY["directing_plan"](self.plan, source, 3, self.voices)
+        self.assertEqual(self.compile()["actions"][0]["shot"], "M001")
+        for changes in [dict(start=-.1), dict(end=5.3), dict(min_seconds=2.8), dict(proof="不存在"),
+                        dict(end=True), dict(moment="W5"), dict(basis=""), dict(end=float("nan"))]:
+            self.one["actions"] = [self.a | changes]
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                self.compile()
+        self.one["actions"] = []
+        with self.assertRaisesRegex(ValueError, "没有登记"):
+            self.compile()
+
+    def test_voice_prerequisite_and_whole_line_end(self):
+        self.one["playback"][0]["start"] = 2.0
+        with self.assertRaisesRegex(ValueError, "还差 0.9 秒"):
+            self.compile()
+        self.a["requires"][0]["relation"] = "start_after_voice"
+        with self.assertRaisesRegex(ValueError, "整句话尾"):
+            self.compile()
+        self.a.update(start=4.9, end=5.2)
+        self.compile()
+        self.a["requires"][0]["relation"] = "during_voice"
+        with self.assertRaisesRegex(ValueError, "未与实际播放区间重叠"):
+            self.compile()
+
+    def test_phrase_requires_disambiguation_and_measured_offset_or_reread(self):
+        rule = self.a["requires"][0]
+        rule.update(relation="after_phrase", phrase="Go")
+        self.a.update(start=4.3, end=4.9)
+        with self.assertRaisesRegex(ValueError, "occurrence"):
+            self.compile()
+        rule["occurrence"] = 2
+        self.assertIn("无可靠词级时间", self.compile()["warnings"][0])
+        rule.update(offset=1.4, time_basis="试读")
+        with self.assertRaisesRegex(ValueError, "动作先于触发词"):
+            self.compile()
+        rule.update(offset=1.1)
+        self.assertFalse(self.compile()["warnings"])
+
+    def test_sequential_and_parallel_actions(self):
+        self.a["uses"] = ["梅.right"]
+        second = dict(id="A5", moment="W4", start=2.7, end=3.2, proof="撤回手", basis="text_estimate",
+                      requires=[dict(relation="start_after_action", action="A4")])
+        self.one["actions"].append(second)
+        with self.assertRaisesRegex(ValueError, "必须等 A4 完成"):
+            self.compile()
+        second.update(requires=[], uses=["梅.right"])
+        with self.assertRaisesRegex(ValueError, "同时占用"):
+            self.compile()
+        second.update(uses=["梅.left"])
+        self.compile()
+        second.update(start=2.9, uses=["梅.right"])
+        self.compile()
+
+    def test_phrase_belongs_to_a_later_voice_fragment(self):
+        self.one["playback"] = [dict(id="V2", start=.4, end=1.2, text="Go. ")]
+        self.two["playback"] = [dict(id="V2", start=3.2, end=4.9, text="Go.")]
+        self.draft["voice_exceptions"] = {"V2": dict(mode="semantic_pause", reason="两声催促间等她伸手")}
+        rule = self.a["requires"][0]
+        rule.update(relation="after_phrase", phrase="Go", occurrence=2)
+        self.a.update(start=1.5, end=2.5)
+        with self.assertRaisesRegex(ValueError, "早于听到"):
+            self.compile()
+        rule.update(offset=.7, time_basis="试读")
+        with self.assertRaisesRegex(ValueError, "不在对应话音片段"):
+            self.compile()
+        self.two["actions"] = self.one.pop("actions")
+        self.a.update(moment="W5", proof="松开", start=4.9, end=5)
+        self.steps[0]["action_required"] = False
+        rule.update(offset=9.7)
+        self.compile()
+
+    def test_same_state_can_be_observed_twice_but_not_changed_in_parallel(self):
+        state = self.a["changes"][0]
+        state["before"] = state["after"]
+        second = dict(id="A5", moment="W4", start=.8, end=2, proof="撤回手",
+                      basis="text_estimate", changes=[state.copy()])
+        self.one["actions"].append(second)
+        self.compile()
+        second["changes"][0]["after"] = "桌上"
+        with self.assertRaisesRegex(ValueError, "同时改写同一状态"):
+            self.compile()
+
+    def test_state_inheritance_across_episodes_and_independent_flashback(self):
+        self.plan["scenes"].append(scene("B", "G2", LOC2, "松开", self.steps[1:]) | {"episode": "E2"})
+        self.steps[1]["edit"] = "start"
+        del self.steps[1:]
+        self.draft["groups"][0]["shots"].pop()
+        self.draft["groups"].append(dict(id="G2", shots=[self.two]))
+        state = dict(self.a["changes"][0], before="艾", after="桌上")
+        self.two["actions"] = [dict(id="A5", moment="W5", start=.1, end=2, proof="松开手",
+                                    basis="text_estimate", changes=[state],
+                                    requires=[dict(relation="start_after_action", action="A4")])]
+        self.assertEqual(self.compile()["actions"][1]["start"], 5.3)
+        state["before"] = "梅"
+        with self.assertRaisesRegex(ValueError, "与之前 A4 留下的"):
+            self.compile()
+        state["scope"] = "flashback"
+        self.compile()
+
+    def test_cross_shot_boundary_and_both_printed_proofs(self):
+        self.a.update(end_member="after", end=1, end_proof="她松开手", requires=[])
+        cut = self.compile()
+        self.assertEqual(cut["actions"][0]["end"], 6.2)
+        self.assertEqual(cut["order"]["packing"]["forbidden"], {"M001": ["A4"]})
+        cut.update(directing_version=4, plan=self.plan)
+        lines = {("P", "S", "M001"): ["动作 梅替她合上手"],
+                 ("P", "S", "M002"): ["动作 她将手松开", "声音 她松开手"]}
+        with self.assertRaisesRegex(ValueError, "end_proof"):
+            VIEW["printed"](cut, {}, lines)
+        review = {"action_phrasings": [dict(id="A4", shot="M002", quote="她将手松开")]}
+        VIEW["printed"](cut, review, lines)
+        lines["P", "S", "M001"] = ["动作 合上"]
+        with self.assertRaisesRegex(ValueError, "找不到动作 proof"):
+            VIEW["printed"](cut, review, lines)
+        self.a["end_proof"] = "梅替她合上手"
+        with self.assertRaisesRegex(ValueError, "end_proof"):
+            self.compile()
+
+
 class ReadBothVersions(unittest.TestCase):
     def test_freeze_new_reads_report_absence_resolve_two_findings_and_print_both_stages(self):
         with TemporaryDirectory() as folder:

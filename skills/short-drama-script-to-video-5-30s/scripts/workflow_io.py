@@ -258,19 +258,20 @@ def export(body, docx_out, txt_out):
 
 def check_timeline(timeline, voices):
     """Check explicit model-specified coordinates and playback, not performance quality."""
+    from decimal import Decimal
     voice_map={v['id']:v for v in voices}
     require(len(voice_map)==len(voices),'Duplicate voice id')
     events=[]; shot_ids=[]; episode_ids=[]; segment_ids=[]; durations=[]
     for ep in timeline['episodes']:
         previous_segment_last=None
         require(ep['id'] not in episode_ids,'Duplicate episode id'); episode_ids.append(ep['id'])
-        total=0
+        total=Decimal(0)
         for seg in ep['segments']:
             key=(ep['id'],seg['id']); require(key not in segment_ids,'Duplicate segment id'); segment_ids.append(key)
             d=seg['duration']; require(isinstance(d,(int,float)) and math.isfinite(d) and SEGMENT_MIN_SECONDS<=d<=SEGMENT_MAX_SECONDS,
                 f'Segment must be {SEGMENT_MIN_SECONDS}–{SEGMENT_MAX_SECONDS}s')
-            require(abs(seg['episode_start']-total)<1e-6,'Bad cumulative position')
-            total+=d; end=0
+            require(abs(Decimal(str(seg['episode_start']))-total)<Decimal('0.000001'),'Bad cumulative position')
+            total+=Decimal(str(d)); end=0
             require(seg['shots'],'No shots')
             segment_shot_ids=set()
             for shot_index,shot in enumerate(seg['shots']):
@@ -297,7 +298,7 @@ def check_timeline(timeline, voices):
                 require(any(event['id'] in s['voice_refs'] and event['start']<s['end'] and event['end']>s['start'] for s in seg['shots']), 'Voice not linked to a shot')
                 events.append(event)
             require(all(ref in voice_map for s in seg['shots'] for ref in s['voice_refs']),'Unknown shot voice reference')
-        require(0<total<=90,'Episode must be at most 90s'); durations.append(total)
+        require(0<total<=90,'Episode must be at most 90s'); durations.append(float(total))
     # The chronological list may contain pieces of a voice across segments.
     ids=[]; reconstructed={}
     for ev in events:
@@ -583,7 +584,9 @@ def save_state(run, state, *, operation='save', file_ops=None, archive=None):
 @_locked
 def current(run):
     state=_recover_state(run); run=Path(run)
-    require(state.get('directing_version') in (None, 1, 2, 3), '当前安装包不支持本批的导演契约')
+    require(state.get('directing_version') in (None, 1, 2, 3, 4), '当前安装包不支持本批的导演契约')
+    if state.get('package_version') == 'v0.4.0':
+        require(state.get('directing_version') == 4, 'v0.4.0 批次的导演契约不符')
     require(sha(run_file(run,state['input']['copy']))==state['input']['sha256'],'Input copy changed; start a new batch')
     require(resources()==state['resources'],'Materials changed; revise from affected stage or start a new batch')
     for key,item in state['stages'].items():
@@ -630,7 +633,7 @@ def initialize(source,run):
         for sub in ['input','work','deliverables','notes']: (run/sub).mkdir(parents=True,exist_ok=True)
         target=run/'input'/source.name; shutil.copy2(source,target)
         state={'schema':1,'printed_layout':1,'director_pass':1,'reference_pass':1,'whole_shot_packing':1,'created_at':now(),'revision':0,'input':{'source':str(source),'copy':target.relative_to(run).as_posix(),'sha256':sha(target)},
-               'source_plan_version':1,'directing_version':3,'cue_review':1,'package_version':release[1],'resources':bound,
+               'source_plan_version':1,'directing_version':4,'cue_review':1,'package_version':release[1],'resources':bound,
                'stage':1,'reads':{},'progress':{},'stages':{},'issues':[]}
         save_state(run,state,operation='init'); return state
 def upstream(run,state,stage):
@@ -677,7 +680,7 @@ def checkpoint(run,stage,progress_file):
 @_locked
 def source_facts(run, facts_file):
     state = current(run)
-    require(state.get('directing_version') == 3, '本入口用于 v0.3.4 新批次')
+    require(state.get('directing_version') in (3, 4), '本入口适用于 v0.3.4 起的新批次')
     upstream_sha = fully_read(run, state, 2)
     raw = inspect(run_file(run, state['input']['copy']))
     facts = load(facts_file)
@@ -705,16 +708,16 @@ def source_plan(run, draft_file, changes_file=None):
     draft = load(draft_file)
     verifier = run_path(str(PACKAGE/'scripts/verify_delivery.py'))
     version = state.get('directing_version')
-    directed = version in (1, 2, 3)
-    if version == 3:
+    directed = version in (1, 2, 3, 4)
+    if version in (3, 4):
         facts = registered_facts(run, state, source['sha256'], upstream_hash)
         draft = verifier['plan_with_facts'](draft, facts)
     scenes, points, _, _ = verifier['source_inventory'](draft, source['records'], directed=directed)
-    originals = load(run_file(run, 'work/voices-stage1.json')) if version in (2, 3) else ()
+    originals = load(run_file(run, 'work/voices-stage1.json')) if version in (2, 3, 4) else ()
     count = verifier['directing_plan'](draft, source['records'], version, originals) if directed else None
     canonical = json.loads(json.dumps(draft, ensure_ascii=False, sort_keys=True))
     snapshot = {'input_sha256': source['sha256'], 'upstream_sha256': upstream_hash, 'plan': canonical}
-    if version == 3:
+    if version in (3, 4):
         snapshot['source_facts_sha256'] = state['source_facts']['sha256']
     previous = state.get('source_plan')
     if changes_file is not None:
@@ -748,7 +751,7 @@ def source_plan(run, draft_file, changes_file=None):
 @_locked
 def first_cut(run, timeline_file, scene_file=None):
     state = current(run)
-    if state.get('directing_version') in (1, 2, 3):
+    if state.get('directing_version') in (1, 2, 3, 4):
         require(state.get('source_plan'), '分配镜号前请先保存 source-plan 剧情组')
         require(scene_file is None, '本版 first-cut 从剧情组手稿编镜，不能提交已编号的时间线')
         return _directed_cut(run, state, timeline_file, final=False)
@@ -816,7 +819,7 @@ def _freeze_directing(run, state, key, directory, content):
 
 def _directed_cut(run, state, manuscript_file, *, final, plan_file=None):
     version = state.get('directing_version')
-    require(version in (1, 2, 3), '此入口用于按剧情组编镜的新批次')
+    require(version in (1, 2, 3, 4), '此入口用于按剧情组编镜的新批次')
     pointer = state.get('source_plan')
     require(pointer, '首排前须保存 source-plan')
     upstream_sha = fully_read(run, state, 2)
@@ -826,12 +829,15 @@ def _directed_cut(run, state, manuscript_file, *, final, plan_file=None):
             '原稿或英文稿与组计划不符')
     plan = load(plan_file) if plan_file is not None else registered['plan']
     manuscript = load(manuscript_file)
-    require(isinstance(manuscript, dict) and not manuscript.keys() - ({'groups', 'changes'} if final else {'groups'}),
+    allowed = {'groups', 'changes'} if final else {'groups'}
+    if version == 4:
+        allowed.add('voice_exceptions')
+    require(isinstance(manuscript, dict) and not manuscript.keys() - allowed,
             '请使用按组写成的成员镜手稿')
     verifier = run_path(str(PACKAGE/'scripts/verify_delivery.py'))
     compiler = run_path(str(PACKAGE/'scripts/directed_cut.py'))
     originals = load(run_file(run, 'work/voices-stage1.json'))
-    if version == 3:
+    if version in (3, 4):
         facts = registered_facts(run, state, source['sha256'], upstream_sha)
         require(registered.get('source_facts_sha256') == state['source_facts']['sha256'], '组计划使用了另一版原稿事实')
         plan = verifier['plan_with_facts'](plan, facts, final=final)
@@ -857,10 +863,13 @@ def _directed_cut(run, state, manuscript_file, *, final, plan_file=None):
     snapshot = {key:compiled[key] for key in ('projection', 'timeline', 'scenes')}
     snapshot.update(input_sha256=source['sha256'], upstream_sha256=upstream_sha, source_plan_sha256=pointer['sha256'],
                     plan=plan, manuscript=manuscript, voices=voices)
-    if version in (2, 3):
+    if version in (2, 3, 4):
         snapshot['directing_version'] = version
-    if version == 3:
+    if version in (3, 4):
         snapshot['source_facts_sha256'] = state['source_facts']['sha256']
+    if version == 4:
+        snapshot.update(actions=compiled['actions'], warnings=compiled['warnings'])
+        snapshot['review_flags'] = verifier['review_flags'](snapshot, source['records'])
     if final:
         snapshot.update(first_cut_sha256=state['first_cut']['sha256'], first_read_sha256=state['first_read']['sha256'])
         saved = _freeze_directing(run, state, 'final_cut', 'final-cuts', snapshot)
@@ -877,17 +886,21 @@ def _directed_cut(run, state, manuscript_file, *, final, plan_file=None):
             'reread_boundaries': verifier['singleton_scenes'](snapshot),
             'three_repeated_fields': {'count': len(repeated), 'first_locations': repeated[:8]},
             'voices_to_rehearse': verifier['voice_rehearsal'](compiled['timeline'], voices)}
-    if version in (2, 3):
+    if version in (2, 3, 4):
         result['reread_group_endpoints'] = verifier['VIEW']['reread_groups'](plan)
-    if version == 3:
+    if version in (3, 4):
         result['episode_readback'] = verifier['VIEW']['episode_readback'](compiled['timeline'], voices)
+    if version == 4:
+        result.update(actions=len(snapshot['actions']), timing_warnings=snapshot['warnings'],
+                      review_count=len(snapshot['review_flags']), review_locations=list(snapshot['review_flags'])[:12],
+                      protected_boundaries=len(compiled['order']['packing']['forbidden']))
     return result
 
 
 @_locked
 def first_view(run, output=None):
     state = current(run)
-    require(state.get('directing_version') in (1, 2, 3) and state.get('first_cut'), '请先封存当前全剧首排')
+    require(state.get('directing_version') in (1, 2, 3, 4) and state.get('first_cut'), '请先封存当前全剧首排')
     pointer = state['first_cut']
     cut = load(run_file(run, pointer['path']))
     view = run_path(str(PACKAGE/'scripts/verify_delivery.py'))['first_view'](cut)
@@ -904,14 +917,14 @@ def first_view(run, output=None):
 @_locked
 def first_read(run, review_file, part=None):
     state = current(run)
-    require(state.get('directing_version') in (1, 2, 3) and state.get('first_cut'), '请先封存当前全剧首排')
+    require(state.get('directing_version') in (1, 2, 3, 4) and state.get('first_cut'), '请先封存当前全剧首排')
     pointer = state['first_cut']
     cut = load(run_file(run, pointer['path']))
     review = load(review_file)
     raw = inspect(run_file(run, state['input']['copy']))['records']
     verifier = run_path(str(PACKAGE/'scripts/verify_delivery.py'))
     if part is not None:
-        require(state.get('directing_version') in (2, 3) and part in ('source', 'screen'), '分读只适用于 v0.3.3 起的新批次')
+        require(state.get('directing_version') in (2, 3, 4) and part in ('source', 'screen'), '分读只适用于 v0.3.3 起的新批次')
         if part == 'source':
             verifier['VIEW']['source_notes'](review, raw, verifier['source_inventory'])
         else:
@@ -921,7 +934,7 @@ def first_read(run, review_file, part=None):
         saved = _freeze_directing(run, state, part + '_read', part + '-reads', payload)
         return {'snapshot':saved['path'], 'sha256':saved['sha256'], 'scenes':len(review['scenes'])}
     require(review.get('first_cut_sha256') == pointer['sha256'], '读评对应的首排版本不符')
-    if state.get('directing_version') in (2, 3):
+    if state.get('directing_version') in (2, 3, 4):
         require(state.get('source_read') and state.get('screen_read'), '先分别封存原稿观察与首排观感')
         require(set(review) == {'mode', 'first_cut_sha256', 'source_read_sha256', 'screen_read_sha256', 'findings'}
                 and review['mode'] in ('self_read', 'independent'), '请按新契约提交逐问题对读并标明实际读法')
@@ -986,11 +999,12 @@ def commit(run,stage,review_path):
     else:
         originals=load(Path(run)/'work/voices-stage1.json')
         require([v for v in voices if v['origin']=='original']==originals,'Original voice ledger changed')
-        directed = state.get('directing_version') in (1, 2, 3)
+        directed = state.get('directing_version') in (1, 2, 3, 4)
         if directed:
             require(state.get('first_read') and state.get('final_cut'), '须先保存首排读评和二排组内定稿 final-cut')
             final = load(run_file(run, state['final_cut']['path']))
-            if state.get('directing_version') == 3:
+            require(final.get('directing_version', 1) == state['directing_version'], '定稿与建批导演契约不符')
+            if state.get('directing_version') in (3, 4):
                 facts = state['source_facts']
                 require(final.get('source_facts_sha256') == facts['sha256'], '定稿与原稿事实并非同一版')
                 artifacts[facts['path']] = facts['sha256']
@@ -1006,7 +1020,7 @@ def commit(run,stage,review_path):
             for key in ('first_read', 'final_cut'):
                 saved = state[key]
                 artifacts[saved['path']] = saved['sha256']
-            if state['directing_version'] in (2, 3):
+            if state['directing_version'] in (2, 3, 4):
                 for key in ('source_read', 'screen_read'):
                     saved = state[key]
                     artifacts[saved['path']] = saved['sha256']
@@ -1080,7 +1094,7 @@ def commit(run,stage,review_path):
                                       for p in r.get('points', []) if p.get('status') == 'merged'}
                             distinct = {merged.get(p['id'], p['id']) for p in points if p.get('view') == 'same_shot'}
                         result['source_points'] = verifier['prompt_points'](proofs, review, shot_lines, distinct_points=distinct)
-                        if state.get('directing_version') in (2, 3):
+                        if state.get('directing_version') in (2, 3, 4):
                             result['watch_occurrences'] = len(verifier['VIEW']['printed'](final, review, shot_lines))
                     if state.get('cue_review') == 1:
                         previous_cues = None
@@ -1088,6 +1102,9 @@ def commit(run,stage,review_path):
                             previous_cues = verifier['cue_checks'](board, board_lines, board_review)
                         cues = verifier['cue_checks'](timeline, shot_lines, review, previous_cues)
                         result['timing_cues'] = len(cues)
+                    if state.get('directing_version') == 4:
+                        result['production_review'] = verifier['production_review'](
+                            final, input_records if stage == 2 else (), body, stage, review)
                 result['director_evidence'] = verifier['check_director_evidence'](
                     review, timeline, stage, effective_scenes, shot_lines)
                 if stage == 2:
@@ -1128,7 +1145,7 @@ def revise(run,stage,reason,from_facts=False):
     run = Path(run).resolve()
     state=_recover_state(run); require(reason.strip(),'Revision reason required')
     require(stage in (1,2,3),'Bad revision stage')
-    require(not from_facts or (stage == 2 and state.get('directing_version') == 3),
+    require(not from_facts or (stage == 2 and state.get('directing_version') in (3, 4)),
             '--from-facts 仅适用于新版批次从阶段二重读原稿')
     if state.recovered and state.recovered['operation']=='revise':
         previous=state.recovered['archive']

@@ -92,6 +92,11 @@ def verify(*,run_tests=True,original_machine=False):
         local=ROOT/'_local';local.mkdir(exist_ok=True)
         (local/'tests.log').write_text(p.stdout+p.stderr,encoding='utf-8')
         require(p.returncode==0,'Behavior tests failed; see _local/tests.log')
+        require(any(line.startswith('test_v4_voice_action_six_deliverables_and_restart ')
+                    and line.endswith('... ok') for line in p.stderr.splitlines()),
+                'Missing 5-30s three-stage voice/action regression')
+        result['sample_5_30s']={'directing_version':4, 'voice_across_shots': True,
+                                'stages_complete':[1,2,3], 'docx_txt_equal':True, 'revision':True}
         result['behavior_tests']='passed'
     return result
 

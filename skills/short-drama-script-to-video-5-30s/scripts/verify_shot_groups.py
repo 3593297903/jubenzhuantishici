@@ -72,9 +72,13 @@ def verify(director, timeline, cut=None):
         authored = compiler["compile_cut"](cut["plan"], cut["manuscript"], cut["voices"], cut.get("directing_version", 1))
         if authored["projection"] != cut["projection"] or director != authored["director"]:
             raise ValueError("剧情组、组内成员、镜序、声画或来源与封存手稿不符")
+        if cut.get("directing_version") == 4:
+            if (cut.get("actions") != authored["actions"] or cut.get("warnings") != authored["warnings"]
+                    or cut.get("timeline") != authored["timeline"]):
+                raise ValueError("封存的动作、时序或段界与重编结果不符")
         if timeline != authored["timeline"]:
             raise ValueError("时间线与封存的组内手稿不符")
-    elif director.get("membership_version"):
+    elif director.get("membership_version") or "packing" in timeline:
         raise ValueError("新批次须用 --cut 提供已经封存的组内手稿")
     segments = [seg for ep in timeline["episodes"] for seg in ep["segments"]]
     for seg in segments:

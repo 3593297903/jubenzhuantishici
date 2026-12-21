@@ -8,7 +8,7 @@ import argparse
 from contextlib import contextmanager
 from copy import deepcopy
 from datetime import datetime, timezone
-from functools import wraps
+from functools import lru_cache, wraps
 import hashlib
 import json
 import math
@@ -96,6 +96,13 @@ def plain(path):
         body+=['', '附属文档文字']+[r['location']+' '+r['text'] for r in extra]
     return '\n'.join(body)
 
+@lru_cache(maxsize=8)
+def _check_bound_docx(path, expected_sha):
+    # Avoid reparsing the same four books at every state read in one process.
+    data = inspect(path)
+    require(data['sha256'] == expected_sha and data['records'], 'Unreadable or changed DOCX: '+path.name)
+
+
 def resources(package=PACKAGE):
     package=Path(package).resolve(); manifest=load(package/'references/resources.json')
     require(len(manifest['materials'])==7,'Exactly seven bound materials required')
@@ -104,10 +111,11 @@ def resources(package=PACKAGE):
         p=(package/m['path']).resolve()
         require(p.is_relative_to(package),'Resource path escapes skill package')
         require(p.is_file(),'Missing resource: '+m['path'])
-        require(sha(p)==m['package_sha256'],'Resource version changed: '+m['path'])
-        if p.suffix=='.docx': require(len(inspect(p)['records'])>0,'Unreadable DOCX')
+        actual = sha(p)
+        require(actual==m['package_sha256'],'Resource version changed: '+m['path'])
+        if p.suffix=='.docx': _check_bound_docx(p, actual)
         else: p.read_text(encoding='utf-8-sig')
-        checked.append({'role':m['role'],'path':m['path'],'sha256':sha(p)})
+        checked.append({'role':m['role'],'path':m['path'],'sha256':actual})
     return checked
 
 def study_references(stage, uses=None, package=PACKAGE):
@@ -448,12 +456,50 @@ def _archive_file(run, operation):
         os.close(fd)
         if Path(tmp).exists(): Path(tmp).unlink()
 
+def _review_contract(run, state):
+    """Pin the review rules to creation, including during journal replay and repair."""
+    release = state.get('package_version')
+    directing = state.get('directing_version')
+    require(directing in (None, 1, 2, 3, 4), '当前安装包不支持本批的导演契约')
+    modern = release == 'v0.4.1'
+    if modern:
+        require(directing == 4 and type(state.get('review_version')) is int and state['review_version'] == 2,
+                'v0.4.1 批次须使用导演契约 4 和审查规则 review_version=2')
+        require(all(state.get(k) == 1 for k in ('cue_review', 'printed_layout', 'director_pass',
+                'reference_pass', 'whole_shot_packing', 'source_plan_version')), '新版批次缺少必要的交付检查')
+    else:
+        require('review_version' not in state, '旧批次不能改用新版审查规则')
+        if directing == 4 or release == 'v0.4.0':
+            require(directing == 4 and release == 'v0.4.0', '导演契约 4 的包版本缺失或不受支持')
+    # Compare the original history even if both labels have been changed or removed.
+    creation = run_file(run, 'work/history/state-00001.json')
+    if creation.is_file():
+        original = load(creation)
+        if directing == 4 or original.get('directing_version') == 4:
+            require(all(original.get(k) == state.get(k) for k in
+                        ('package_version', 'directing_version', 'review_version')), '建批版本与当前审查规则不一致')
+    elif modern:
+        require(state['revision'] == 1, '缺少新批次的建批记录')
+    if directing != 4:
+        return
+    for key in ('first_cut', 'final_cut'):
+        if pointer := state.get(key):
+            path = run_file(run, pointer['path'])
+            require(path.is_file() and sha(path) == pointer['sha256'], f'{key} 封存的导演记录已改变')
+            frozen = load(path)
+            require(frozen.get('directing_version') == directing and
+                    ('review_version' in frozen) == modern and
+                    frozen.get('review_version') == state.get('review_version'),
+                    f'{key} 与建批审查规则 review_version 不一致')
+
+
 def _validate_pending(run, record):
     require(record.get('schema')==1 and re.fullmatch(r'[0-9a-f]{32}',record.get('operation_id','')),'Invalid pending operation id/schema')
     candidate=record['candidate']; revision=candidate['revision']; before=record['before']
     require(before is not None or record['operation']=='init','A missing old state requires an initialization record')
     require(revision==(before['revision']+1 if before else 1),'Invalid pending state revision')
     require(record['candidate_sha256']==hashlib.sha256(_json_bytes(candidate)).hexdigest(),'Pending candidate hash mismatch')
+    _review_contract(run, candidate)
     require(record['history']==f'work/history/state-{revision:05d}.json','Invalid pending history location')
     run_file(run,record['history'])
     for relative in record['dependencies']: run_file(run,relative)
@@ -538,6 +584,7 @@ def _recover_state(run):
     path=state_path(run)
     require(path.is_file(),'State missing; a complete pending initialization record and input copy are required')
     state=load(path)
+    _review_contract(run, state)
     future=sorted((int(match.group(1)),p) for p in (Path(run)/'work/history').glob('state-*.json')
                   if (match:=re.fullmatch(r'state-(\d+)\.json',p.name)) and int(match.group(1))>state['revision'])
     for revision,history in future:
@@ -584,9 +631,6 @@ def save_state(run, state, *, operation='save', file_ops=None, archive=None):
 @_locked
 def current(run):
     state=_recover_state(run); run=Path(run)
-    require(state.get('directing_version') in (None, 1, 2, 3, 4), '当前安装包不支持本批的导演契约')
-    if state.get('package_version') == 'v0.4.0':
-        require(state.get('directing_version') == 4, 'v0.4.0 批次的导演契约不符')
     require(sha(run_file(run,state['input']['copy']))==state['input']['sha256'],'Input copy changed; start a new batch')
     require(resources()==state['resources'],'Materials changed; revise from affected stage or start a new batch')
     for key,item in state['stages'].items():
@@ -626,14 +670,14 @@ def initialize(source,run):
     bound=resources()
     entry = (PACKAGE/'SKILL.md').read_text(encoding='utf-8')
     release = re.search(r'^  version: (v\d+\.\d+\.\d+)$', entry, re.M)
-    require(release, '技能入口缺少生成版本')
+    require(release and release[1] == 'v0.4.1', '技能入口与工作流版本不符，请校验 v0.4.1 安装清单')
     try: run.mkdir(parents=True,exist_ok=False)
     except FileExistsError as error: raise ValueError('Run directory exists; use status to resume') from error
     with _run_lock(run):
         for sub in ['input','work','deliverables','notes']: (run/sub).mkdir(parents=True,exist_ok=True)
         target=run/'input'/source.name; shutil.copy2(source,target)
         state={'schema':1,'printed_layout':1,'director_pass':1,'reference_pass':1,'whole_shot_packing':1,'created_at':now(),'revision':0,'input':{'source':str(source),'copy':target.relative_to(run).as_posix(),'sha256':sha(target)},
-               'source_plan_version':1,'directing_version':4,'cue_review':1,'package_version':release[1],'resources':bound,
+               'source_plan_version':1,'directing_version':4,'review_version':2,'cue_review':1,'package_version':release[1],'resources':bound,
                'stage':1,'reads':{},'progress':{},'stages':{},'issues':[]}
         save_state(run,state,operation='init'); return state
 def upstream(run,state,stage):
@@ -869,6 +913,9 @@ def _directed_cut(run, state, manuscript_file, *, final, plan_file=None):
         snapshot['source_facts_sha256'] = state['source_facts']['sha256']
     if version == 4:
         snapshot.update(actions=compiled['actions'], warnings=compiled['warnings'])
+        if state.get('review_version') == 2:
+            snapshot['review_version'] = 2
+            verifier['VIEW']['review_actions'](snapshot)
         snapshot['review_flags'] = verifier['review_flags'](snapshot, source['records'])
     if final:
         snapshot.update(first_cut_sha256=state['first_cut']['sha256'], first_read_sha256=state['first_read']['sha256'])
@@ -891,6 +938,8 @@ def _directed_cut(run, state, manuscript_file, *, final, plan_file=None):
     if version in (3, 4):
         result['episode_readback'] = verifier['VIEW']['episode_readback'](compiled['timeline'], voices)
     if version == 4:
+        if 'review_version' in snapshot:
+            result['review_version'] = snapshot['review_version']
         result.update(actions=len(snapshot['actions']), timing_warnings=snapshot['warnings'],
                       review_count=len(snapshot['review_flags']), review_locations=list(snapshot['review_flags'])[:12],
                       protected_boundaries=len(compiled['order']['packing']['forbidden']))
@@ -1097,14 +1146,15 @@ def commit(run,stage,review_path):
                         if state.get('directing_version') in (2, 3, 4):
                             result['watch_occurrences'] = len(verifier['VIEW']['printed'](final, review, shot_lines))
                     if state.get('cue_review') == 1:
+                        cue_cut = final if state.get('review_version') == 2 else None
                         previous_cues = None
                         if stage == 3:
-                            previous_cues = verifier['cue_checks'](board, board_lines, board_review)
-                        cues = verifier['cue_checks'](timeline, shot_lines, review, previous_cues)
+                            previous_cues = verifier['cue_checks'](board, board_lines, board_review, cut=cue_cut)
+                        cues = verifier['cue_checks'](timeline, shot_lines, review, previous_cues, cut=cue_cut)
                         result['timing_cues'] = len(cues)
                     if state.get('directing_version') == 4:
                         result['production_review'] = verifier['production_review'](
-                            final, input_records if stage == 2 else (), body, stage, review)
+                            final, input_records if stage == 2 else (), body, stage, review, run=Path(run))
                 result['director_evidence'] = verifier['check_director_evidence'](
                     review, timeline, stage, effective_scenes, shot_lines)
                 if stage == 2:

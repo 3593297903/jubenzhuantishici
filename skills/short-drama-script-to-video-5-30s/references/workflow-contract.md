@@ -2,7 +2,9 @@
 
 ## 运行目录与入口
 
-本版常规生成段为 5–30 秒，含两端，单个制作集最多 90 秒。单镜可短于 5 秒。新批次先按原集定镜和排段，再在整段之间划分制作集。用本包的脚本恢复 work/state-5-30s.json，旧批次沿用建立时的段界规则。
+每个生成段 5–30 秒，含两端。单镜可短于 5 秒。先按原集定镜和排段，再在整段之间划分不超过 90 秒的制作集。恢复时读 `work/state-5-30s.json`，按建批规则续做。
+
+v0.4.1 的状态记录 `package_version`、`directing_version=4`、`review_version=2`。首排和定稿快照各自保留同一审查版本及封存指纹。建批、冻结、重编、提交、恢复与回修均遵守该版本。新版缺审查版本或与快照冲突时先查原件，不能改号降级。v0.4.0 仍用导演契约 4 的原审查格式。更早批次按原状态恢复。不要给旧任务添加新字段来重跑审查。
 
 所有资源相对于当前 skill 目录定位；脚本通过自身位置找包，不依赖桌面、旧 skill 或 E 盘。优先用环境的 `load_workspace_dependencies` 定位已有 Python；没有该工具时使用已安装 python-docx 与 lxml 的 Python。下文 `PY`、`IO`、`RUN` 代表该解释器、当前包的 `scripts/workflow_io.py` 和本次可写目录，调用时替换实际路径。PowerShell 用 `& '解释器绝对路径' '脚本绝对路径' 子命令`。迁移目录后按新目录运行 status，旧 state 中的 Windows 反斜杠相对路径仍可读取，历史绝对来源路径只作溯源，恢复使用任务 input 副本。
 
@@ -93,13 +95,13 @@ PY IO export RUN/work/stage2-body.txt RUN/deliverables/02_完整分镜剧本.doc
 
 ```json
 {"episodes":[{"id":"E01","segments":[{"id":"S01","duration":8,"episode_start":0,
-"setup":"完整人物/造型/场景/道具/开场状态","atmosphere":"已定画质和声音基调","tail":"末帧与下一起点",
+"setup":"全段持续设定及注明时点的现场安排","atmosphere":"已定画质和声音基调","tail":"末帧与下一起点",
 "voices":[{"id":"V001","speaker":"原说话人标签","kind":"同期对白","start":1,"end":3,"text":"Model-authored English."}],
 "shots":[{"id":"M001","start":0,"end":8,"framing":"已定景别","position":"已定机位","composition":"已定构图","movement":"已定运镜","action":"该镜实际动作阶段","expression":"原有表情","environment":"已定环境","sound":"已定环境/动作/配乐声或无","light":"已定光影特效或无","visible":"可见信息与切出状态","voice_refs":["V001"]}]
 }]}]}
 ```
 
-全局 shot ID 标识真实连续镜头。新批次一镜归一段。旧批次已经记录的跨段长镜沿用同一 ID 恢复。事件按实际发声起点顺序写。默认完整 V 只在一段起声。仅旧批次或经确认的例外可分写，跨段 voice 的 text 只含本段实际播放片段，保留拼接所需空格，直接连接应还原 voices 中的同一句，后镜的 voice_refs 只引用已播放的声音。
+全局 shot ID 标识真实连续镜头。新批次一镜只归一段。只有历史契约已登记的跨段长镜沿用同一 ID 恢复。事件按实际起声顺序写。默认完整 V 只在一段起声，后镜的 voice_refs 引已播放的声音。仅适用的旧批次或经确认的[话音例外](#先保护再选择生成段)可跨段分写。分写时 text 只含本段实际播放片段，保留拼接空格，直接连接须还原 voices 中的同一句。话音例外不放开镜头跨段。
 
 ```text
 PY IO check-timeline RUN/work/timeline-stage2.json RUN/work/voices.json
@@ -113,16 +115,21 @@ PY IO check-timeline RUN/work/timeline-stage3.json RUN/work/voices.json --agains
 ```json
 {"cue_checks":[
   {"id":"listen","kind":"cut_after_voice","episode":"E01","segment":"S02","shot":"M011","quote":"话落才切入柜台内侧","voice":"V004","edge":"in"},
-  {"id":"hang","kind":"action_before_voice","episode":"E01","segment":"S03","shot":"M016","quote":"号码牌挂稳，她才报号","voice":"V008","seconds":3.5,"basis":"按伸手、挂起、松手的连续动作试排，约三秒半"},
+  {"id":"hang","kind":"action_before_voice","episode":"E01","segment":"S03","shot":"M016","quote":"号码牌挂稳，她才报号","action_id":"A5","voice":"V008"},
+  {"id":"wait","kind":"action_after_voice","episode":"E01","segment":"S03","shot":"M017","quote":"她等问题问完才开口回答","action_id":"A6","voice":"V009"},
+  {"id":"reply","kind":"action_during_voice","episode":"E01","segment":"S03","shot":"M017","quote":"开口回答","action_id":"A6","voice":"V010"},
   {"id":"match","kind":"direct_cut","episode":"E01","segment":"S04","shot":"M019","quote":"切入站台的同形标牌","from":{"episode":"E01","segment":"S03","shot":"M018"}}
 ]}
 ```
 
-`cut_after_voice` 核对完整话音最后一个片段与本镜切入 in 或切出 out 的实际边界。`action_before_voice` 的 seconds 是本次导演对可见连续动作所需时间的估计，从本镜或可选 from 指定的起镜计，到该话音首个片段或本镜结束为止。可填 from_offset 指起镜内动作真正开始的秒数，排除准备或等待。action_after_voice 核对完整话尾之后到本镜结束还够多少秒，给出 seconds 与 basis。指定起点不能早于话尾。比较两阶段时保留同一偏移。省略的动作在分镜里写清剪辑。`direct_cut` 核对 from 与本镜在全剧时间线上紧邻。程序能查时码、镜序与引文。估时是否可信、该不该留镜、场景默认光声是否与剧情矛盾，由读者按成稿判断。原有批次按建批时记录的约定恢复。
+- 新审查用 `action_id` 引定稿动作，`episode/segment/shot` 取动作结束镜，`quote` 引该镜对应动作所在行的成稿短句，须与 `proof`（跨镜取 `end_proof`，另有改写用 `action_phrasings`）同在一行。程序用动作全剧时钟与同原集的实际 V 发声区间比对。不得另填 `seconds`、`from_offset`、`from` 或自定起止。两阶段动作、话音、位置和承诺相同，允许成品等义改写引文。
+- `action_before_voice` 核动作结束不晚于起声，`action_after_voice` 核动作起始不早于完整话尾，`action_during_voice` 核有真实重叠。上例回答动作 A6 同时等询问 V009 说完，并与本人回答 V010 相交。原稿要求抢话时不要强加整句后置，核实已经听到的词和本人的发声。嘴未入画不造口型证据。
+- 若承诺仅涉及剪切，`cut_after_voice` 核完整话尾与本镜 `edge` 指定的切入 in 或切出 out。`direct_cut` 核 `from` 和本镜在全剧紧邻。切点不能证明镜内动作起止。
+- 适用旧批次的 action_before_voice 和 action_after_voice 仍用正数 seconds、估演依据 basis 和已有的起镜 from、镜内起点 from_offset。沿用原稿保存的可用时间核算和两阶段偏移，不给旧批次另造动作。
 
 ## 动作与生成边界
 
-本节适用于 `directing_version: 4`。新建任务按本节执行。七份绑定材料保留创作示范，涉及默认切分话音、拆长镜续段、按字数推算词级时码的旧做法不覆盖本节。用户仅交原稿即可。以下均为制作端内部记录，不要求用户填表。
+本节适用于 `directing_version: 4`。其中“新审查”仅用于 `review_version=2`。七份绑定材料保留原始创作示范，涉及默认切分话音、拆长镜续段、按字数推算词级时码的旧做法不覆盖本节。用户仅交原稿即可。以下均为制作端内部记录。
 
 ### 从整场到成员镜
 
@@ -134,8 +141,8 @@ PY IO check-timeline RUN/work/timeline-stage3.json RUN/work/voices.json --agains
     "id": "A4", "moment": "W4", "start": 0.2, "end": 2.9, "basis": "text_estimate",
     "requires": [{"relation": "finish_before_voice", "voice": "V002"}],
     "changes": [
-      {"scope":"present","entity":"key","field":"holder","before":"Iris.right","after":"Iris.right","origin":"source"},
-      {"scope":"present","entity":"Iris.right","field":"pose","before":"open","after":"closed","origin":"source"}
+      {"scope":"present","entity":"key","field":"holder","before":"Ella.right","after":"Ella.right","origin":"source"},
+      {"scope":"present","entity":"Ella.right","field":"pose","before":"open","after":"closed","origin":"source"}
     ],
     "uses": ["May.right"],
     "proof": "梅没有拿钥匙。她轻轻合上艾拉的手指，撤回手",
@@ -152,6 +159,37 @@ PY IO check-timeline RUN/work/timeline-stage3.json RUN/work/voices.json --agains
 - `requires` 是可选数组。`finish_before_voice` 要求完成后才能起声，`start_after_voice` 等完整话尾，`during_voice` 只证明有实声重叠。三者均给 `voice`。`{"relation":"start_after_action","action":"A3"}` 以另一个动作完成点为准。
 - 句中已有反应时用 `{"relation":"after_phrase","voice":"V002","phrase":"leave","occurrence":2,"offset":1.7,"time_basis":"按本次试读的第二个 leave 末音估算"}`。重复原词必填从 1 开始的 `occurrence`。`offset` 从整条 V 首次起声算，按实际词尾标记。没有依据就同时省略 `offset` 和 `time_basis`。程序只核到实际片段，词尾不确定时会留下复听提示。话音连续跨镜可从开始就只看听者、物件或目标，不要求先拍说话人。
 - 打印稿换措辞用 `action_phrasings`，每项含 `id`、`shot` 和真实 `quote`，跨镜首尾分别给引文。它与 `watch_phrasings`、`cut_phrasings` 并行。证明用镜内摄制正文，不能拿段头、参考图或作者说明充数。
+
+### 新审查的动作关系
+
+`attention.voice` 只定位承载画面。仅观察时不必虚构动作。需要动作时标 `action_required: true`。只要 `moment` 带 `voice`，归在这个时刻的每条动作都要用 `requires` 绑定该 V。不同触发可在同一镜分写观看时刻。画面 before、after、during 对应完成再起声、话尾才开始、实声中重叠。听到句中原词就动用同词的 `after_phrase`，画面设 during 时还须与实声重叠。不要把跨镜连续的声窗当成动作已按时完成。
+
+在 `requires` 中用其他动作的 `action` 编号指明下列关系，仅登记剧情需要的条件。共用动作可重复引用，时间只填在被引用的动作上。
+
+| relation | 本动作应满足的条件 |
+|---|---|
+| overlap_action | 与指定动作有实际重叠，仅首尾相接不计 |
+| start_during_action | 本动作起点不早于指定动作起点，且早于其终点 |
+| finish_by_action | 本动作结束不晚于指定动作结束 |
+| supported_by | 画内动作全程由另一画内动作支撑或提供动力，不得循环引用 |
+| sound_at_start、sound_at_end | 声音动作分别在画面动作开始或结束时起响。可有声尾，须有声音栏证据。画外提前声、刻意无声按原意保留 |
+
+例如 A1 贴墙，A2 下滑。若要求下滑中衣袖起裂且离墙前裂完，给起裂至裂完的 A3 写下列约束。不能只核三件事在同一镜。
+
+```json
+{"requires":[{"relation":"start_during_action","action":"A1"},{"relation":"start_during_action","action":"A2"},{"relation":"finish_by_action","action":"A1"}]}
+```
+
+**持有与释放。** 动作的 `scope` 默认 present。回忆与照片另设作用域，显式 scope 或登记占用时与该动作的 changes 一致。相互关联的动作和声音在同一时空。短时独占用字符串 `uses`。拿起以后仍占用，就把对应项写成对象，指定 resource、item 及释放动作 until。持续到全剧结束写 `"$end"`。用 `with` 指向持有的起始动作，限同一资源、同一物件的相容操作或释放。要等持稳再开始释放。当 `changes.field` 为 `holder`、前后值不同且 `after` 正是本动作独占的手名时，给该手写上述持续占用对象，item 用 `entity` 的原代号。下表的编号独立于上例。
+
+| 动作 | 该动作内的 uses |
+|---|---|
+| A1 右手拿起手机 | `[{"resource":"甲.右手","item":"手机","until":"A3"}]` |
+| A2 用右手持机接听 | `[{"resource":"甲.右手","item":"手机","with":"A1"}]` |
+| A3 右手把手机放稳后松开 | `[{"resource":"甲.右手","item":"手机","with":"A1"}]` |
+| A4 空出右手提箱 | `["甲.右手"]`，最早从 A3 完成时开始 |
+
+换手就先给接手方登记新占用，从接稳到原手松开保持连续。省略普通经过要在分镜说明时间和释放依据。`uses` 管资源能否同时使用，持有人、姿势、地点的具体前后值仍按 `changes` 接续。需要惯性滑行的一段写清离手后怎样移动、向哪边、在哪里停，勿给滑行强加一直握住的手。
 
 ### 先保护，再选择生成段
 
@@ -170,27 +208,36 @@ PY scripts/verify_delivery.py RUN --stage 2 --flags
 PY scripts/verify_delivery.py RUN --stage 3 --flags
 ```
 
-`flags` 每个键对应一个复读位置，值包含实际线索。两阶段各自的 review 顶层写 `continuity_checks`，每行 `key` 用本次原键，`evidence` 保留该键对应的完整对象，`decision` 逐条说明本段怎样解决。无提示可留空。检索词仅用于找漏，出现“才”“仍在”或相同构图不能直接断定有错。查到未登记的关键依赖须回原场补录，正文改动后重取线索。没有实测音轨就保留估时说明。
+`flags` 的键标识各复读位置。提交前重取本阶段真实结果。在 review 顶层 `continuity_checks` 逐条填 `key`、该键对应的完整原对象 `evidence` 和 `decision`。旧任务保持原字段、原顺序。新审查在这三项之外再填 `issue`、`quote`、`result`。不要只对首处命中签字，也不要在正文里打印审查记录。
 
-阶段三每段在第一个镜号前独立写一行“首帧 …”，在本段最后一镜和播放行之后独立写一行“段尾承接 …”。只写可同时成立的初态和落点，不让上一段已完成的动作重演。`segment_reviews` 除原证据外还要填 `opening` 和 `closing`，逐字取自对应两行。有状态记录时，按本段所涉每个状态的首次 before、末次 after 分别填 `states`。跨段动作只核开始段的起点与结束段的落点，中间真实承接由读者核对，未看到结果不提前宣告完成。例中只列一个状态，实际有几项就核几项。
+- `issue` 写清照本处可能拍成的另一件事，`quote` 逐字取该项 `evidence.lines` 中足以定位问题的整行 `text`，说明涉事段镜与栏目。`decision` 写怎样保留或从哪里改。`result` 写修后或复读时实际读到的结果。例子是“可能把未接拍成退回”“保留右掌入画，切回确认对方双手原位”“钥匙一直在递出者掌中，动机仍未知”。实际引文和证据须从当次文件取得。
+- 逐段从首帧排到末帧，再把标题、共用栏、镜内、声音、图注、切出和段尾关于同一事实的所有指令合读。对照定稿核否定、假设、谎言、回忆和真正的时点。程序只定位线索与版本，不能凭关键词确认语义。即使未命中也要读完。改动后更新相应意见，重查下一处依赖和后文使用。遗漏关键动作回分镜，纯转写问题改提示词。
+
+### 可见状态与实际用图
+
+阶段三每段首镜前独占一行“首帧 …”，最后一镜及播放行后独占一行“段尾承接 …”。共用文字只写全段常量。首帧写此刻能摆出的状态，镜内只演一次变化，切出与段尾交代结果或未完进度。不把场外物件、后得物品和未揭晓内容提前写进首帧。`segment_reviews` 每段除原证据外填 `opening`、`closing`。新审查抄这两行去掉栏名后的完整内容，`states` 按动作表的 `scope/entity/field` 逐项核对应的初始 before 和最终 after。跨段动作在开始段核起点、结束段核结果，中间由读者查接续。
 
 ```json
 {
-  "opening":"绳仍握在手里","closing":"绳在地上",
+  "opening":"缆绳仍握在女孩手里。","closing":"缆绳落在地上。",
   "states":[
-    {"edge":"opening","scope":"present","entity":"绳","field":"位置","value":"手里","quote":"手里"},
-    {"edge":"closing","scope":"present","entity":"绳","field":"位置","value":"地上","quote":"地上"}
+    {"edge":"opening","scope":"present","entity":"缆绳","field":"位置","value":"手里","quote":"缆绳仍握在女孩手里。"},
+    {"edge":"closing","scope":"present","entity":"缆绳","field":"位置","value":"地上","quote":"缆绳落在地上。"}
   ]
 }
 ```
 
-每段实际用了 `@图片1` 等引用时，在该行 `assets` 数组逐图给 `id`、`role` 和带图号的本段 `quote`。不提供图片时不虚构图号。程序检查登记与实际引文对应。读者另核真实素材、声源方向、姿势、遮挡、段前段后、附注与第一帧是否相容。发生矛盾时只保留一个能拍的版本。实录和成片未经检查时不得宣称实测通过。
+- **边缘可见。** `quote` 用对应的 opening 或 closing 完整陈述。只摘“手里”无法证明“手里没有绳”。若原句用另一个指代、内部代号或等义表达，未原样包含 entity 或 value 时加 `equivalence` 解释主体、状态及时点，不可用解释抵消正文冲突。
+- **边缘看不见。** 仍保留该状态的 edge、scope、entity、field、value。另写 `reason`、首次看清的 `shot` 与该镜含栏目名的整行 `quote`。初态要在本段内首次变化前或同一镜看清，末态在最后变化镜或之后，可延至后段。另一个地点的物件要到当地再写。全剧故意隐藏、无可见镜时，用 `reason`、原稿位置 `source` 与原文 `source_quote` 代替镜号和摄制引文，不能虚构画面。
+- **再次可见。** 反打、遮挡或切回后仍看不清就继续等待。需要追踪时，在该状态的 `reappearances` 数组按顺序写 `shot`、该镜整行 `quote`、`reason`、当时最新的 `value`。必要时同样说明等义。核实中间若有转手就按新持有人接。照片、回忆和现实按各自时点续接。
+- **实际用图。** 无图不生成图号，不用填图表。只把本次实际采用的可读图片副本存入 RUN。每段的 `assets` 逐图写完整 `id`（如 `@图片1`）、`role`、本段含该号的 `quote`、指向 RUN 内真实文件的 `path`（可用相对 RUN 的路径）、其 `sha256`、适用镜号数组 `shots` 与核过内容及适用时点的 `decision`。`@图片1` 和 `@图片10` 分开取证，不能用同一前缀替代。每段登记实际用图，同一编号跨段仍须对应同一文件指纹。非标准图号要核准再写。按实际提供顺序核图，区分面部、服装、伤处、场景、手中物和姿势。看不清或时点冲突的图不作对应依据，不可读注明影响。
+- **仅恢复旧稿。** v0.4.0 的 opening、closing 和 states 沿用原首尾引文规则，assets 沿用 id、role 和 quote。其他字段按建批约定，禁止混填新版依据。
 
 ## 整剧首排与二排
 
 ### 按剧情组编镜
 
-新建 v0.4.0 批次记录 `directing_version: 4`。v0.3.4 的值 3 按原约定恢复。先封存原稿事实 source-facts，再登记组内观看对象、真实话音和每个切留理由。首排、两份分读、二排与定稿使用[当前入口与完整格式](首排与分读.md)。v0.3.3 批次记录值 2，沿用原有结构化观看时刻和两份分读。下文值 1 的例子用于恢复 v0.3.2 的字符串 attention 和小组手稿。新旧共用原文定位、组界、声音、整镜顺排和成品打印规则。
+v0.4.1 与 v0.4.0 的 `directing_version` 都是 4，前者另有 `review_version=2`。v0.3.4 的值 3 按原约定恢复。先封存原稿事实 source-facts，再登记组内观看对象、真实话音和每个切留理由。首排、两份分读、二排与定稿使用[当前入口与完整格式](首排与分读.md)。v0.3.3 批次记录值 2，沿用原有结构化观看时刻和两份分读。下文值 1 的例子用于恢复 v0.3.2 的字符串 attention 和小组手稿。新旧共用原文定位、组界、声音、整镜顺排和成品打印规则。
 
 v0.3.2 新批次在状态内记录 `directing_version: 1`。先完成英文稿及阶段二的上游阅读。场次、待回答的剧情和组内观看顺序先于镜号形成。按下列顺序工作，每个文件都属于本次剧本。原集较长时可分场写草稿，用现有 `checkpoint` 保存各份真实手稿和下一场，再按场序汇总。
 
@@ -292,7 +339,7 @@ PY IO first-cut RUN RUN/work/首排时间线.json RUN/work/原场.json
 
 ## 成品定位行
 
-本版新建的批次在第二、三阶段成品中沿用以下可读行。每个制作集、生成段和实际镜头各有标题。镜号允许跨相邻生成段接续；时码为当前段的本地时码。镜头动作和镜末各独占一行，此外照常写齐摄影、环境、声音、反应、光影等正文。动作和切出内容可以用两阶段各自合适的等义表达。这些行的位置属于成品排版，不能用标题或清单代替有内容的镜头。
+第二、三阶段成品沿用以下定位行。每个制作集、生成段和实际镜头各有标题。新排一个镜号只归一个生成段，只有原契约允许且已经记录跨段镜号的旧批次才按原号接续。时码为当前段的本地时码。镜头动作和镜末各独占一行，此外照常写齐摄影、环境、声音、反应、光影等正文。两阶段动作和切出可以等义表达，不用标题或清单代替镜头正文。
 
 ```text
 制作集 E01 | 本集标题
@@ -303,7 +350,7 @@ M001 | 00:00.0—00:08.0 | 8.0 秒 | 中景
 原声 V001 | 甲 | 现场对白 | 00:01.0—00:03.0 | “I can wait.”
 ```
 
-阶段三沿用集、段、镜标题，将“动作”“镜末”“原声”分别写成“主体动作”“切出画面”“实际播放”。同一句跨镜时只在起声处印一次实际播放行，其他镜只写声音如何接续；仅旧批次或已核准的跨段例外按时间线逐段写本段实际片段，保留引号内原有拼接空格。静默段可没有播放行。标题使用时间线原 ID，ID 不含空白和分隔符。时间和时长用实际精度。
+阶段三沿用集、段、镜标题，将“动作”“镜末”“原声”分别写成“主体动作”“切出画面”“实际播放”。普通跨镜对白只在起声镜完整印一次。二、三阶段每个承接中途声音的后镜都在声音栏标原 V 号、说话人及截止位置。另以在段内 5.3 秒结束的 V001 为例，可写“声音及接续　甲在画外接续 V001，至段内 5.3 秒”。不要在其他栏目再印可被朗读的正文，不用非标准播放行。原稿确实重复的话按各次核准编号播放。旧批次或已核准的跨段例外按时间线逐段写实际片段，保留引号内的拼接空格。静默段无播放行。标题使用时间线原 ID，ID 不含空白和分隔符。时间和时长用实际精度。
 
 新批次在原有 review JSON 里放入真实二读记录，无需另交一份审稿表。阶段二的 `scene_reviews` 每行取一个原场，写原稿 inspect 给出的真实段落位置、该场首末镜及具体取舍。交叉剪辑可为同一场写多行，同镜覆盖两个原场时也可共用镜号。全部区间合起来覆盖全剧镜头。阶段三的 `segment_reviews` 每个实际生成段一行，写单独读该段后能从哪一镜还原什么动作、信息或声音，以及它如何接续。引文出自镜头标题之后至镜末为止的摄制文字，或在该镜起声的播放行。段后说明另行排印。契约 4 还须加本节前述首尾引文、适用的状态和复读线索。下例的编号、动作和引文须换成当次成稿中的实际内容。
 
@@ -354,7 +401,7 @@ PY IO revise RUN --stage 2 --reason 具体位置与依据
 {"episodes":[{"id":"E01","shots":[{"id":"M001","duration":17.2},{"id":"M002","duration":12.8},{"id":"M003","duration":8.1}]}]}
 ```
 
-示例排出 30.0 秒的前两镜和 8.1 秒的末镜。整镜按顺序累加，尽量靠近 30 秒。必要的剧情断点在该镜加 `break_after` 并写明具体剧情理由，按相同镜号与理由写入时间线顶层 `story_breaks`。一集结束自动收段。分部只在已定的生成段之间选边界。第三阶段沿用第二阶段的段界和时码。旧版或经核准例外的跨段英文只在两边分别印出实际说到的部分，按原顺序连起来应逐字还原。绑定操作提示词提到的超长镜技术续段供恢复旧稿时使用，新排镜头执行本节的整镜规则。
+示例在可断处排出前两镜 30.0 秒和末镜 8.1 秒。整镜按顺序累加，完整表演和保护条件优先。必要的剧情断点在该镜加 `break_after` 并写明具体剧情理由，按相同镜号与理由写入时间线顶层 `story_breaks`。一集结束自动收段。分部只在已定的生成段之间选边界。第三阶段沿用第二阶段的段界和时码。旧版或经核准例外的跨段英文只在两边分别印出实际说到的部分，按原顺序连起来应逐字还原。绑定操作提示词提到的超长镜技术续段仅供恢复适用旧稿。新排不得拆同一 M 跨段。
 
 ```text
 PY scripts/pack_shots.py RUN/work/shot-order.json --out RUN/work/segment-plan.json

@@ -95,6 +95,11 @@ def verify(*,run_tests=True,original_machine=False):
         require(any(line.startswith('test_v4_voice_action_six_deliverables_and_restart ')
                     and line.endswith('... ok') for line in p.stderr.splitlines()),
                 'Missing 5-30s three-stage voice/action regression')
+        require(any(line.startswith('test_v401_voice_action_six_deliverables_and_restart ')
+                    and line.endswith('... ok') for line in p.stderr.splitlines()),
+                'Missing 5-30s review_version=2 delivery and restart regression')
+        result['sample_5_30s_v041']={'directing_version':4, 'review_version':2, 'voice_across_shots':True,
+                                    'stages_complete':[1,2,3], 'docx_txt_equal':True, 'revision':True}
         result['sample_5_30s']={'directing_version':4, 'voice_across_shots': True,
                                 'stages_complete':[1,2,3], 'docx_txt_equal':True, 'revision':True}
         result['behavior_tests']='passed'

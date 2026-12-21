@@ -4,6 +4,7 @@ from pathlib import Path
 from runpy import run_path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 
 SCRIPTS = Path(__file__).resolve().parents[1] / "skills/short-drama-script-to-video-5-30s/scripts"
@@ -13,6 +14,19 @@ VERIFY = run_path(str(SCRIPTS / "verify_delivery.py"))
 VIEW = VERIFY["VIEW"]
 LOC = "text#line00000"
 LOC2 = "text#line00001"
+
+
+def historical_batch(source, run, directing, version):
+    """Build the pre-review fixture at revision one, never relabel a live state."""
+    namespace = IO["initialize"].__globals__
+    save = namespace["save_state"]
+    def initial(folder, state, **kwargs):
+        assert kwargs["operation"] == "init"
+        state.pop("review_version")
+        state.update(directing_version=directing, package_version=version)
+        return save(folder, state, **kwargs)
+    with patch.dict(namespace, save_state=initial):
+        return IO["initialize"](source, run)
 
 
 def basis(quote, loc=LOC):
@@ -266,9 +280,7 @@ class ReadBothVersions(unittest.TestCase):
                 r=IO["read_chunk"](run,stage,1,1000)
                 IO["acknowledge"](run,stage,1,r["end"],r["chunk_sha256"],"逐场")
             # This historical batch keeps v0.3.3's two-reader format under the current package.
-            state = IO["initialize"](source, run)
-            state.update(directing_version=2, package_version="v0.3.3")
-            IO["save_state"](run, state, operation="save")
+            historical_batch(source, run, 2, "v0.3.3")
             ack(1)
             IO["atomic_json"](run/"work/translation-patch.json",dict(source_sha256=IO["sha"](source),replacements=[]))
             IO["atomic_json"](run/"work/voices.json",[])

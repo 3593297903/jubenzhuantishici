@@ -154,6 +154,7 @@ class FrozenPlan(TestCase):
         save_state = IO.save_state
         def save_v031(run, state, **kwargs):
             if kwargs.get('operation') == 'init':
+                state.pop('review_version')
                 state.pop('directing_version')
                 state['package_version'] = 'v0.3.1'
             return save_state(run, state, **kwargs)

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "skill": "short-drama-script-to-video-5-30s",
-  "version": "v0.4.0",
+  "version": "v0.4.1",
   "files": [
     {
       "path": "agents/openai.yaml",
@@ -45,8 +45,8 @@
     },
     {
       "path": "references/workflow-contract.md",
-      "bytes": 45276,
-      "sha256": "158117e2592f3a0b0bfd8bc5a051b3c835fe17353e7004072eca2da7eabc85b9"
+      "bytes": 52392,
+      "sha256": "918a1148a6db4e19fd1d10b02d90e2240c3dcd0aa3e1277a680e107fec582eb5"
     },
     {
       "path": "references/中文转英文提示词.txt",
@@ -65,13 +65,13 @@
     },
     {
       "path": "references/逐场导演复核.md",
-      "bytes": 25034,
-      "sha256": "5893ecb932fd03ca38c5f423937c92d11bb0a72ff03531b26e8b848bb1e5000d"
+      "bytes": 29530,
+      "sha256": "86fed6be69d85630a19c56cfcac811e04e149dd218e4944be4baee51571aa785"
     },
     {
       "path": "references/首排与分读.md",
-      "bytes": 18224,
-      "sha256": "4043e6759af44c17ae0a42643a429abfc4fba3e0c1e6832438b71eafeb4b9d66"
+      "bytes": 20789,
+      "sha256": "d2435743e9cdd5822b580fc7a6784736ff5637a8a3aa2f9d6a41f5133cfb2cdf"
     },
     {
       "path": "scripts/directed_cut.py",
@@ -85,8 +85,8 @@
     },
     {
       "path": "scripts/verify_delivery.py",
-      "bytes": 54574,
-      "sha256": "ed34be21221d7361eec5055823aa5872e069eca88dc1748362be5e00379c48ab"
+      "bytes": 73562,
+      "sha256": "a3eba48baa6a57cce5a3e9112a06889b8917f735b800b320cb9bf1b2d2af7ddc"
     },
     {
       "path": "scripts/verify_shot_groups.py",
@@ -95,18 +95,18 @@
     },
     {
       "path": "scripts/viewing.py",
-      "bytes": 33286,
-      "sha256": "99a69ffc9ee6efc44d1d4224cbf8800f2249c790d0136f5c1a3a47341cdb51c8"
+      "bytes": 41008,
+      "sha256": "ac9b2184e687cb52890ed5f8e4fcda9f1258bbba11e9774dd5c4827f31f7ffe3"
     },
     {
       "path": "scripts/workflow_io.py",
-      "bytes": 81590,
-      "sha256": "f0f953a03993ef8289280611a78bed1925013e121d49dc5b4792cc8ee9b2c6fd"
+      "bytes": 84357,
+      "sha256": "6bd6a4b76d810dce6a2f82903557d62a5cf36bb096b3d1479e2481721bbd24fe"
     },
     {
       "path": "SKILL.md",
-      "bytes": 17456,
-      "sha256": "663430acaf419f858f36785b5f5fdf889c629d34976cab156e6dbf6312cec94f"
+      "bytes": 18229,
+      "sha256": "d7abfa023906a879cc87947473284bbe38c7df94756bebea98fac5086107f6c8"
     }
   ]
 }

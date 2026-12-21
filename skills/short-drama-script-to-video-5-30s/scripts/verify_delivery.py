@@ -1,6 +1,7 @@
 """Read the printed episode, segment, shot and playback rows of a finished document."""
 
 import argparse
+import hashlib
 import json
 import re
 from decimal import Decimal
@@ -709,9 +710,52 @@ def _cue_clocks(timeline):
     return shots, voices
 
 
-def cue_checks(timeline, shot_lines, review, previous=None):
+def _new_review(cut):
+    version = cut.get("review_version", 1) if cut is not None else 1
+    if type(version) is not int or version not in (1, 2):
+        raise ValueError(f"未知审查版本 {version}")
+    return version == 2
+
+
+def _frozen_cue(row, key, actions, windows):
+    """A cue cites the ending shot. Only the compiled action clock is authoritative."""
+    aid, voice, kind = (_word(row, field) for field in ("action_id", "voice", "kind"))
+    label = f"{key} {row['id']} / {aid} / {voice}"
+    if row.keys() - {"id", "kind", "episode", "segment", "shot", "quote", "action_id", "voice", "basis"}:
+        raise ValueError(f"{label} 请引用冻结动作，不另写动作时间或起镜")
+    if aid not in actions or actions[aid]["end_shot"] != key[2]:
+        raise ValueError(f"{label} 缺少本镜结束的冻结动作")
+    start, end = (Decimal(str(actions[aid][k])) for k in ("start", "end"))
+    if not windows:
+        raise ValueError(f"{label} 本原集找不到话音")
+    if kind == "action_before_voice" and end > windows[0][0]:
+        raise ValueError(f"{label} 动作应在起声前完成")
+    if kind == "action_after_voice" and start < windows[-1][1]:
+        raise ValueError(f"{label} 动作早于话尾 {windows[-1][1]-start} 秒")
+    if kind == "action_during_voice" and not any(start < b and end > a for a,b in windows):
+        raise ValueError(f"{label} 动作与实际声窗未重叠")
+    return kind, key, aid, voice, start, end
+
+
+def cue_checks(timeline, shot_lines, review, previous=None, *, cut=None):
     """Check only declared timing promises against the locked shot and sound tracks."""
     shots, voices = _cue_clocks(timeline)
+    modern = _new_review(cut)
+    if modern:
+        if timeline != cut["timeline"]:
+            raise ValueError("时序核对必须使用冻结时间线")
+        actions = {a["id"]:a for a in cut["actions"]}
+        phrases = {(_word(item, "id"), _word(item, "shot")): _word(item, "quote")
+                   for item in _rows(review.get("action_phrasings", []), "action_phrasings")}
+        # Do not bridge silent gaps between approved fragments of one voice.
+        windows = {}
+        clock = Decimal(0)
+        for episode in timeline["episodes"]:
+            for seg in episode["segments"]:
+                for event in seg["voices"]:
+                    vk = episode.get("source_episode", episode["id"]), event["id"]
+                    windows.setdefault(vk, []).append(tuple(clock + Decimal(str(event[k])) for k in ("start","end")))
+                clock += Decimal(str(seg["duration"]))
     signatures, marked = {}, set()
     for row in _rows(review.get("cue_checks", []), "cue_checks"):
         identifier, kind = _word(row, "id"), _word(row, "kind")
@@ -719,6 +763,16 @@ def cue_checks(timeline, shot_lines, review, previous=None):
         rank, source, start, end = shots[key]
         if identifier in signatures:
             raise ValueError(f"时序核对编号重复 {identifier}")
+        if modern and kind in ("action_before_voice", "action_after_voice", "action_during_voice"):
+            signatures[identifier] = _frozen_cue(row, key, actions, windows.get((source, _word(row, "voice"))))
+            action = actions[row["action_id"]]
+            proof = phrases.get((action["id"], key[2]), action.get("end_proof", action.get("proof")))
+            if proof and not any(proof in line and row["quote"].strip() in line and not EDITORIAL_NOTE.match(line)
+                                 for line in shot_lines[key]):
+                raise ValueError(f"{identifier} 时序引文须与 {action['id']} 的动作依据位于同一行")
+            continue
+        if modern and "action_id" in row:
+            raise ValueError(f"动作时序不能登记为切点 {identifier}")
         origin = key
         if "from" in row:
             ref = row["from"]
@@ -883,8 +937,117 @@ _SCAN = (
 )
 
 
+# Text interpretation stays with the reader. Keep every occurrence and the
+# surrounding printable line, even for a clause after a valid action proof.
+_PASSAGE_SCAN = _SCAN + (
+    ("polarity", re.compile(r"并未|还没|没有|未曾|不曾|未发生")),
+    ("scope", re.compile(r"全段|全程|始终|一直|从此|第\s*[\d一二三四五六七八九十]+\s*秒")),
+    ("speech", re.compile(r"[“\"][A-Za-z][^”\"\n]*[”\"]")),
+)
+_IMAGE = re.compile(r"@图片[1-9][0-9]*(?![0-9A-Za-z_])")
+_IMAGE_PREFIX = re.compile(r"[@＠]\s*图片")
+_VOICE_ROW = re.compile(r"^(?:[【\[]\s*)?(?:实际播放|原声(?!接续)(?=[\s：:｜|】\]V]))")
+
+
+def _digest(value):
+    return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
+
+def _body_passages(body):
+    """Line indices are local so a rewrite in S001 need not invalidate S050."""
+    key, shot = "global", None
+    passages = {}
+    for raw in body.splitlines():
+        text = raw.strip()
+        if not text:
+            continue
+        cols = SEP.split(text, maxsplit=2)
+        title = re.fullmatch(r"(制作集|生成段)\s+(\S+)", cols[0]) if len(cols) > 1 else None
+        field = re.split(r"[\s：:｜|]", text, 1)[0]
+        if title:
+            field, key, shot = title[1], title[2], None
+        elif len(cols) > 1 and re.match(r"^\d+:", cols[1]):
+            field, shot = "镜号", cols[0]
+        elif field == "段尾承接":
+            shot = None
+        bucket = passages.setdefault(key, [])
+        bucket.append(dict(line=len(bucket)+1, field=field, shot=shot, text=text))
+    return passages
+
+
+def _hits(text):
+    return [dict(kind=kind, start=m.start(), text=m[0])
+            for kind, pattern in _PASSAGE_SCAN for m in pattern.finditer(text)]
+
+
+def _passage_flags(cut, records, body):
+    flags = {}
+
+    def scan(key, field, text, *, shot=None, always=False):
+        hits = _hits(text)
+        if hits or always:
+            lines = flags.setdefault(key, {"lines":[]})["lines"]
+            lines.append(dict(line=len(lines)+1, field=field, text=text, shot=shot, hits=hits))
+
+    for r in records:
+        scan("source/" + r["location"], "原文", r["text"])
+    for i, warning in enumerate(cut["warnings"], 1):
+        scan("time/" + str(i), "估演", warning, always=True)
+    last = None
+    belongs = {}
+    for ep in cut["timeline"]["episodes"]:
+        for seg in ep["segments"]:
+            for shot in seg["shots"]:
+                sid = shot["id"]
+                belongs[sid] = seg["id"]
+                for field in sorted(VIEW["FIELDS"]["picture"] | VIEW["FIELDS"]["sound"]):
+                    scan(sid, field, shot.get(field, ""), shot=sid)
+                if last and all(shot.get(f) == last.get(f) and len(shot.get(f, "")) >= 2
+                                for f in ("framing", "composition", "position")):
+                    scan(sid, "构图", last["id"] + " 与本镜同景别、机位及构图，复查有效变化",
+                         shot=sid, always=True)
+                last = shot
+
+    passages = _body_passages(body)
+    for key, lines in passages.items():
+        flags[key] = dict(sha256=_digest(lines), lines=[dict(row, hits=_hits(row["text"])) for row in lines])
+    # Tie the next use of a declared state to the preceding wording. Scope
+    # distinguishes e.g. a historical photo from present-day clothes.
+    previous = {}
+    for action in cut["actions"]:
+        first, last = (belongs[action[k]] for k in ("shot", "end_shot"))
+        for change in action["changes"]:
+            state = tuple(change[k] for k in ("scope", "entity", "field"))
+            for a,b in ((previous.get(state), first), (first, last)):
+                if a != b and a in passages and b in passages:
+                    flags[b].setdefault("depends_on", {})[a] = flags[a]["sha256"]
+            previous[state] = last
+    return flags
+
+
+def _validate_passages(passages, stage):
+    """Check reserved markers outside, inside and after the regular shot columns."""
+    expected = "实际播放" if stage == 3 else "原声"
+    for key, lines in passages.items():
+        for row in lines:
+            line = row["text"]
+            where = f"{key}/{row['shot'] or row['field']} 第{row['line']}行"
+            if _VOICE_ROW.match(line):
+                cols = SEP.split(line, maxsplit=4)
+                if len(cols) != 5 or not re.fullmatch(expected + r"\s+\S+", cols[0]):
+                    raise ValueError(f"{where} 疑似额外播放行，请核对起声镜、声音归属及标准格式")
+            for m in _IMAGE_PREFIX.finditer(line):
+                if not _IMAGE.match(line, m.start()):
+                    raise ValueError(f"{where} 无法解析的参考图标记 {line[m.start():m.start()+24]}")
+                if stage == 3 and lines[0]["field"] != "生成段":
+                    raise ValueError(f"{where} 参考图必须落到实际适用段")
+
+
+
 def review_flags(cut, records=(), body=""):
     """One question per location, with stable source / shot / segment keys."""
+    if _new_review(cut):
+        return _passage_flags(cut, records, body)
     flags = {}
     def note(key, kind, line):
         entry = flags.setdefault(key, {})
@@ -943,7 +1106,178 @@ def _segment_text(body):
     return blocks
 
 
-def _review_edges(cut, body, review):
+def _check_continuations(cut, passages):
+    """Only a voice already sounding at the cut needs a continuation."""
+    for ep in cut["timeline"]["episodes"]:
+        for seg in ep["segments"]:
+            ids = {v["id"] for v in seg["voices"]}
+            if not ids:
+                continue
+            token = re.compile(r"(?<![A-Za-z0-9_])(?:" + "|".join(map(re.escape, sorted(ids))) + r")(?![A-Za-z0-9_])")
+            clauses = {}
+            for row in passages.get(seg["id"], ()):
+                if row["shot"] and re.match(r"^(?:声音|现场声|声源|原声接续|声画接续|续声|接续)", row["text"]):
+                    for part in re.split(r"[;；]", row["text"]):
+                        codes = set(token.findall(part))
+                        for code in codes:
+                            clauses.setdefault((row["shot"], code), []).append((part, len(codes)))
+            for shot in seg["shots"]:
+                for event in seg["voices"]:
+                    if not event["start"] < shot["start"] < event["end"]:
+                        continue
+                    vid, speaker = event["id"], event["speaker"]
+                    where = f"{seg['id']}/{shot['id']} {vid}"
+                    lines = clauses.get((shot["id"], vid), [])
+                    if not any(speaker in line for line,_ in lines):
+                        raise ValueError(f"{where} 请在续声行注明起声人 {speaker} 和话音号")
+                    for line, count in lines:
+                        # Multiple voices in one clause have no machine-readable
+                        # time attribution. The reader gets the full clause.
+                        if count != 1 or speaker not in line:
+                            continue
+                        if re.search(r'[“"]\s*' + re.escape(event["text"].strip()) + r'\s*[”"]', line):
+                            raise ValueError(f"{where} 续声行不重复印出整句英文")
+                        stop = re.findall(r"(?:至|到)段内\s*(\d+(?:\.\d+)?)\s*秒", line)
+                        if len(stop) == 1 and not same_time(Decimal(stop[0]), event["end"]):
+                            if (event["end"] > shot["end"] and same_time(Decimal(stop[0]), shot["end"])
+                                    and re.search(r"下[一个]?镜|继续|未完", line)):
+                                continue
+                            raise ValueError(f"{where} 续声截止与冻结播放行不符")
+
+
+def _review_assets(sid, lines, assets, shots, run, files):
+    """A valid number refers to a verified image, not an arbitrary named path."""
+    from docx.image.image import Image
+    uses = {}
+    for line in lines:
+        for token in _IMAGE.findall(line["text"]):
+            uses.setdefault(token, []).append(line)
+    for row in _rows(assets, "assets"):
+        token = _word(row, "id")
+        where = f"{sid} 参考图 {token}"
+        occurrences = uses.pop(token, [])
+        quote = _word(row, "quote")
+        if (not occurrences or token not in _IMAGE.findall(quote)
+                or not any(quote in line["text"] for line in occurrences)):
+            raise ValueError(f"{where} 重复或缺少完整图号的本段引文")
+        _word(row, "role")
+        scope = row.get("shots")
+        if (not isinstance(scope, list) or not scope or any(not isinstance(k, str) or k not in shots for k in scope)
+                or len(set(scope)) != len(scope)
+                or any(line["shot"] and line["shot"] not in scope for line in occurrences)):
+            raise ValueError(f"{where} 须逐一列出本段中实际适用的镜号")
+        _word(row, "decision")
+        path = _word(row, "path")
+        if run is None or path.replace("\\", "/").startswith("//"):
+            raise ValueError(f"{where} 缺少本次工作目录中的实际图片")
+        root = Path(run).resolve()
+        target = (root / path).resolve()
+        if not target.is_relative_to(root) or not target.is_file():
+            raise ValueError(f"{where} 文件不存在或不在本批目录内")
+        data = target.read_bytes()
+        digest = hashlib.sha256(data).hexdigest()
+        if row.get("sha256") != digest or (token in files and files[token]["sha256"] != digest):
+            raise ValueError(f"{where} 图片指纹不符或同一图号跨段换图")
+        try:
+            img = Image.from_blob(data)
+            if not (img.px_width > 0 and img.px_height > 0):
+                raise ValueError("尺寸无效")
+        except Exception as exc:
+            raise ValueError(f"{where} 无法读取图片，请换用可核对的实际图或取消引用") from exc
+        files[token] = dict(path=target.relative_to(root).as_posix(), sha256=digest)
+    if uses:
+        raise ValueError(f"{sid} 请逐项核对实际使用的参考图 {sorted(uses)}")
+
+
+def _visibility_index(cut, passages, records, run):
+    ranks, pictures, history = {}, {}, {}
+    for ep in cut["timeline"]["episodes"]:
+        for seg in ep["segments"]:
+            for shot in seg["shots"]:
+                ranks[shot["id"]] = len(ranks)
+            for row in passages[seg["id"]]:
+                if row["shot"] and re.match(rf"^(?:{VIEW['LABELS']['picture']})[\s：:]+", row["text"]):
+                    pictures.setdefault(row["shot"], set()).add(row["text"])
+    for a in cut["actions"]:
+        for c in a["changes"]:
+            key = tuple(c[f] for f in ("scope","entity","field"))
+            history.setdefault(key, []).append((ranks[a["shot"]], ranks[a["end_shot"]], c["before"], c["after"]))
+
+    def hidden_basis(row):
+        nonlocal records
+        if not records and run is not None:
+            io = run_path(str(Path(__file__).with_name("workflow_io.py")))
+            state = io["load"](io["state_path"](run))
+            src = io["run_file"](run, state["input"]["copy"])
+            if io["sha"](src) != state["input"]["sha256"]:
+                raise ValueError("原稿副本已变化")
+            records = io["inspect"](src)["records"]
+        source, quote = _word(row, "source"), _word(row, "source_quote")
+        if not any(r["location"] == source and quote in r["text"] for r in records):
+            raise ValueError(f"隐藏状态缺少原稿依据 {source}")
+
+    def check(row, key, edge_text, boundary):
+        edge, scope, entity, field = key
+        value = _word(row, "value")
+        label = f"首尾状态 {scope}/{entity}/{field} {edge}"
+        start, end, index = (ranks[shot] for shot in boundary)
+
+        def confirm(item, text):
+            if _word(item,"quote") != text:
+                raise ValueError(f"{label} 请引完整状态陈述，不能截取词语")
+            if entity not in text or item["value"] not in text:
+                _word(item,"equivalence")
+
+        def picture(item):
+            shot = _word(item, "shot")
+            _word(item,"reason")
+            text = _word(item, "quote")
+            if text not in pictures.get(shot, ()):
+                raise ValueError(f"{label} {shot} 缺少该镜可见栏完整原句")
+            confirm(item, text)
+            return ranks[shot]
+
+        if "shot" in row:
+            position = picture(row)
+            if ((edge == "opening" and not start <= position <= index)
+                    or (edge == "closing" and position < index)):
+                raise ValueError(f"{label} 可见证据与变化时点相反")
+        elif "source" in row or "source_quote" in row:
+            _word(row,"reason")
+            if "quote" in row or row.get("reappearances"):
+                raise ValueError(f"{label} 有可见处请按镜号取证")
+            hidden_basis(row)
+            return
+        else:
+            confirm(row, edge_text)
+            position = start if edge == "opening" else end
+        chain = history[scope, entity, field]
+        if position < index and any(position < b < index and after != value for _,b,_,after in chain):
+            raise ValueError(f"{label} 起镜可见证据跨越已改变的状态")
+        if position > index and any(index < b < position and after != value for _,b,_,after in chain):
+            raise ValueError(f"{label} 再次可见之前已有其他变化，须按实际时点重核")
+        for again in _rows(row.get("reappearances", []), "reappearances"):
+            value = _word(again,"value")
+            current = picture(again)
+            if current <= position:
+                raise ValueError(f"{label} 重现镜号应按真实顺序向后")
+            # A change within the same shot admits both the before and after
+            # image. The exact instant and any in-progress state need reading.
+            prior = [a for a in chain if a[1] < current]
+            allowed = {prior[-1][3] if prior else chain[0][2]}
+            for start,end,before,after in chain:
+                if start <= current <= end:
+                    allowed.add(before)
+                    if current == end:
+                        allowed.add(after)
+            if value not in allowed:
+                raise ValueError(f"{label} {again['shot']} 重现状态与相应时点不符")
+            position = current
+    return check
+
+
+
+def _review_edges(cut, body, review, *, passages=None, records=(), run=None):
     blocks = _segment_text(body)
     reviews = {r["segment"]:r for r in review["segment_reviews"]}
     expected = {seg["id"]:seg for ep in cut["timeline"]["episodes"] for seg in ep["segments"]}
@@ -953,12 +1287,18 @@ def _review_edges(cut, body, review):
     # A spanning action has no implicit intermediate state.
     belongs = {shot["id"]:sid for sid, seg in expected.items() for shot in seg["shots"]}
     states = {sid:{} for sid in expected}
+    modern = _new_review(cut)
+    files, boundaries = {}, {}
+    if modern:
+        check_visibility = _visibility_index(cut, passages, records, run)
     for action in cut["actions"]:
         first, last = belongs[action["shot"]], belongs[action["end_shot"]]
         for change in action["changes"]:
             k = tuple(change[f] for f in ("scope", "entity", "field"))
             states[first].setdefault(("opening", *k), change["before"])
             states[last]["closing", *k] = change["after"]
+            boundaries.setdefault((first, "opening", *k), action["shot"])
+            boundaries[last, "closing", *k] = action["end_shot"]
     count = 0
     for sid, lines in blocks.items():
         row = reviews[sid]
@@ -978,16 +1318,27 @@ def _review_edges(cut, body, review):
                 raise ValueError(f"{sid} {name}位置有误")
             if _word(row, edge) not in text:
                 raise ValueError(f"{sid} {name}短引不在实际正文")
+            if modern and row[edge] != text:
+                raise ValueError(f"{sid} {name}须核对完整陈述")
             texts[edge] = text
         pending = states[sid].copy()
         for r in _rows(row.get("states", []), "states"):
             key = tuple(_word(r,f) for f in ("edge","scope","entity","field"))
-            if pending.pop(key, None) != _word(r, "value") or _word(r,"quote") not in texts[key[0]]:
+            if (pending.pop(key, None) != _word(r, "value")
+                    or (not modern and _word(r,"quote") not in texts[key[0]])):
                 raise ValueError(f"{sid} 首尾状态或短引与定稿不符 {key}")
+            if modern:
+                shots = expected[sid]["shots"]
+                check_visibility(r, key, texts[key[0]],
+                                 (shots[0]["id"], shots[-1]["id"], boundaries[(sid, *key)]))
             count += 1
         if pending:
             raise ValueError(f"{sid} 未核对已登记的首尾状态 {list(pending)}")
         # No invented reference assets. When present, check local key bindings.
+        if modern:
+            _review_assets(sid, passages[sid], row.get("assets", []),
+                           {s["id"] for s in expected[sid]["shots"]}, run, files)
+            continue
         needed = set(re.findall(r"@图片\d+", "\n".join(lines)))
         used = set()
         for asset in _rows(row.get("assets", []), "assets"):
@@ -999,10 +1350,18 @@ def _review_edges(cut, body, review):
             used.add(name)
         if needed != used:
             raise ValueError(f"{sid} 请逐项核对实际使用的参考图 {sorted(needed ^ used)}")
-    return dict(segments=len(blocks), state_edges=count)
+    result = dict(segments=len(blocks), state_edges=count)
+    if files:
+        result["assets"] = files
+    return result
 
 
-def production_review(cut, records, body, stage, review):
+def production_review(cut, records, body, stage, review, *, run=None):
+    modern = _new_review(cut)
+    passages = _body_passages(body) if modern else None
+    if modern:
+        _validate_passages(passages, stage)
+        _check_continuations(cut, passages)
     hints = review_flags(cut, records if stage == 2 else (), body)
     if stage == 2 and review_flags(cut, records) != cut["review_flags"]:
         raise ValueError("原稿与定稿复读线索不一致")
@@ -1016,11 +1375,16 @@ def production_review(cut, records, body, stage, review):
         # New locations and wording must be reread after a revision.
         if item.get("evidence") != hints[key]:
             raise ValueError(f"{key} 复读依据发生变化，请按当前原文或成稿重新核对")
+        if modern:
+            _word(item, "issue")
+            _word(item, "result")
+            if _word(item, "quote") not in {row["text"] for row in hints[key]["lines"]}:
+                raise ValueError(f"{key} 复读意见须对应本处完整陈述")
     if remaining:
         raise ValueError(f"请按 verify_delivery.py --flags 复读并填写 continuity_checks {sorted(remaining)[:8]}")
     result = dict(reviewed=len(hints), actions=len(cut["actions"]), estimates=cut["warnings"])
     if stage == 3:
-        result.update(_review_edges(cut, body, review))
+        result.update(_review_edges(cut, body, review, passages=passages, records=records, run=run))
     return result
 
 
@@ -1044,6 +1408,10 @@ def main():
         cut = workflow["load"](args.run / state["final_cut"]["path"])
         if cut["timeline"] != timeline:
             raise ValueError("成稿与定稿的时间线不同")
+        if _new_review(cut):
+            passages = _body_passages(body)
+            _validate_passages(passages, args.stage)
+            _check_continuations(cut, passages)
         source = workflow["inspect"](args.run / state["input"]["copy"])["records"] if args.stage == 2 else ()
         checks["flags"] = review_flags(cut, source, body)
     print(json.dumps(checks, ensure_ascii=False))

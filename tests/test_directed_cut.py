@@ -201,6 +201,7 @@ class DirectedBatch(unittest.TestCase):
         save = IO.save_state
         def begin_v032(run, state, **kw):
             if kw.get("operation") == "init":
+                state.pop("review_version")
                 state.update(directing_version=1, package_version="v0.3.2")
             return save(run, state, **kw)
         with patch.object(IO, "save_state", side_effect=begin_v032):
